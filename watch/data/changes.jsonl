@@ -419,3 +419,4 @@
 {"detail": "PONPAI 最新攝影場地新上架（頁面未列地址與價格）", "detected_at": "2026-12-01 10:03:00", "seen": 0, "source_url": "https://ponpai.tw/studio/suitewithpatio", "studio": "雙人公寓與頂樓天臺家景實景棚", "summary": "新開棚：雙人公寓與頂樓天臺家景實景棚（新北市）", "type": "new_studio"}
 {"detail": "https://www.hochustudio.com/", "detected_at": "2026-12-01 10:03:00", "seen": 0, "source_url": "https://www.hochustudio.com/", "studio": "好家片棚 實景攝影棚", "summary": "好家片棚 實景攝影棚 找到新的公開來源", "type": "source_found"}
 {"detail": "舊：https://www.liyispace.com\n新：https://www.liyispace.com/studios", "detected_at": "2026-12-04 10:41:21", "seen": 0, "source_url": "https://www.liyispace.com/studios", "studio": "Liyi Space 裏頤美學空間", "summary": "Liyi Space 裏頤美學空間 的巡檢網址換成更好的來源", "type": "source_found"}
+{"detail": "PONPAI 新上架", "detected_at": "2026-12-07 10:42:32", "seen": 0, "source_url": "https://ponpai.tw/studio/mistudio", "studio": "Mi Studio｜米攝影棚", "summary": "新開棚：Mi Studio｜米攝影棚（新北市中和區）", "type": "new_studio"}
