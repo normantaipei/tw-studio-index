@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21",
+ "generated": "2026-12-22",
  "studios": [
   {
    "name": "光棚 Chic Light",
@@ -807,10 +807,10 @@
    "features": "主題實景棚,適合個人寫真、寵物攝影、Cosplay、二次元角色還原。日式和風/復古歐風/公主/蘿莉塔;家景客廳、乾燥花、自然光區、浴室,主打「歐式古典棚」。點心飲水、掛燙機、道具租借。約750/hr。",
    "price": "官網：平日限定包場 1 小時 750 元，三小時起算，不接受分租及換人（人數上限 6 人）；PONPAI 標示 NT$750～950。",
    "status": "open",
-   "status_note": "2026-12-15：頁面可開，13張照片皆已收錄",
+   "status_note": "2026-12-22：PONPAI 頁面正常，13 張照片都已入庫，無公告",
    "notes": "(註:官網首頁示意圖為 Unsplash 圖庫,非實際場景)",
    "fb_only": false,
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-22",
    "sources": [
     {
      "kind": "official",
@@ -1212,10 +1212,10 @@
    "features": "17 坪小型白棚＋實景居家棚，NT$1500~2800；現代簡約、居家、北歐風；白棚、黑棚、背景紙、自然光、會議室、家景客廳、廚房吧檯；附平面車位",
    "price": "PONPAI 標示 NT$1500～NT$2800；有長期配合方案。",
    "status": "open",
-   "status_note": "2026-12-15：頁面可開，17張照片皆已收錄",
+   "status_note": "2026-12-22：PONPAI 頁面正常，17 張照片都已入庫，無公告",
    "notes": "",
    "fb_only": false,
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-22",
    "sources": [
     {
      "kind": "ponpai",
@@ -1711,17 +1711,38 @@
    "features": "餐酒館／咖啡廳店面實景，25 坪可容納 24 人，自然光，適合烹飪拍攝；NT$1500~2200",
    "price": "",
    "status": "open",
-   "status_note": "",
+   "status_note": "2026-12-22：PONPAI 頁面正常，是店面型實景棚（咖啡廳/餐廳/酒吧），25 坪，容納 24 人，NT$1500~2200，無公告",
    "notes": "",
    "fb_only": false,
-   "last_checked": "2026-12-19",
+   "last_checked": "2026-12-22",
    "sources": [
     {
      "kind": "ponpai",
      "url": "https://ponpai.tw/studio/whatslaspauce"
     }
    ],
-   "photos": []
+   "photos": [
+    {
+     "u": "https://asset.ponpai.tw/ponpai-prod/studio/906113ec-7a89-44a5-adbe-3dc4cd3bf06b",
+     "p": "img/What-s-La-Sauce/bde72d194fa9.webp"
+    },
+    {
+     "u": "https://asset.ponpai.tw/ponpai-prod/studio/f867b1af-2b60-4980-a3fa-5663c1515cef",
+     "p": "img/What-s-La-Sauce/a7f1667caf1f.webp"
+    },
+    {
+     "u": "https://asset.ponpai.tw/ponpai-prod/studio/4635aaac-42e5-4212-8c8d-cda12545fc76",
+     "p": "img/What-s-La-Sauce/195d9d92cca8.webp"
+    },
+    {
+     "u": "https://asset.ponpai.tw/ponpai-prod/studio/e3e742e9-d3cc-47b0-9b2a-49f4f2f27c0c",
+     "p": "img/What-s-La-Sauce/8bd8b0b1d862.webp"
+    },
+    {
+     "u": "https://asset.ponpai.tw/ponpai-prod/studio/3c736dfb-d082-48bf-a450-d3ab86589ac9",
+     "p": "img/What-s-La-Sauce/d7eb0f454184.webp"
+    }
+   ]
   },
   {
    "name": "U-KNOW PHOTOGRAPHY STUDIO",
@@ -2633,10 +2654,10 @@
    "features": "30坪居家實景棚，北歐/無印風，客廳、辦公室場景，自然光，容納25人，NT$2000，近捷運",
    "price": "PONPAI 標示 NT$2000（未註明計價單位）。",
    "status": "open",
-   "status_note": "2026-12-15：頁面可開，17張照片皆已收錄",
+   "status_note": "2026-12-22：PONPAI 頁面正常（特別推薦），17 張照片都已入庫，無公告",
    "notes": "",
    "fb_only": false,
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-22",
    "sources": [
     {
      "kind": "ponpai",
@@ -3201,10 +3222,10 @@
    "features": "自然光實景(永樂市場旁),日系校園風。教室棚(15組桌椅、粉筆板擦)、白窗棚、社團活動室棚、頹廢棚(監獄/水泥壁/塗鴉牆/RGB燈)。",
    "price": "教室棚平日650/假日800；白窗棚平日600/假日750；社團活動室棚平日500/假日650；頹廢棚平日650/假日800（元/小時）；教室棚+社團活動室棚合租 平日1000/假日1250",
    "status": "suspect_closed",
-   "status_note": "2026-12-15：棚景頁 HTTP 404，WebSearch 搜尋店名與地址無台北相關結果；仍無法確認，待人工確認",
+   "status_note": "2026-12-22：官網場景頁仍回 404；搜尋「Blanc studio 攝影棚 台北 大同區」找不到台北店的資料，維持疑似歇業",
    "notes": "",
    "fb_only": false,
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-22",
    "sources": [
     {
      "kind": "official",
@@ -4257,10 +4278,10 @@
    "features": "復古歐風/古董老件實景棚,18坪容6-7人。復古人像、古董婚紗禮服租售、老件租售,底片/數位皆可。含化妝更衣、蒸氣掛燙機。",
    "price": "PONPAI 標示 NT$750～NT$900。",
    "status": "open",
-   "status_note": "2026-12-15：頁面可開，4張照片皆已收錄",
+   "status_note": "2026-12-22：PONPAI 頁面正常，NT$750~900，4 張照片都已入庫，無公告",
    "notes": "",
    "fb_only": false,
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-22",
    "sources": [
     {
      "kind": "ponpai",
@@ -4302,10 +4323,10 @@
    "features": "面西南公寓實景棚，整片落地窗自然光，室內 20 坪（客廳、廚房、書櫃、鋼琴）＋室外露台 10 坪，每次僅一組客戶入場。平面 1,500–1,800/hr、動態 1,800–2,100/hr。",
    "price": "PONPAI 標示 NT$1350～NT$1890。",
    "status": "open",
-   "status_note": "2026-12-15：頁面可開，27張照片皆已收錄",
+   "status_note": "2026-12-22：PONPAI 頁面正常（特別推薦），27 張照片都已入庫，無公告",
    "notes": "",
    "fb_only": false,
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-22",
    "sources": [
     {
      "kind": "ponpai",
@@ -4759,10 +4780,10 @@
    "features": "40坪，小型白棚素棚＋實景。場景含浴室、咖啡廳餐廳、廚房吧檯、客廳、床景、梳化間、陽台頂樓。平面1200元/時（未稅，低消3小時）、動態3000元/時。",
    "price": "PONPAI 標示 NT$1200（未註明計價單位）；有學生方案。",
    "status": "open",
-   "status_note": "2026-12-15：頁面可開，24張照片皆已收錄",
+   "status_note": "2026-12-22：PONPAI 頁面正常，24 張照片都已入庫，無公告",
    "notes": "",
    "fb_only": false,
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-22",
    "sources": [
     {
      "kind": "ponpai",
@@ -5149,7 +5170,7 @@
    "status_note": "Google 地圖 5.0★(14 則評論)，標示 24 小時營業，無歇業標記；地圖登錄名稱含『古風攝影棚｜素背』",
    "notes": "公開查得的「芙邇娜 Fortuna」為婚禮攝影/新娘秘書服務(FB ubj601),並非可租借實景棚。以「芙邇娜攝影空間」為名的棚無任何非 FB 公開來源,建議向店家確認是否確為攝影棚。",
    "fb_only": false,
-   "last_checked": "2026-11-24",
+   "last_checked": "2026-12-22",
    "sources": [
     {
      "kind": "facebook",
@@ -6048,10 +6069,10 @@
    "features": "Cosplay 專屬,6主題棚——夢幻公主棚、工業棚/鏡面棚、萬用白棚、歐式書房庭院棚、蒸龐酒吧棚、居家日式棚。支援共棚與包棚,10:00-21:00。",
    "price": "PONPAI 標示 NT$300～NT$600（未註明計價單位）。",
    "status": "open",
-   "status_note": "2026-12-15：頁面可開，13張照片皆已收錄",
+   "status_note": "2026-12-22：PONPAI 頁面正常，13 張場景照都已入庫，無歇業公告",
    "notes": "",
    "fb_only": false,
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-22",
    "sources": [
     {
      "kind": "official",
@@ -7307,10 +7328,10 @@
    "features": "5大主題——竹敷丸(日式庭院)、黑魔女洋樓(歐式哥德)、史坦恩特教堂(中世紀)、錫安工業(工業科幻,靈感取自駭客任務)、純黑棚。工業/蒸氣龐克/復古歐風/奇幻/哥德/日式/科技。完全預約制。",
    "price": "五棚（含純黑棚）皆 NT$1,450/hr；超過建議人數每人 +200（不限時）、第二位攝影師 +500；煙霧機 +100/次；燈具 200～500/次。",
    "status": "open",
-   "status_note": "2026-12-15：官網可開，列竹敷丸、黑魔女洋樓、史坦恩特教堂（期間限定薔薇加冕至2027/6/30）、錫安工業、純黑棚（期間限定冬夜贈禮至2027/01/31），棚別皆已收錄",
+   "status_note": "2026-12-22：場景頁列竹敷丸、黑魔女洋樓、史坦恩特教堂、錫安工業、純黑棚，期間限定主題與 12/08 記錄的相同，無歇業公告",
    "notes": "日式 https://frontierstudiotw.com/images/rooms/j01.jpg (j01~j09) 歐式 https://frontierstudiotw.com/images/rooms/e25.jpg (e25~e36) 教堂 https://frontierstudiotw.com/images/rooms/c01.jpg (c01~c09) 工業/科幻 https://frontierstudiotw.com/images/rooms/f01.jpg (f01~f20) 黑棚 https://frontierstudiotw.com/images/rooms/b01.jpg",
    "fb_only": false,
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-22",
    "sources": [
     {
      "kind": "official",
@@ -8079,10 +8100,10 @@
    "features": "2021成立,主打水下攝影。一棚水棚(水缸2m×3m、水深約1.7m,約8坪)+奇幻書房飛棚;二棚彼岸花海棚(約4.8坪)。奇幻/泳池水景。近先嗇宮站。",
    "price": "官網未列場景租金，僅毛巾 $30/條（一棚）、髮網 $10/個。",
    "status": "open",
-   "status_note": "2026-12-15：官網可開，現行棚景6個皆已收錄；光植工坊12/20結束、黑彌撒與D實驗所12/27結束、骸骨之淵2027/1/10後改景、奧菲莉亞2027/1/31結束（尚未到期，下次留意撤景）",
+   "status_note": "2026-12-22：官網列奧菲莉亞（至 2027/01/31）、秋暮遺跡、骸骨之淵（2027/01/10 後改景）、神棄之所-黑彌撒與 D實驗所（皆 12/27 結束）；光植工坊已標示「本棚景已結束」",
    "notes": "",
    "fb_only": false,
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-22",
    "sources": [
     {
      "kind": "official",
@@ -8756,10 +8777,10 @@
    "features": "200坪實景大棚，明確標示適合 Cosplay 與婚紗；風格含復古歐風、居家、韓風、中東風；場景有拱門、客廳、酒吧、床景、老件、乾燥花、書房、壁爐、綠色植物。營業 10:00-21:00，週三公休。一般拍攝（婚紗/寫真/非商業Cosplay）2小時3,000、4小時4,500、8小時7,000；包棟14人以上5,000/hr。",
    "price": "PONPAI 標示 NT$875～NT$1500。",
    "status": "open",
-   "status_note": "2026-12-15：頁面可開，25張照片皆已收錄",
+   "status_note": "2026-12-22：PONPAI 頁面正常（特別推薦），25 張照片都已入庫，無公告",
    "notes": "",
    "fb_only": false,
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-22",
    "sources": [
     {
      "kind": "ponpai",
@@ -9781,10 +9802,10 @@
    "features": "專業實景,三棚 A/B/C,主打廣告/短影音/品牌形象。B棚旗艦跨樓層約350坪(辦公室、工業廢墟、家景);C棚含醫院掛號/手術室/病房、捷運、日式教室、頂樓庭院;A棚約50坪。支援 RED GEMINI 5K 及燈具租借。",
    "price": "B 棚：B4 綜合景 3500/hr、B5 辦公景 4000/hr、B6 工業/廢墟 3500/hr、B7 家景 4000/hr（皆起租 5 小時，陳設 2000/hr，電費＋垃圾處理費 200/hr，未稅）；每棚定金 5000 元不退；A 棚、C 棚頁面未列價格。",
    "status": "open",
-   "status_note": "2026-12-15：官網可開，A/B(B4-B7)/C棚資訊與地址未變，無歇業公告",
+   "status_note": "2026-12-22：FAQ 頁仍列 A棚、B棚（B4–B7）、C棚三處地址與租金，無歇業、搬遷公告",
    "notes": "",
    "fb_only": false,
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-22",
    "sources": [
     {
      "kind": "official",
@@ -11658,7 +11679,7 @@
    "status_note": "Google 地圖 4.7★(36 則評論)，無永久/暫時歇業標記，最新評論 3 個月前（『酷地方 裝飾跟氣氛很棒』）",
    "notes": "",
    "fb_only": false,
-   "last_checked": "2026-11-24",
+   "last_checked": "2026-12-22",
    "sources": [
     {
      "kind": "other",
@@ -12462,10 +12483,10 @@
    "features": "",
    "price": "兩棚擇一 $900/hr；三小時優惠 $2300/3hr；最少租借 2hr；超時 $400（超過 10 分鐘）；回傳返圖 5 張可折抵 $400（拍攝日起 1 個月內）。",
    "status": "open",
-   "status_note": "2026-12-15：官網可開，A棚異世界酒吧、和洋風浴池，預約制，地址艋舺大道132號3樓，無歇業公告",
+   "status_note": "2026-12-22：官網列 A棚異世界酒吧、和洋風浴池，兩棚擇一 $900/hr，仍有預約資訊，無歇業公告",
    "notes": "完全找不到 FB 以外公開來源。",
    "fb_only": true,
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-22",
    "sources": [
     {
      "kind": "official",
@@ -13836,7 +13857,7 @@
    "status_note": "Google 地圖 5.0★(26 則評論)，無歇業標記，最新評論 3 個月前",
    "notes": "僅 IG @xiaowei.456(登入牆),PONPAI 等平台無收錄。",
    "fb_only": true,
-   "last_checked": "2026-11-24",
+   "last_checked": "2026-12-22",
    "sources": [],
    "photos": []
   },
@@ -13905,10 +13926,10 @@
    "features": "中型白棚/素棚兼實景,復古歐風/復古風。梳化間、自然光、家景客廳、白/黑棚背景紙、無縫牆、乾燥花。約40坪兩拍攝區,無縫牆5.3m×7m×3.6m、15色背景紙、Godox 600w×4。容20-30人。平面800/時、動態1000/時,最低2小時。",
    "price": "PONPAI 標示 NT$800（未註明計價單位）。",
    "status": "open",
-   "status_note": "2026-12-15：頁面可開，9張照片皆已收錄",
+   "status_note": "2026-12-22：PONPAI 頁面正常，9 張照片都已入庫，無公告",
    "notes": "",
    "fb_only": false,
-   "last_checked": "2026-12-15",
+   "last_checked": "2026-12-22",
    "sources": [
     {
      "kind": "ponpai",
@@ -14323,7 +14344,7 @@
    "status_note": "Google 地圖 5.0★(4 則評論)，無歇業標記，最新評論 9 個月前（『會依照節日換場景』）",
    "notes": "",
    "fb_only": false,
-   "last_checked": "2026-11-24",
+   "last_checked": "2026-12-22",
    "sources": [
     {
      "kind": "ig",
@@ -15329,6 +15350,27 @@
     "exact": true
    },
    "s": 32
+  },
+  {
+   "id": 561,
+   "name": "店面實景棚(未命名)",
+   "desc": "店面咖啡廳餐廳型實景棚，酒吧吧檯、自然光，現代簡約／科技風，25 坪，可烹飪拍攝，NT$1500~2200",
+   "status": "active",
+   "period": "",
+   "price": "",
+   "tags": [
+    "咖啡廳",
+    "廚房",
+    "自然光",
+    "酒吧舞台",
+    "餐廳"
+   ],
+   "photo": {
+    "p": "img/What-s-La-Sauce/bde72d194fa9.webp",
+    "u": "https://asset.ponpai.tw/ponpai-prod/studio/906113ec-7a89-44a5-adbe-3dc4cd3bf06b",
+    "exact": true
+   },
+   "s": 19
   },
   {
    "id": 501,
@@ -19099,7 +19141,7 @@
    "id": 381,
    "name": "光植工坊",
    "desc": "二棚實景場景",
-   "status": "limited",
+   "status": "gone",
    "period": "2026/01/24～結束未定",
    "price": "",
    "tags": [
