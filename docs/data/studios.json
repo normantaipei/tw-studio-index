@@ -3297,8 +3297,8 @@
    "address": "台北市大同區南京西路211-1號5樓(入口在民樂街)",
    "features": "自然光實景(永樂市場旁),日系校園風。教室棚(15組桌椅、粉筆板擦)、白窗棚、社團活動室棚、頹廢棚(監獄/水泥壁/塗鴉牆/RGB燈)。",
    "price": "教室棚平日650/假日800；白窗棚平日600/假日750；社團活動室棚平日500/假日650；頹廢棚平日650/假日800（元/小時）；教室棚+社團活動室棚合租 平日1000/假日1250",
-   "status": "suspect_closed",
-   "status_note": "2026-12-22：官網場景頁仍回 404；搜尋「Blanc studio 攝影棚 台北 大同區」找不到台北店的資料，維持疑似歇業",
+   "status": "unknown",
+   "status_note": "2026-12-25：舊官網 weebly 已關閉，但 Google 地圖仍顯示營業中；未找到新官網，待人工確認",
    "notes": "",
    "fb_only": false,
    "last_checked": "2026-12-22",
@@ -4813,8 +4813,8 @@
    "address": "台北市松山區八德路四段166號3F(原京華城旁)",
    "features": "Cosplay 專用歐式實景,期間限定主題輪換。走廊(南歐鄉村)、酒館棚、教堂棚(星空迴廊)、書房棚、黑棚(海底廢墟)。平日5000/3hr起、假日7000/3hr起。",
    "price": "",
-   "status": "suspect_closed",
-   "status_note": "2026-12-25：官網與 PONPAI 店家頁皆 404，搜尋查無近況，需人工確認",
+   "status": "open",
+   "status_note": "2026-12-25：Google 地圖顯示營業中；官網已搬到 caminophotostudio.wixsite.com，舊 weebly 站已關閉",
    "notes": "",
    "fb_only": false,
    "last_checked": "2026-12-25",
@@ -5534,15 +5534,15 @@
    "address": "台南東區(官網未公開明確門牌)",
    "features": "小型創作棚,10+特殊棚景:天台、和風鶴棚、探險家閣樓、小房間、臥室、魚缸、素背景、薔薇花房、廢土電子終端、夢境放映室。人像創作/團拍/Cosplay。神牛/COMET 燈具、C-stand、監看螢幕。平假日約600/hr,上限4人。",
    "price": "",
-   "status": "suspect_closed",
-   "status_note": "2026-12-24：官網仍 404，WebSearch 查不到此店資料；未見歇業公告，維持疑似，待人工確認",
+   "status": "open",
+   "status_note": "2026-12-25：官方 IG 2026-12-08 仍有發文；官網已搬到 twilightsuru.wixsite.com，舊 weebly 站已關閉",
    "notes": "",
    "fb_only": false,
    "last_checked": "2026-12-24",
    "sources": [
     {
      "kind": "official",
-     "url": "https://twilightsuru.weebly.com/"
+     "url": "https://twilightsuru.wixsite.com/my-site"
     },
     {
      "kind": "other",
@@ -5585,6 +5585,94 @@
     {
      "u": "https://www.instagram.com/tainan_twilight_studio/p/DKy3J6MzIsX/",
      "p": "img/曙暮光工作室/19bf617d9090.webp"
+    },
+    {
+     "u": "https://static.wixstatic.com/media/a4a695_90ac9d3dad354eb6aaf96d90a0b66b9c~mv2.jpg",
+     "p": "img/曙暮光工作室/b4c189fcc921.webp"
+    },
+    {
+     "u": "https://static.wixstatic.com/media/a4a695_fcc371aec1134cc8bec63f452e8bae7b~mv2.jpg",
+     "p": "img/曙暮光工作室/1df0f420cf6e.webp"
+    },
+    {
+     "u": "https://static.wixstatic.com/media/a4a695_960d7c08064042d9bf3b6679b513b856~mv2.jpg",
+     "p": "img/曙暮光工作室/c7098f591a76.webp"
+    },
+    {
+     "u": "https://static.wixstatic.com/media/a4a695_475330c9d28f465b8222c516d2b3c59d~mv2.jpg",
+     "p": "img/曙暮光工作室/18b1a27b3c28.webp"
+    },
+    {
+     "u": "https://static.wixstatic.com/media/a4a695_80840cb9267d458a98c63311ba797c4a~mv2.jpg",
+     "p": "img/曙暮光工作室/6ed8829e54f6.webp"
+    },
+    {
+     "u": "https://static.wixstatic.com/media/a4a695_b65624f67b8b456b92217c1e3e337ecf~mv2.jpg",
+     "p": "img/曙暮光工作室/5a833c7418fc.webp"
+    },
+    {
+     "u": "https://static.wixstatic.com/media/a4a695_a023e719142f41adadf8e51f3910e909~mv2.jpg",
+     "p": "img/曙暮光工作室/9aab1e7f8d5d.webp"
+    },
+    {
+     "u": "https://static.wixstatic.com/media/a4a695_a83b56ded59b4cbdbcc55de9754d451d~mv2.jpg",
+     "p": "img/曙暮光工作室/93decc9f2734.webp"
+    },
+    {
+     "u": "https://static.wixstatic.com/media/a4a695_bc7030271c0846e3bbf3f3659efa29c0~mv2.jpg",
+     "p": "img/曙暮光工作室/4b0165c2228d.webp"
+    },
+    {
+     "u": "https://static.wixstatic.com/media/a4a695_8bf09e1d0381489da3da48005faeec74~mv2.jpg",
+     "p": "img/曙暮光工作室/125ba7ed7afc.webp"
+    },
+    {
+     "u": "https://static.wixstatic.com/media/a4a695_f6d8ecc030c344d1bdd10415646c7b4d~mv2.jpg",
+     "p": "img/曙暮光工作室/6970249732cb.webp"
+    },
+    {
+     "u": "https://static.wixstatic.com/media/a4a695_6a35e98416214a72bd004f048db7f994~mv2.jpg",
+     "p": "img/曙暮光工作室/7c6bce8f6cac.webp"
+    },
+    {
+     "u": "https://static.wixstatic.com/media/a4a695_39475ddec2ac4e889f3cd6ab4b34220f~mv2.jpg",
+     "p": "img/曙暮光工作室/7d3e739d41e0.webp"
+    },
+    {
+     "u": "https://static.wixstatic.com/media/a4a695_d9d23f6e9200492bb4083afc3df0e7d0~mv2.jpg",
+     "p": "img/曙暮光工作室/6fac455e0dde.webp"
+    },
+    {
+     "u": "https://static.wixstatic.com/media/a4a695_b73907e27de64a398d29bd1472cc7e5d~mv2.jpg",
+     "p": "img/曙暮光工作室/4537a57e0f96.webp"
+    },
+    {
+     "u": "https://static.wixstatic.com/media/a4a695_012afba0b93742458bccf73b37071b95~mv2.jpg",
+     "p": "img/曙暮光工作室/bb9373793ac4.webp"
+    },
+    {
+     "u": "https://static.wixstatic.com/media/a4a695_a73127c52cba4887b9da0e9ccc5918e9~mv2.jpg",
+     "p": "img/曙暮光工作室/668634536a24.webp"
+    },
+    {
+     "u": "https://static.wixstatic.com/media/a4a695_f0bb1d4a777e4ee19510c126f5f27590~mv2.jpg",
+     "p": "img/曙暮光工作室/fab0afa40164.webp"
+    },
+    {
+     "u": "https://static.wixstatic.com/media/a4a695_275efd3ef47c40d2af7be5566a2bef8a~mv2.jpg",
+     "p": "img/曙暮光工作室/f2935412ef4c.webp"
+    },
+    {
+     "u": "https://static.wixstatic.com/media/a4a695_ea17233f2eb94398b78d553142779b9b~mv2.jpg",
+     "p": "img/曙暮光工作室/38302a8d8e5f.webp"
+    },
+    {
+     "u": "https://static.wixstatic.com/media/a4a695_14f7cb45fad04dc5b736ac230b5ac0a6~mv2.jpg",
+     "p": "img/曙暮光工作室/5c4b086ef4b0.webp"
+    },
+    {
+     "u": "https://static.wixstatic.com/media/a4a695_09003164428f4681b40481b08e824fa4~mv2.jpg",
+     "p": "img/曙暮光工作室/48a1511f0746.webp"
     }
    ]
   },
@@ -6327,8 +6415,8 @@
    "address": "台南市東區大同路二段95-3號2F、3F;06-2149646",
    "features": "2018開業,棚主 cos 出身,共棚制約10主題場景。梳妝室、大正浪漫、吉原遊廓、首爾房、HYGGE日光、悼夜之詩、黑棚、背景布區。Cosplay/人像/商攝/婚紗/寫真。台南屬親民價。",
    "price": "加購：煙霧機 150 元/次、背景布 100 元/次、神牛閃光燈 350 元/次（租棚費見官網費用說明頁）",
-   "status": "suspect_closed",
-   "status_note": "2026-12-23：官網與 PONPAI 頁仍都是 404；未見歇業公告，維持疑似，待人工確認",
+   "status": "open",
+   "status_note": "2026-12-25：官網已搬到 keizustudio2018-site.github.io（Google 地圖商家資料連到此站），舊 weebly 站已關閉",
    "notes": "",
    "fb_only": false,
    "last_checked": "2026-12-23",
@@ -6388,8 +6476,8 @@
    "address": "嘉義市西區西榮街213號",
    "features": "2015創立的 Cosplay 主題實景棚,裝潢擺設皆棚主手工打造。4主題場景:總督書房、愛麗絲的宴會廳、龍鳳閣(中式)、中東棚。歐式書房/歐風宴會廳/中式古典。距嘉義火車站後站步行約6分。",
    "price": "",
-   "status": "suspect_closed",
-   "status_note": "2026-12-24：官網仍 404，WebSearch 查不到此店資料；未見歇業公告，維持疑似，待人工確認",
+   "status": "open",
+   "status_note": "2026-12-25：Google 地圖顯示營業中；官網已搬到 kagestudio7.wordpress.com，舊 weebly 站已關閉",
    "notes": "",
    "fb_only": false,
    "last_checked": "2026-12-24",
@@ -9951,8 +10039,8 @@
    "address": "新北市新店區民權路42巷47弄6號一樓",
    "features": "主題實景5場景——日式棚、舞台景、中式燈籠·紫藤、異域棚、工業。近大坪林站1號出口。完全預約制。歐式/煉金場景平日600-700/hr、假日750-850/hr。",
    "price": "",
-   "status": "suspect_closed",
-   "status_note": "2026-12-21：官網仍 404；搜尋「Ryu's Alley 攝影棚 新店」無近期相關結果。",
+   "status": "unknown",
+   "status_note": "2026-12-25：舊官網 weebly 已關閉，但 Google 地圖仍顯示營業中；未找到新官網，待人工確認",
    "notes": "",
    "fb_only": false,
    "last_checked": "2026-12-21",
@@ -11164,10 +11252,6 @@
     {
      "kind": "booking",
      "url": "https://tinybot.cc/shelflife/"
-    },
-    {
-     "kind": "official",
-     "url": "https://www.shelflife-studio.com/"
     },
     {
      "kind": "official",
@@ -12587,16 +12671,12 @@
    "address": "新北市永和區水源街27巷12號1樓(近永安市場站);02-2924-4139",
    "features": "三大棚景——彩繪玻璃窗教堂棚、防水黑棚(鏡面地板)、咖啡廳棚。Cosplay/自助婚紗/網拍。平日550/hr、假日650/hr。",
    "price": "",
-   "status": "suspect_closed",
-   "status_note": "2026-12-19：官網仍 404，搜尋查無近況",
+   "status": "open",
+   "status_note": "2026-12-25：官方粉專 2026-12-12 仍有發文，由疑似歇業改回營業中；舊官網 weebly 已關閉",
    "notes": "",
    "fb_only": false,
    "last_checked": "2026-12-19",
    "sources": [
-    {
-     "kind": "official",
-     "url": "http://skyceiling9.weebly.com/26842262232017132057.html"
-    },
     {
      "kind": "fb",
      "url": "https://www.facebook.com/%E9%9B%B2%E4%B8%8A%E5%A4%A9%E8%8A%B1%E6%9D%BF%E6%94%9D%E5%BD%B1%E6%A3%9A-515028031980482/"
@@ -12614,6 +12694,14 @@
     {
      "u": "https://skyceiling9.weebly.com/uploads/6/3/8/8/63889309/5237069_orig.jpg",
      "p": "img/雲上天花板/323b1f830183.webp"
+    },
+    {
+     "u": "https://www.facebook.com/photo/?fbid=1697097639093431",
+     "p": "img/雲上天花板/56127b2b57d6.webp"
+    },
+    {
+     "u": "https://www.facebook.com/photo/?fbid=1697097649093430",
+     "p": "img/雲上天花板/a28826aef5df.webp"
     }
    ]
   },
@@ -13018,16 +13106,12 @@
    "address": "桃園市桃園區大同路11號5樓之1(站前金幹線大樓,火車站萬壽路出口步行3分)",
    "features": "桃園火車站前自助棚拍,沉浸式實景。古風竹蓮居、站前快餐店、日系客廳、浪漫花園房;12套服裝可加租(每套約400元)。10:00-22:00。",
    "price": "梳妝區非預約時段 150元/半小時或 250元/小時",
-   "status": "suspect_closed",
-   "status_note": "2026-12-25：官網棚別頁與首頁皆 404，搜尋查無近況，需人工確認",
+   "status": "open",
+   "status_note": "2026-12-25：Google 地圖顯示營業中，官方粉專持續更新（2026-11-27 公告聖誕棚景延長到除夕）；舊官網 weebly 已關閉",
    "notes": "",
    "fb_only": false,
    "last_checked": "2026-12-25",
    "sources": [
-    {
-     "kind": "official",
-     "url": "https://stationstudio.weebly.com/"
-    },
     {
      "kind": "fb",
      "url": "https://www.facebook.com/StationStudio2.0"
@@ -13041,6 +13125,18 @@
     {
      "u": "https://stationstudio.weebly.com/uploads/1/0/0/8/100851098/s-3811741522_orig.jpg",
      "p": "img/站前攝影棚/3c5f9e8a3241.webp"
+    },
+    {
+     "u": "https://www.facebook.com/photo/?fbid=1027578333698825",
+     "p": "img/站前攝影棚/fff1e27d0371.webp"
+    },
+    {
+     "u": "https://www.facebook.com/photo/?fbid=1028473876942604",
+     "p": "img/站前攝影棚/688866c3cb4d.webp"
+    },
+    {
+     "u": "https://www.facebook.com/photo/?fbid=1027578467032145",
+     "p": "img/站前攝影棚/06ebeb48e4b1.webp"
     }
    ]
   },
@@ -20710,7 +20806,11 @@
     "庭園",
     "自助棚"
    ],
-   "photo": null,
+   "photo": {
+    "p": "img/站前攝影棚/688866c3cb4d.webp",
+    "u": "https://www.facebook.com/photo/?fbid=1028473876942604",
+    "exact": false
+   },
    "s": 119
   },
   {
@@ -20726,7 +20826,26 @@
     "自助棚",
     "餐廳"
    ],
-   "photo": null,
+   "photo": {
+    "p": "img/站前攝影棚/06ebeb48e4b1.webp",
+    "u": "https://www.facebook.com/photo/?fbid=1027578467032145",
+    "exact": false
+   },
+   "s": 119
+  },
+  {
+   "id": 575,
+   "name": "聖誕森林小屋",
+   "desc": "聖誕主題限定棚景：雪地樹林、小木屋、壁爐",
+   "status": "limited",
+   "period": "2026/10/30～2027 除夕",
+   "price": "",
+   "tags": [],
+   "photo": {
+    "p": "img/站前攝影棚/fff1e27d0371.webp",
+    "u": "https://www.facebook.com/photo/?fbid=1027578333698825",
+    "exact": true
+   },
    "s": 119
   },
   {
@@ -23763,7 +23882,11 @@
     "單色背景",
     "白棚"
    ],
-   "photo": null,
+   "photo": {
+    "p": "img/曙暮光工作室/7d3e739d41e0.webp",
+    "u": "https://static.wixstatic.com/media/a4a695_39475ddec2ac4e889f3cd6ab4b34220f~mv2.jpg",
+    "exact": true
+   },
    "s": 59
   },
   {
@@ -23797,6 +23920,21 @@
    "photo": {
     "p": "img/曙暮光工作室/19bf617d9090.webp",
     "u": "https://www.instagram.com/tainan_twilight_studio/p/DKy3J6MzIsX/",
+    "exact": true
+   },
+   "s": 59
+  },
+  {
+   "id": 576,
+   "name": "辦公室",
+   "desc": "復古電腦桌、檔案櫃與大型植栽的老辦公室場景",
+   "status": "active",
+   "period": "",
+   "price": "",
+   "tags": [],
+   "photo": {
+    "p": "img/曙暮光工作室/5c4b086ef4b0.webp",
+    "u": "https://static.wixstatic.com/media/a4a695_14f7cb45fad04dc5b736ac230b5ac0a6~mv2.jpg",
     "exact": true
    },
    "s": 59
