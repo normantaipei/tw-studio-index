@@ -12702,6 +12702,10 @@
     {
      "u": "https://www.facebook.com/photo/?fbid=1697097649093430",
      "p": "img/雲上天花板/a28826aef5df.webp"
+    },
+    {
+     "u": "http://skyceiling9.weebly.com/uploads/6/3/8/8/63889309/786149_orig.jpg",
+     "p": "img/雲上天花板/b78ebb07b0d6.webp"
     }
    ]
   },
@@ -13121,6 +13125,10 @@
     {
      "u": "https://stationstudio.weebly.com/uploads/1/0/0/8/100851098/28_orig.jpg",
      "p": "img/站前攝影棚/d0af67b600fc.webp"
+    },
+    {
+     "u": "https://stationstudio.weebly.com/uploads/1/0/0/8/100851098/444_orig.jpg",
+     "p": "img/站前攝影棚/6e9e5334f89d.webp"
     },
     {
      "u": "https://stationstudio.weebly.com/uploads/1/0/0/8/100851098/s-3811741522_orig.jpg",
@@ -20520,9 +20528,9 @@
     "黑棚"
    ],
    "photo": {
-    "p": "img/雲上天花板/0a783c7650e4.webp",
-    "u": "http://skyceiling9.weebly.com/uploads/6/3/8/8/63889309/3815116_orig.jpg",
-    "exact": false
+    "p": "img/雲上天花板/b78ebb07b0d6.webp",
+    "u": "http://skyceiling9.weebly.com/uploads/6/3/8/8/63889309/786149_orig.jpg",
+    "exact": true
    },
    "s": 114
   },
@@ -20789,9 +20797,9 @@
     "自助棚"
    ],
    "photo": {
-    "p": "img/站前攝影棚/3c5f9e8a3241.webp",
-    "u": "https://stationstudio.weebly.com/uploads/1/0/0/8/100851098/s-3811741522_orig.jpg",
-    "exact": false
+    "p": "img/站前攝影棚/6e9e5334f89d.webp",
+    "u": "https://stationstudio.weebly.com/uploads/1/0/0/8/100851098/444_orig.jpg",
+    "exact": true
    },
    "s": 119
   },
@@ -20807,8 +20815,8 @@
     "自助棚"
    ],
    "photo": {
-    "p": "img/站前攝影棚/688866c3cb4d.webp",
-    "u": "https://www.facebook.com/photo/?fbid=1028473876942604",
+    "p": "img/站前攝影棚/3c5f9e8a3241.webp",
+    "u": "https://stationstudio.weebly.com/uploads/1/0/0/8/100851098/s-3811741522_orig.jpg",
     "exact": false
    },
    "s": 119
@@ -20827,8 +20835,8 @@
     "餐廳"
    ],
    "photo": {
-    "p": "img/站前攝影棚/06ebeb48e4b1.webp",
-    "u": "https://www.facebook.com/photo/?fbid=1027578467032145",
+    "p": "img/站前攝影棚/688866c3cb4d.webp",
+    "u": "https://www.facebook.com/photo/?fbid=1028473876942604",
     "exact": false
    },
    "s": 119
