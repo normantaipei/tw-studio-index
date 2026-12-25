@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24",
+ "generated": "2026-12-25",
  "studios": [
   {
    "name": "光棚 Chic Light",
@@ -7892,8 +7892,22 @@
    "notes": "完全找不到 FB 以外公開來源(無官網、無 PONPAI)。",
    "fb_only": true,
    "last_checked": "2026-12-23",
-   "sources": [],
-   "photos": []
+   "sources": [
+    {
+     "kind": "fb",
+     "url": "https://www.facebook.com/changchiaostudio/"
+    }
+   ],
+   "photos": [
+    {
+     "u": "https://www.facebook.com/photo/?fbid=122241352910368738",
+     "p": "img/一念閣/a59a2e30a1da.webp"
+    },
+    {
+     "u": "https://www.facebook.com/photo/?fbid=122241750818368738",
+     "p": "img/一念閣/092ee4a430df.webp"
+    }
+   ]
   },
   {
    "name": "不醒人室",
@@ -9506,8 +9520,18 @@
    "notes": "完全找不到 FB 以外公開來源。",
    "fb_only": true,
    "last_checked": "2026-12-19",
-   "sources": [],
-   "photos": []
+   "sources": [
+    {
+     "kind": "fb",
+     "url": "https://www.facebook.com/people/Kuros-Cuberar/61565761195620/"
+    }
+   ],
+   "photos": [
+    {
+     "u": "https://www.facebook.com/photo/?fbid=122095105154525373",
+     "p": "img/Kuro-s-Cube-rar/7dd55581114b.webp"
+    }
+   ]
   },
   {
    "name": "佬。棚",
@@ -14417,6 +14441,14 @@
     {
      "u": "https://lh3.googleusercontent.com/gps-cs-s/AHRPTWnI0LQ69Nqco5JQeExEykcdSMo7D4TPbV6_1BA4EuTjzMg8gP4tmQQhhV3e5lucRu1AqCle0PGSEnAqetP3kKH3Aa3je3hSIRJEFnssiOZn5WCgP2EUToNOTMDPsvIAdfnX5PXkOw=w800-h600-k-no",
      "p": null
+    },
+    {
+     "u": "https://www.facebook.com/photo/?fbid=1755352469933226",
+     "p": "img/ABS攝度空間/af3c0682be31.webp"
+    },
+    {
+     "u": "https://www.facebook.com/photo/?fbid=1755352249933248",
+     "p": "img/ABS攝度空間/d673e7d86300.webp"
     }
    ]
   }
