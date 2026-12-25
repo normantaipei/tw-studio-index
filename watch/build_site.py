@@ -18,9 +18,10 @@ for s in c.execute("SELECT * FROM studios ORDER BY city, district, name").fetcha
         status_note=s["status_note"] or "", notes=s["notes"] or "", fb_only=bool(s["fb_only"]),
         last_checked=s["last_checked"] or "", sources=[], photos=[])
     studios_by_key[s["id"]] = studios[s["id"]]
-for x in c.execute("SELECT studio_id,kind,url FROM sources ORDER BY is_primary DESC, id").fetchall():
+for x in c.execute("SELECT studio_id,kind,url FROM sources WHERE COALESCE(last_status,'')<>'dead' ORDER BY is_primary DESC, id").fetchall():
     if x["studio_id"] in studios: studios[x["studio_id"]]["sources"].append({"kind": x["kind"], "url": x["url"]})
-for x in c.execute("SELECT studio_id,url,local_path FROM photos ORDER BY id").fetchall():
+# 只用本機有檔的照片：死連結、Google 地圖外連圖（403）放上去只會是破圖，還會擋住後面的好圖
+for x in c.execute("SELECT studio_id,url,local_path FROM photos WHERE COALESCE(local_path,'')<>'' ORDER BY id").fetchall():
     if x["studio_id"] in studios:
         studios[x["studio_id"]]["photos"].append({"u": x["url"], "p": x["local_path"] or None})
 
@@ -38,7 +39,7 @@ for r in _rows:
         tags=sorted(x[0] for x in c.execute(
             "SELECT t.name FROM room_tags rt JOIN tags t ON t.id=rt.tag_id WHERE rt.room_id=?", (r["id"],)).fetchall()),
         photos=[{"u": x[0], "p": x[1] or None} for x in
-                c.execute("SELECT url, local_path FROM photos WHERE room_id=? ORDER BY id", (r["id"],)).fetchall()]))
+                c.execute("SELECT url, local_path FROM photos WHERE room_id=? AND COALESCE(local_path,'')<>'' ORDER BY id", (r["id"],)).fetchall()]))
 
 # 照片分配：每個棚最多一張，同店不重複。
 # 1) 有 room_id 的照片 → 歸該棚，標 exact（確定是這個棚）

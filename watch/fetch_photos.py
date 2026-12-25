@@ -36,6 +36,16 @@ def safe_url(url):
                                     urllib.parse.quote(p.path, safe="/%"),
                                     urllib.parse.quote(p.query, safe="=&%+"), p.fragment))
 
+def full_url(url):
+    """Wix 頁面原始碼裡常是載入前的模糊縮圖（w_147…,blur_2），換成同一張的大圖。"""
+    m = re.search(r"static\.wixstatic\.com/media/([^/?#]+)/v1/", url)
+    return f"https://static.wixstatic.com/media/{m.group(1)}/v1/fit/w_1200,h_1200,q_85/{m.group(1)}" if m else url
+
+def long_side(path):
+    r = subprocess.run(["sips", "-g", "pixelWidth", "-g", "pixelHeight", path], capture_output=True, text=True)
+    n = [int(x) for x in re.findall(r"pixel(?:Width|Height): (\d+)", r.stdout)]
+    return max(n) if n else None
+
 def convert(src, dst):
     """把 src 轉成 640px 長邊的 webp。依序嘗試 sips(macOS) / cwebp / Pillow。"""
     if have("sips"):
@@ -88,15 +98,20 @@ def main():
             c.execute("UPDATE photos SET local_path=?, fetch_error=NULL, fetched_at=date('now','localtime') WHERE id=?", (rel, r["id"]))
             con.commit(); ok += 1; continue
         try:
-            req = urllib.request.Request(safe_url(r["url"]), headers={"User-Agent": UA})
+            req = urllib.request.Request(safe_url(full_url(r["url"])), headers={"User-Agent": UA})
             with urllib.request.urlopen(req, timeout=25) as resp:
                 data = resp.read()
             if len(data) < 2000:
                 raise RuntimeError("檔案太小，可能不是圖片")
             with tempfile.NamedTemporaryFile(delete=False, suffix=".bin") as tf:
                 tf.write(data); tmp = tf.name
-            convert(tmp, dst)
-            os.unlink(tmp)
+            try:
+                side = long_side(tmp) if have("sips") else None
+                if side and side < 300:
+                    raise RuntimeError(f"只有 {side}px，是載入前的占位縮圖，不收")
+                convert(tmp, dst)
+            finally:
+                os.unlink(tmp)
             c.execute("UPDATE photos SET local_path=?, fetch_error=NULL, fetched_at=date('now','localtime') WHERE id=?", (rel, r["id"]))
             ok += 1
             print(f"  [{i}/{len(rows)}] {r['studio']} → {rel} ({os.path.getsize(dst)//1024}KB)")
