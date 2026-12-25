@@ -3661,9 +3661,26 @@
     {
      "kind": "ig",
      "url": "https://www.instagram.com/p/C62tsCPOn9R/"
+    },
+    {
+     "kind": "fb",
+     "url": "https://www.facebook.com/profile.php?id=100095162026520"
     }
    ],
-   "photos": []
+   "photos": [
+    {
+     "u": "https://www.facebook.com/photo/?fbid=826302133885180",
+     "p": "img/今天不想拍照-Lazy-Studio/b65d52cfdad5.webp"
+    },
+    {
+     "u": "https://www.facebook.com/photo/?fbid=826302197218507",
+     "p": "img/今天不想拍照-Lazy-Studio/d36b41798cca.webp"
+    },
+    {
+     "u": "https://www.facebook.com/photo/?fbid=826302213885172",
+     "p": "img/今天不想拍照-Lazy-Studio/70f2b5ee93e3.webp"
+    }
+   ]
   },
   {
    "name": "斗室",
@@ -5133,8 +5150,26 @@
    "notes": "完全找不到 FB 以外公開來源。",
    "fb_only": true,
    "last_checked": "2026-12-21",
-   "sources": [],
-   "photos": []
+   "sources": [
+    {
+     "kind": "fb",
+     "url": "https://www.facebook.com/profile.php?id=61571566814846"
+    }
+   ],
+   "photos": [
+    {
+     "u": "https://www.facebook.com/photo/?fbid=122128902068718893",
+     "p": "img/粉紅直播電競棚/1b269439f6e3.webp"
+    },
+    {
+     "u": "https://www.facebook.com/photo/?fbid=122128902320718893",
+     "p": "img/粉紅直播電競棚/144db3428582.webp"
+    },
+    {
+     "u": "https://www.facebook.com/photo/?fbid=122128901384718893",
+     "p": "img/粉紅直播電競棚/cce55cfe129f.webp"
+    }
+   ]
   },
   {
    "name": "萬青｜實景攝影棚",
@@ -5225,9 +5260,26 @@
     {
      "kind": "facebook",
      "url": "https://www.facebook.com/people/%E8%8A%99%E9%82%87%E5%A8%9C%E6%94%9D%E5%BD%B1%E7%A9%BA%E9%96%93/100063849053410/"
+    },
+    {
+     "kind": "fb",
+     "url": "https://www.facebook.com/p/%E8%8A%99%E9%82%87%E5%A8%9CFortuna%E6%94%9D%E5%BD%B1%E6%A3%9A-61577616878566/"
+    },
+    {
+     "kind": "fb",
+     "url": "https://www.facebook.com/profile.php?id=61577616878566"
     }
    ],
-   "photos": []
+   "photos": [
+    {
+     "u": "https://www.facebook.com/photo/?fbid=122193892088920562",
+     "p": "img/芙邇娜攝影空間/23f048d07399.webp"
+    },
+    {
+     "u": "https://www.facebook.com/photo/?fbid=122193892112920562",
+     "p": "img/芙邇娜攝影空間/ff133ffab0df.webp"
+    }
+   ]
   },
   {
    "name": "豆吉寫真館",
@@ -6537,7 +6589,12 @@
    "notes": "完全找不到任何非 Facebook 公開來源(多組關鍵字在 Google/PONPAI/部落格/商家頁皆無命中)。唯一入口為 FB `zuigu`(登入牆)。無法取得地址、場景描述或場景照。建議直接向推薦者取得聯繫方式。",
    "fb_only": true,
    "last_checked": "2026-12-19",
-   "sources": [],
+   "sources": [
+    {
+     "kind": "fb",
+     "url": "https://www.facebook.com/zuigu/"
+    }
+   ],
    "photos": []
   },
   {
@@ -12148,8 +12205,22 @@
    "notes": "完全找不到 FB 以外公開來源。",
    "fb_only": true,
    "last_checked": "2026-12-24",
-   "sources": [],
-   "photos": []
+   "sources": [
+    {
+     "kind": "fb",
+     "url": "https://www.facebook.com/profile.php?id=61586990061683"
+    }
+   ],
+   "photos": [
+    {
+     "u": "https://www.facebook.com/photo/?fbid=122140664955233002",
+     "p": "img/霜觀雨-studio/41c0677a7e3a.webp"
+    },
+    {
+     "u": "https://www.facebook.com/photo/?fbid=122140664829233002",
+     "p": "img/霜觀雨-studio/76024be42d1b.webp"
+    }
+   ]
   },
   {
    "name": "森沐影像空間",
@@ -13916,9 +13987,54 @@
     {
      "kind": "ponpai",
      "url": "https://ponpai.tw/shop/"
+    },
+    {
+     "kind": "fb",
+     "url": "https://www.facebook.com/VANDIA.Gua/"
     }
    ],
-   "photos": []
+   "photos": [
+    {
+     "u": "https://www.facebook.com/photo/?fbid=2279262939019205",
+     "p": "img/梵帝雅/bd0d1e2980f1.webp"
+    },
+    {
+     "u": "https://www.facebook.com/photo/?fbid=2279262949019204",
+     "p": "img/梵帝雅/694f932688b1.webp"
+    },
+    {
+     "u": "https://www.facebook.com/photo/?fbid=2279262969019202",
+     "p": "img/梵帝雅/86f8180d5582.webp"
+    },
+    {
+     "u": "https://www.facebook.com/photo/?fbid=2279262985685867",
+     "p": "img/梵帝雅/08e6def3a996.webp"
+    },
+    {
+     "u": "https://www.facebook.com/photo/?fbid=2279262682352564",
+     "p": "img/梵帝雅/6a1b427c9d19.webp"
+    },
+    {
+     "u": "https://www.facebook.com/photo/?fbid=2279262712352561",
+     "p": "img/梵帝雅/128b385c3888.webp"
+    },
+    {
+     "u": "https://www.facebook.com/photo/?fbid=2279262739019225",
+     "p": "img/梵帝雅/53099e5a382a.webp"
+    },
+    {
+     "u": "https://www.facebook.com/photo/?fbid=2279262782352554",
+     "p": "img/梵帝雅/6ec6d97866f2.webp"
+    },
+    {
+     "u": "https://www.facebook.com/photo/?fbid=2279262849019214",
+     "p": "img/梵帝雅/21569e9f09fc.webp"
+    },
+    {
+     "u": "https://www.facebook.com/photo/?fbid=2279262869019212",
+     "p": "img/梵帝雅/b7aaebe839a2.webp"
+    }
+   ]
   },
   {
    "name": "456樓攝影棚",
@@ -13932,7 +14048,16 @@
    "notes": "僅 IG @xiaowei.456(登入牆),PONPAI 等平台無收錄。",
    "fb_only": true,
    "last_checked": "2026-12-22",
-   "sources": [],
+   "sources": [
+    {
+     "kind": "fb",
+     "url": "https://www.facebook.com/p/456%E6%A8%93-%E6%94%9D%E5%BD%B1%E6%A3%9A-61560389668313/"
+    },
+    {
+     "kind": "fb",
+     "url": "https://www.facebook.com/profile.php?id=61560389668313"
+    }
+   ],
    "photos": []
   },
   {
@@ -16578,7 +16703,11 @@
     "科技未來",
     "網美風"
    ],
-   "photo": null,
+   "photo": {
+    "p": "img/粉紅直播電競棚/1b269439f6e3.webp",
+    "u": "https://www.facebook.com/photo/?fbid=122128902068718893",
+    "exact": true
+   },
    "s": 52
   },
   {
@@ -20086,7 +20215,11 @@
     "白棚",
     "自然光"
    ],
-   "photo": null,
+   "photo": {
+    "p": "img/霜觀雨-studio/76024be42d1b.webp",
+    "u": "https://www.facebook.com/photo/?fbid=122140664829233002",
+    "exact": false
+   },
    "s": 109
   },
   {
@@ -20101,7 +20234,11 @@
     "床景居家",
     "自然光"
    ],
-   "photo": null,
+   "photo": {
+    "p": "img/霜觀雨-studio/41c0677a7e3a.webp",
+    "u": "https://www.facebook.com/photo/?fbid=122140664955233002",
+    "exact": true
+   },
    "s": 109
   },
   {
@@ -24014,7 +24151,11 @@
     "大空間",
     "梳化間"
    ],
-   "photo": null,
+   "photo": {
+    "p": "img/梵帝雅/bd0d1e2980f1.webp",
+    "u": "https://www.facebook.com/photo/?fbid=2279262939019205",
+    "exact": false
+   },
    "s": 125
   },
   {
