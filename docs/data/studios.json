@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27",
+ "generated": "2026-12-28",
  "studios": [
   {
    "name": "光棚 Chic Light",
@@ -126,10 +126,10 @@
    "features": "獨立包廂式實景棚,2016開幕,主打 Cosplay/人像/時尚。竹里館(中式)、藤屋夏祭(日式祭典)、Blue Rose(歐風)、黑白多功能棚;可換檔:教堂、神社、城堡、教室、醫院、實驗室、酒吧、廢墟、監獄、塗鴉牆、貓腳浴缸、水棚、花牆。約60坪容30人。無人化自助入棚。",
    "price": "tinybot：中式棚-竹里館 1300元/2hr；日式棚-藤屋鬼骸 1950元/2hr；歐風棚-Blue Rose 1950元/2hr；黑白棚 975元/2hr；包場（四間棚）5200元/2hr",
    "status": "open",
-   "status_note": "2026-12-21：tinybot 可預約 5 項；竹里館標示「春節布置 改裝中」，藤屋鬼骸 2027/2/28 最後一天，Blue Rose 12/27 最後一天。",
+   "status_note": "2026-12-28：tinybot 預約頁正常，價格不變。Blue Rose 12/28-1/8 改裝不開放，1/9 起情人節佈景；竹里館新春佈景至 3/28；藤屋鬼骸至 2027/2/28；2/4-7 春節休假。",
    "notes": "",
    "fb_only": false,
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-28",
    "sources": [
     {
      "kind": "official",
@@ -212,6 +212,26 @@
     {
      "u": "https://d2otiughgt5pr2.cloudfront.net/wp-content/uploads/sites/5389/2024/09/6b08cd91039dc.jpg",
      "p": "img/水月町攝影棚/4deac80cf8ea.webp"
+    },
+    {
+     "u": "https://cdn.tinybook.cc/wp-content/uploads/sites/5389/2024/09/6b28f2e12dcbe.jpg",
+     "p": "img/水月町攝影棚/df6a155bb674.webp"
+    },
+    {
+     "u": "https://cdn.tinybook.cc/wp-content/uploads/sites/5389/2024/09/6b28f2994e3b2.jpg",
+     "p": "img/水月町攝影棚/c58a3088320e.webp"
+    },
+    {
+     "u": "https://cdn.tinybook.cc/wp-content/uploads/sites/5389/2024/09/6b28f2df35f0d.jpg",
+     "p": "img/水月町攝影棚/1f2c7f4cb7f7.webp"
+    },
+    {
+     "u": "https://cdn.tinybook.cc/wp-content/uploads/sites/5389/2024/09/6b28f314efb64.jpg",
+     "p": "img/水月町攝影棚/f476718fc703.webp"
+    },
+    {
+     "u": "https://cdn.tinybook.cc/wp-content/uploads/sites/5389/2024/09/6b28f3484babc.jpg",
+     "p": "img/水月町攝影棚/3d7c885e2b13.webp"
     }
    ]
   },
@@ -753,10 +773,10 @@
    "features": "獨棟三層樓、100坪以上,韓系/日系。韓式自然光棚、L型超大純白無縫牆(可客製色)、自然光浴缸景、輕工業清水模、臥室床景(落地窗)、歐式咖啡廳、共享廚房、黑棚(多色背景紙)。約每人每小時150。",
    "price": "子頁僅列純造型空間 300元/小時（6人以內）；各棚租金以圖片呈現無法讀取，以官方粉絲頁為準",
    "status": "open",
-   "status_note": "2026-12-21：官網正常，場景清單與既有一致，無休棚/撤景公告。",
+   "status_note": "2026-12-28：預約頁正常，棚別與價格不變。",
    "notes": "",
    "fb_only": false,
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-28",
    "sources": [
     {
      "kind": "official",
@@ -1690,10 +1710,10 @@
    "features": "台灣首間「沉浸式自拍照相館」,85㎡ 6大主題,科技/奇幻:Cyberpunk賽博朋克、Purple Cat毛毛屋、Capsule Tunnel太空隧道、Light Box光之櫥窗、Blackpink大藝術家、幾何炫彩。各景配可調LED。",
    "price": "PONPAI：NT$650 ~ NT$3000",
    "status": "open",
-   "status_note": "2026-12-21：PONPAI 頁面正常，NT$650~3000，無公告；15 張場景照皆已收錄。",
+   "status_note": "2026-12-28：PONPAI 頁面在架，價格 NT$650~3000 與地址不變。",
    "notes": "",
    "fb_only": false,
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-28",
    "sources": [
     {
      "kind": "other",
@@ -3218,10 +3238,10 @@
    "features": "180坪實景棚；居家、韓風、復古、北歐、波希米亞、南洋風；自然光、庭園、床景、陽台頂樓、壁爐、浴室、廚房吧檯",
    "price": "",
    "status": "open",
-   "status_note": "2026-12-27：PONPAI 新上架，180 坪、士林區凱旋路61巷2弄2號（頁面未列價格）",
+   "status_note": "2026-12-28：PONPAI 頁面在架，地址與內容不變。",
    "notes": "",
    "fb_only": false,
-   "last_checked": "2026-12-27",
+   "last_checked": "2026-12-28",
    "sources": [
     {
      "kind": "other",
@@ -3351,10 +3371,10 @@
    "features": "100坪自然光實景＋無縫牆。A區浴室/廚房景、B區客廳/床景/書牆、C區咖啡廳景、D區辦公室景、無縫牆區。1000～2500元/時，包場4200元/時。",
    "price": "官網：A/B/C 棚平面 2,000 元/hr、動態 2,500 元/hr；D 棚平面 1,200 元/hr、動態 1,600 元/hr；基本 2 小時起租、8 人以下，超過每人每小時加 200 元；21:00-07:00 每小時加 500 元；A 棚開伙 200 元/hr、浴缸用水 1,000 元/次。PONPAI 標示 NT$1000~2500。",
    "status": "open",
-   "status_note": "2026-12-21：官網正常，A~D 棚與無縫牆區皆在，無休棚公告。",
+   "status_note": "2026-12-28：官網場景頁正常，A~D 棚價格不變，無休棚公告。",
    "notes": "",
    "fb_only": false,
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-28",
    "sources": [
     {
      "kind": "ponpai",
@@ -3557,6 +3577,62 @@
     {
      "u": "https://static.wixstatic.com/media/ba4659_8fdac6eeee3b455b98ac4cfa0f594e00~mv2.jpg",
      "p": "img/Shoots-Island攝職島自然光實景攝影棚/371af5c1f7b8.webp"
+    },
+    {
+     "u": "https://static.wixstatic.com/media/ba4659_7dd891b8882049b2ac7a5c5c1db31a85~mv2.jpg",
+     "p": "img/Shoots-Island攝職島自然光實景攝影棚/d3df756fd37c.webp"
+    },
+    {
+     "u": "https://static.wixstatic.com/media/ba4659_c43872c610494de1968745e6f743431c~mv2.jpg",
+     "p": "img/Shoots-Island攝職島自然光實景攝影棚/157900387524.webp"
+    },
+    {
+     "u": "https://static.wixstatic.com/media/ba4659_5d261dd28eda453587af1f95e6b9cd8e~mv2.jpg",
+     "p": "img/Shoots-Island攝職島自然光實景攝影棚/04a7fec61c66.webp"
+    },
+    {
+     "u": "https://static.wixstatic.com/media/ba4659_0fa646ebd8534c7b93a3e2479cdb368e~mv2.jpg",
+     "p": "img/Shoots-Island攝職島自然光實景攝影棚/833fdaa2a24c.webp"
+    },
+    {
+     "u": "https://static.wixstatic.com/media/ba4659_e1ee4db1525545158fe1417dc590fc98~mv2.jpg",
+     "p": "img/Shoots-Island攝職島自然光實景攝影棚/982c247bfa1a.webp"
+    },
+    {
+     "u": "https://static.wixstatic.com/media/ba4659_81d61b9d11a54b1791fe63ba4cdaab13~mv2.jpg",
+     "p": "img/Shoots-Island攝職島自然光實景攝影棚/abe8821b3265.webp"
+    },
+    {
+     "u": "https://static.wixstatic.com/media/ba4659_e18c6ac02776492a8d815a2db77380a4~mv2.jpg",
+     "p": "img/Shoots-Island攝職島自然光實景攝影棚/5dedf7ef5822.webp"
+    },
+    {
+     "u": "https://static.wixstatic.com/media/ba4659_1463bf81cd024d03be61cf3c69c7861b~mv2.jpg",
+     "p": "img/Shoots-Island攝職島自然光實景攝影棚/0226c6748bfe.webp"
+    },
+    {
+     "u": "https://static.wixstatic.com/media/ba4659_a6e649cd908b41028d916036d5e0966f~mv2.jpg",
+     "p": "img/Shoots-Island攝職島自然光實景攝影棚/20c539e9ae0a.webp"
+    },
+    {
+     "u": "https://static.wixstatic.com/media/ba4659_6d6725f24f834dd8bcf1bac47d1f9833~mv2.jpg",
+     "p": "img/Shoots-Island攝職島自然光實景攝影棚/b73254bbe8f8.webp"
+    },
+    {
+     "u": "https://static.wixstatic.com/media/ba4659_dfe5066c504345bd8274e2045a3e274f~mv2.jpg",
+     "p": "img/Shoots-Island攝職島自然光實景攝影棚/85e8add8f867.webp"
+    },
+    {
+     "u": "https://static.wixstatic.com/media/ba4659_25807a97289841ecbdc3645b74746f50~mv2.jpg",
+     "p": "img/Shoots-Island攝職島自然光實景攝影棚/089c3a6398dd.webp"
+    },
+    {
+     "u": "https://static.wixstatic.com/media/ba4659_e4f13bc3c55d43ab9eb06170f95401f0~mv2.jpg",
+     "p": "img/Shoots-Island攝職島自然光實景攝影棚/63131ebb2706.webp"
+    },
+    {
+     "u": "https://static.wixstatic.com/media/ba4659_015a17c3dd584a7dbd6ef6b068ea4954~mv2.jpg",
+     "p": "img/Shoots-Island攝職島自然光實景攝影棚/2e2a7dff3571.webp"
     }
    ]
   },
@@ -4544,10 +4620,10 @@
    "features": "居家/北歐/無印/現代簡約實景棚，自然光、家景客廳、廚房吧檯、綠植，另有白棚黑棚背景紙與綠KEY；NT$600~800；忠孝敦化站2分鐘",
    "price": "PONPAI：NT$600 ~ NT$800",
    "status": "open",
-   "status_note": "2026-12-21：PONPAI 頁面正常，NT$600~800，無公告；24 張場景照皆已收錄。",
+   "status_note": "2026-12-28：PONPAI 頁面在架，價格 NT$600~800 與地址不變。",
    "notes": "",
    "fb_only": false,
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-28",
    "sources": [
     {
      "kind": "ponpai",
@@ -5742,12 +5818,12 @@
    "district": "",
    "address": "",
    "features": "小型白棚素棚，20 坪可容納 5 人，適合 Cosplay；有 Godox 燈具、背景紙、梳化間；NT$500~1200",
-   "price": "",
+   "price": "PONPAI：NT$500 ~ NT$1200",
    "status": "open",
-   "status_note": "2026-12-21：PONPAI 頁面正常，台南，20 坪小型白棚素棚，NT$500~1200，有梳化間，無公告。",
+   "status_note": "2026-12-28：PONPAI 頁面在架，標示 NT$500 ~ NT$1200。",
    "notes": "",
    "fb_only": false,
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-28",
    "sources": [
     {
      "kind": "ponpai",
@@ -7537,10 +7613,10 @@
    "features": "實景家景棚，28 坪、可容納 20 人，居家／台灣老屋／現代簡約風，含客廳、廚房吧檯、床景、書房，自然光；適合戲劇拍攝",
    "price": "",
    "status": "open",
-   "status_note": "2026-12-21：PONPAI 頁面正常，無公告；15 張場景照皆已收錄。",
+   "status_note": "2026-12-28：PONPAI 頁面在架，內容不變。",
    "notes": "",
    "fb_only": false,
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-28",
    "sources": [
     {
      "kind": "ponpai",
@@ -7618,10 +7694,10 @@
    "features": "30 坪實景家景棚，挑高、自然採光、附露臺，可容納 30 人，門口免費停車；場景含床景、廚房吧檯、浴室廁所、家景客廳、自然光，風格為居家／現代簡約／北歐。",
    "price": "",
    "status": "open",
-   "status_note": "2026-12-21：PONPAI 頁面正常，無公告；18 張場景照皆已收錄。",
+   "status_note": "2026-12-28：PONPAI 頁面在架，內容不變。",
    "notes": "",
    "fb_only": false,
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-28",
    "sources": [
     {
      "kind": "ponpai",
@@ -10442,7 +10518,7 @@
    "status_note": "2026-12-25：舊官網 weebly 已關閉，但 Google 地圖仍顯示營業中；未找到新官網，待人工確認",
    "notes": "",
    "fb_only": false,
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-28",
    "sources": [
     {
      "kind": "official",
@@ -11479,10 +11555,10 @@
    "features": "30坪實景攝影棚，風格含復古歐風、英倫風、居家風、現代簡約、北歐無印、南洋、韓風；場景元素有老件、舞台樂器、家景客廳、自然光、床景、綠色植物、壁爐、乾燥花、白棚黑棚背景紙、單色撞色。平面白天1000/hr、夜間800/hr（限時優惠），5小時以上長租9折。",
    "price": "PONPAI：NT$800（另有學生方案、長期配合方案、PONPAI 專屬優惠）",
    "status": "open",
-   "status_note": "2026-12-21：PONPAI 頁面正常，NT$800，無公告；31 張場景照皆已收錄。",
+   "status_note": "2026-12-28：PONPAI 頁面在架，價格 NT$800 與地址不變。",
    "notes": "",
    "fb_only": false,
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-28",
    "sources": [
     {
      "kind": "ponpai",
@@ -12374,10 +12450,10 @@
    "features": "攝影棚兼共享空間,棚拍人像、節目錄製、廣告、活動紀錄、講座、新祕、提案場地。",
    "price": "",
    "status": "open",
-   "status_note": "2026-12-21：pickoneplace 頁面仍在，提供線上詢問，無下架或歇業說明。",
+   "status_note": "2026-12-28：pickoneplace 頁面在架，無下架公告，頁面地址為新北市板橋區中山路二段475號2樓。",
    "notes": "",
    "fb_only": false,
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-28",
    "sources": [
     {
      "kind": "official",
@@ -13139,10 +13215,10 @@
    "features": "天元宮旁玻璃屋咖啡廳結合實景棚/婚紗基地。英倫風玻璃屋(落地窗+復古家具)、摩洛哥/峇里島異國風、森林系樹洞用餐區、水管屋。號稱北台灣最大攝影基地之一。用餐每人低消約250元,寵物友善。",
    "price": "部落格（2026-04）：攝影棚平時不對外開放、需付費使用；母親節活動期間消費 Mother's Day Set（$880）可享攝影棚 10 分鐘拍攝體驗。頁面未列單獨租棚價格。",
    "status": "open",
-   "status_note": "2026-12-21：介紹文（2026-04-23）可開啟，營業 11:00-19:00，未見歇業/搬遷公告。",
+   "status_note": "2026-12-28：介紹文章仍在，內容與價格沒變，無歇業訊息。",
    "notes": "",
    "fb_only": false,
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-28",
    "sources": [
     {
      "kind": "other",
@@ -14468,10 +14544,10 @@
    "features": "全台第一座專業婚紗攝影基地,2010創立。約3000坪歐風實景莊園+約20種室內棚景。歐風城堡/蘇格蘭莊園、米蘭教堂/巴洛克教堂、英格蘭室內棚、日本村/京都街景、中式庭園、森林樹屋、湖畔白色教堂、戶外花園證婚台。婚紗/寫真/商攝/親子/閨密/場地租借。",
    "price": "婚紗攝影場地租借 NT$4,000/組（≤5人、1台攝影機，場景30分鐘輪流）；攝影創作全日場租 NT$4,000/組；假日創作方案 3hr 模特票 NT$500/攝影票 NT$1,500/小幫手票 NT$500（4hr 700/1,700/700；5hr+ 800/1,800/800）；散客入園 2hr NT$300、3hr NT$500，數位相機拍攝門票 3hr NT$1,000。超時 NT$1,000/30分；非營業時間拍攝 NT$2,000/時。",
    "status": "open",
-   "status_note": "2026-12-21：官網服務頁正常，10:00-19:00 週三公休，不定期包場休園依粉專公告，無歇業/搬遷公告。",
+   "status_note": "2026-12-28：官網服務頁正常，價格與週三公休不變，無休棚公告。",
    "notes": "",
    "fb_only": false,
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-28",
    "sources": [
     {
      "kind": "official",
@@ -15087,10 +15163,10 @@
    "features": "駁二/鹽埕多元共享商業棚(母公司「多點影像」,高雄/台中/台南皆有點)。鹽埕三號棚78坪容45人、1000/時起。居家/韓風/現代簡約/無印;臥室、背景紙、無縫牆、廚房吧台、客廳。近捷運步行5分,含背景紙/WiFi/棚燈租借。集團另有健身房、遊艇、眷村、辦公室等主題實景。",
    "price": "官網起跳價：1號棚 800/hr、3號棚 1000/hr、4號棚 1000/hr、5號棚（台中大里）1200/hr、7號棚（台南南區）1500/hr、8號棚（鳳山）1500/hr；No.13 1500/hr、No.14 2000/hr、No.15 1000/hr、No.16 1500/hr、No.18 1500/hr",
    "status": "open",
-   "status_note": "2026-12-21：官網正常，列 1/3/4/5/7/8 號棚與 No.11~No.18 空間，無休棚/撤景公告。",
+   "status_note": "2026-12-28：官網正常，各棚與價格不變，無休棚公告。",
    "notes": "",
    "fb_only": false,
-   "last_checked": "2026-12-21",
+   "last_checked": "2026-12-28",
    "sources": [
     {
      "kind": "official",
@@ -22853,7 +22929,11 @@
    "tags": [
     "醫療病床"
    ],
-   "photo": null,
+   "photo": {
+    "p": "img/水月町攝影棚/df6a155bb674.webp",
+    "u": "https://cdn.tinybook.cc/wp-content/uploads/sites/5389/2024/09/6b28f2e12dcbe.jpg",
+    "exact": false
+   },
    "s": 1
   },
   {
