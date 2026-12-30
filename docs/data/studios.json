@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29",
+ "generated": "2026-12-30",
  "studios": [
   {
    "name": "光棚 Chic Light",
@@ -991,10 +991,10 @@
    "features": "1931年日治木造老屋(原銀行員工宿舍),主理人 Leo 花三年修復。三分區:昭和民家、和洋折衷、大正洋館。老屋/自然光/老件/庭園/陽台頂樓/酒吧/書房/舞台樂器。日式/復古歐風/英倫/韓風/居家。婚紗/Cosplay/親子/時裝/烹飪/會議。完全預約制/包棟。平面單館約2000/hr起。寵物友善。",
    "price": "NT$2000（PONPAI 標示，未註明單位）",
    "status": "open",
-   "status_note": "2026-12-23：PONPAI 頁可開，無公告，照片 25 張皆已存",
+   "status_note": "2026-12-30：PONPAI 店家頁可開，無歇業或休棚公告，價格與資料庫相同",
    "notes": "",
    "fb_only": false,
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-30",
    "sources": [
     {
      "kind": "official",
@@ -1003,6 +1003,14 @@
     {
      "kind": "ponpai",
      "url": "https://ponpai.tw/studio/whofound"
+    },
+    {
+     "kind": "fb",
+     "url": "https://www.facebook.com/whofoundit"
+    },
+    {
+     "kind": "ig",
+     "url": "https://www.instagram.com/whofound"
     }
    ],
    "photos": [
@@ -2469,10 +2477,10 @@
    "features": "80 坪實景棚，挑高 3.1m，棚費含設備、門口免費停車；場景含咖啡廳餐廳、家景客廳、床景、庭園、廚房吧檯，風格為現代簡約／輕奢／居家／北歐／無印。",
    "price": "",
    "status": "open",
-   "status_note": "2026-12-23：PONPAI 頁可開，無公告，照片 27 張皆已存",
+   "status_note": "2026-12-30：PONPAI 店家頁可開，無歇業或休棚公告",
    "notes": "",
    "fb_only": false,
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-30",
    "sources": [
     {
      "kind": "ponpai",
@@ -2871,10 +2879,10 @@
    "features": "40坪實景棚，居家風／復古風／台灣風；場景含自然光、床景、家景客廳、浴室廁所、廚房吧檯。有學生方案，價格需私訊。",
    "price": "",
    "status": "open",
-   "status_note": "2026-12-23：PONPAI 頁可開，無公告，照片 12 張皆已存",
+   "status_note": "2026-12-30：PONPAI 店家頁可開，無歇業或休棚公告",
    "notes": "",
    "fb_only": false,
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-30",
    "sources": [
     {
      "kind": "ponpai",
@@ -2883,6 +2891,10 @@
     {
      "kind": "official",
      "url": "https://www.hochustudio.com"
+    },
+    {
+     "kind": "fb",
+     "url": "https://www.facebook.com/haogiastudio"
     }
    ],
    "photos": [
@@ -3037,10 +3049,10 @@
    "features": "50坪實景攝影棚，雙館。風格：居家風、現代簡約、韓風、無印、北歐；場景含自然光、書房、家景客廳、陽台頂樓、床景。官網 howghowhow.wixsite.com/how-g",
    "price": "",
    "status": "open",
-   "status_note": "2026-12-23：PONPAI 頁可開，無公告，照片 29 張皆已存",
+   "status_note": "2026-12-30：PONPAI 店家頁可開，無歇業或休棚公告",
    "notes": "",
    "fb_only": false,
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-30",
    "sources": [
     {
      "kind": "official",
@@ -3802,10 +3814,10 @@
    "features": "日系和風主題棚。黑兔館(自然光)、白貓館(扇形空間主景面寬7m)、日式和室御召茶屋、工業幻想、古典白。提供日語服務。",
    "price": "",
    "status": "open",
-   "status_note": "2026-12-25：官方粉專仍有更新（2026-10-09 公告改版），由疑似歇業改回營業中；公告「工業幻想」11 月起不再接受預約",
+   "status_note": "2026-12-30：粉專可開，看到的最新棚景照為 2026-09-21；舊官網 weebly 仍 404；未見歇業公告，近三個月動態未確認",
    "notes": "",
    "fb_only": false,
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-30",
    "sources": [
     {
      "kind": "official",
@@ -3828,6 +3840,10 @@
     {
      "u": "https://www.facebook.com/photo/?fbid=1636775024467259",
      "p": "img/Studio-AZURE/91de4ea0991c.webp"
+    },
+    {
+     "u": "https://www.facebook.com/photo/?fbid=1636775267800568",
+     "p": "img/Studio-AZURE/c2c66b5dd22d.webp"
     }
    ]
   },
@@ -4403,12 +4419,12 @@
    "district": "大同區",
    "address": "台北市大同區重慶北路三段37-1號4樓",
    "features": "廢墟風自然光棚，挑高 5 米；大面積水泥灰磚牆、斑駁牆面、工業風生鏽鐵拉門、大片白牆，大窗朝西、小窗朝東。一次只提供一組人使用。1–6人 $1,000/hr（3 小時自助優惠 $1,575 含稅），1–12人／動態 $1,500/hr（3 小時 $2,100），13–20人 $2,000/hr（3 小時 $2,940），每次至少 3 小時。捷運大橋頭站步行 3–5 分。",
-   "price": "",
+   "price": "1–6 人 1,000 元/時（自助優惠 3 小時 1,575 含稅，超時 750/時）；動態或 1–12 人 1,500 元/時（3 小時 2,100）；13–20 人 2,000 元/時（3 小時 2,940）；20 人以上另洽",
    "status": "open",
-   "status_note": "2026-12-24：官網頁可開，價格與線上預約表單皆在，無公告",
+   "status_note": "2026-12-30：官網頁可開，無歇業或休棚公告",
    "notes": "",
    "fb_only": false,
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-30",
    "sources": [
     {
      "kind": "official",
@@ -5262,10 +5278,10 @@
    "features": "實景攝影棚 27 坪，NT$800/小時；居家/現代簡約/北歐/復古風，自然光、廢墟地窖、家景客廳、廚房吧檯、白黑棚背景紙、梳化間；捷運站 10 分內",
    "price": "NT$800（PONPAI 標示，未註明單位）",
    "status": "open",
-   "status_note": "2026-12-23：PONPAI 頁可開，無公告，照片 8 張皆已存",
+   "status_note": "2026-12-30：PONPAI 店家頁可開，無歇業或休棚公告，價格與資料庫相同",
    "notes": "",
    "fb_only": false,
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-30",
    "sources": [
     {
      "kind": "ponpai",
@@ -5432,10 +5448,10 @@
    "features": "99坪實景棚，可容納30人；居家、現代簡約、北歐、韓風、無印風；床景、客廳、陽台頂樓、拱門、自然光、廚房吧檯",
    "price": "NT$1800~4500",
    "status": "open",
-   "status_note": "2026-12-27：PONPAI 新上架，99 坪、可容納 30 人、NT$1800~4500、民權東路三段106巷15弄25號7樓",
+   "status_note": "2026-12-30：PONPAI 店家頁可開，無歇業或休棚公告，價格與資料庫相同",
    "notes": "",
    "fb_only": false,
-   "last_checked": "2026-12-27",
+   "last_checked": "2026-12-30",
    "sources": [
     {
      "kind": "other",
@@ -5767,10 +5783,10 @@
    "features": "30坪居家實景棚，北歐/無印/現代簡約，書房、床景、廚房吧檯、老件、綠植，梳化間，自然光，容納15人，NT$1500",
    "price": "NT$1,500（頁面未標計價單位）",
    "status": "open",
-   "status_note": "2026-12-23：PONPAI 頁可開，無公告，照片 13 張皆已存",
+   "status_note": "2026-12-30：PONPAI 店家頁可開，無歇業或休棚公告，價格與資料庫相同",
    "notes": "",
    "fb_only": false,
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-30",
    "sources": [
     {
      "kind": "ponpai",
@@ -5934,10 +5950,10 @@
    "features": "近300坪大空間,多風格——復古歐風/現代簡約/南洋/北歐/居家/中國/奇幻/美式/科技。自然光、舞台樂器、白/黑棚背景紙、無縫牆、電動紙捲、床景、廚房吧檯、教室學校、家景客廳、浴室、磚牆。層高3.2m、可包場、寵物友善、有停車。動/靜態/MV/網拍/婚紗/直播/活動。",
    "price": "NT$600 ~ NT$2500（PONPAI 標示）",
    "status": "open",
-   "status_note": "2026-12-23：官網可開，A～J 區與造型空間都在，無公告",
+   "status_note": "2026-12-30：官網可開，A～J 區與造型空間都在，無歇業或休棚公告",
    "notes": "",
    "fb_only": false,
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-30",
    "sources": [
     {
      "kind": "official",
@@ -6946,12 +6962,12 @@
    "district": "東區",
    "address": "台南市東區大同路二段95-3號2F、3F;06-2149646",
    "features": "2018開業,棚主 cos 出身,共棚制約10主題場景。梳妝室、大正浪漫、吉原遊廓、首爾房、HYGGE日光、悼夜之詩、黑棚、背景布區。Cosplay/人像/商攝/婚紗/寫真。台南屬親民價。",
-   "price": "加購：煙霧機 150 元/次、背景布 100 元/次、神牛閃光燈 350 元/次（租棚費見官網費用說明頁）",
+   "price": "共棚團體票 3–6 人 900 元/時（每加 1 人 +250/時）；單人進場 1–2 人 400 元/時/人；寵物拍攝 2 位 800、3–6 位 900 元/時；全場包棚平日 15 人 2,500 元/時（上限 25 人）；滿 3 小時平日 85 折、假日 89 折（需全額付款）。加購：煙霧機 150 元/次、背景布 100 元/次、神牛閃光燈 350 元/次",
    "status": "open",
-   "status_note": "2026-12-25：官網已搬到 keizustudio2018-site.github.io（Google 地圖商家資料連到此站），舊 weebly 站已關閉",
+   "status_note": "2026-12-30：新官網可開，有聖誕限定景與 2027 年 1 月檔期公告",
    "notes": "",
    "fb_only": false,
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-30",
    "sources": [
     {
      "kind": "official",
@@ -6998,6 +7014,14 @@
     {
      "u": "https://keizustudio2018-site.github.io/images/black/dsc-1490_orig.jpg",
      "p": "img/凱茲攝影部-Keizu-Studio/c99d594ee515.webp"
+    },
+    {
+     "u": "https://keizustudio2018-site.github.io/images/taisho/dsc-1541_orig.jpg",
+     "p": "img/凱茲攝影部-Keizu-Studio/54401d9601eb.webp"
+    },
+    {
+     "u": "https://keizustudio2018-site.github.io/images/home/dsc-1504_2_orig.jpg",
+     "p": "img/凱茲攝影部-Keizu-Studio/f689d152b922.webp"
     }
    ]
   },
@@ -9167,14 +9191,22 @@
    "features": "60坪，白背無縫牆＋實景攝影區，落地窗自然光、獨立梳化間。平面1300～1500元/時、動態1800～2000元/時。",
    "price": "NT$1300 ~ NT$1500（PONPAI 標示）",
    "status": "open",
-   "status_note": "2026-12-23：PONPAI 頁可開，無公告，照片 30 張皆已存",
+   "status_note": "2026-12-30：PONPAI 店家頁可開，無歇業或休棚公告，價格與資料庫相同",
    "notes": "",
    "fb_only": false,
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-30",
    "sources": [
     {
      "kind": "ponpai",
      "url": "https://ponpai.tw/studio/seekr"
+    },
+    {
+     "kind": "fb",
+     "url": "https://www.facebook.com/profile.php?id=61553370076245"
+    },
+    {
+     "kind": "ig",
+     "url": "https://www.instagram.com/seekr_studio/"
     }
    ],
    "photos": [
@@ -9308,10 +9340,10 @@
    "features": "24坪實景,3.1米挑高、不限人數。居家/復古歐風/科技/日式和風/奇幻/現代簡約;自然光、老件、家景客廳、庭園、綠植、酒吧、拱門。適合 Cosplay。約1000~1600。",
    "price": "NT$1000~1600",
    "status": "open",
-   "status_note": "2026-12-23：PONPAI 頁可開，無公告，價格 NT$1000~1600，照片 31 張皆已存",
+   "status_note": "2026-12-30：PONPAI 店家頁可開，無歇業或休棚公告，價格與資料庫相同",
    "notes": "",
    "fb_only": false,
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-30",
    "sources": [
     {
      "kind": "ponpai",
@@ -9320,6 +9352,10 @@
     {
      "kind": "ig",
      "url": "https://www.instagram.com/hi.dreamisland"
+    },
+    {
+     "kind": "fb",
+     "url": "https://www.facebook.com/hi.dreamisland"
     }
    ],
    "photos": [
@@ -11479,14 +11515,22 @@
    "features": "攝影師打造的實景棚,7種主題。自然光、乾燥花、床景、家景客廳、單色撞色、綠植、花牆、拱門;復古歐風/復古/奇幻/公主/蘿莉塔/哥德。十多盞仿日光持續光,200+套服裝。",
    "price": "NT$1500 ~ NT$3000（PONPAI 標示）",
    "status": "open",
-   "status_note": "2026-12-23：PONPAI 頁可開，無公告，照片 31 張皆已存",
+   "status_note": "2026-12-30：PONPAI 店家頁可開，無歇業或休棚公告，價格與資料庫相同",
    "notes": "",
    "fb_only": false,
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-30",
    "sources": [
+    {
+     "kind": "official",
+     "url": "https://www.r-man.tw/studio/"
+    },
     {
      "kind": "ponpai",
      "url": "https://ponpai.tw/studio/r-room"
+    },
+    {
+     "kind": "fb",
+     "url": "https://www.facebook.com/Rroom3"
     }
    ],
    "photos": [
@@ -12601,10 +12645,10 @@
    "features": "近府中商圈實景棚,奇幻/中國/復古/日式;廢墟地窖、綠植、書房、咖啡廳餐廳。三間棚:隙日之隅(7坪)、椿之間(9坪)、藏龍閣(6坪)。",
    "price": "隙日之隅 平面原價1300/第1小時1100/第2小時起900，商業動態1300/小時；椿之間 平面原價1400/第1小時1200/第2小時起1000，商業動態1400/小時；藏龍閣 平面原價1100/第1小時900/第2小時起700，商業動態1100/小時；非營業時間及3日內預約以原價計",
    "status": "open",
-   "status_note": "2026-12-23：官網可開，三間棚都在；椿之間「紅洋椿時」、藏龍閣「元夕絳宴」仍為期間限定",
+   "status_note": "2026-12-30：官網可開，隙日之隅、椿之間（紅洋椿時）、藏龍閣（元夕絳宴）三棚都在，無歇業或休棚公告",
    "notes": "",
    "fb_only": false,
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-30",
    "sources": [
     {
      "kind": "official",
@@ -12947,6 +12991,14 @@
     {
      "u": "https://felidaestudio.com/images/rooms/a11.jpg",
      "p": "img/貓棚-Felidae-Studio/37f3549dc6b6.webp"
+    },
+    {
+     "u": "https://felidaestudio.com/images/project_img01.jpg",
+     "p": "img/貓棚-Felidae-Studio/864f6c835db3.webp"
+    },
+    {
+     "u": "https://felidaestudio.com/images/project_img13.jpg",
+     "p": "img/貓棚-Felidae-Studio/b2722436a036.webp"
     }
    ]
   },
@@ -13514,10 +13566,10 @@
    "features": "45坪五大區12種主題實景。復古歐風/韓風/英倫/公主/蒸氣龐克/中世紀/工業;法國畫家房、Kingsman武器牆、80年代塗鴉牆、美式劇院、國王加冕、巴洛克花牆、倫敦老酒吧、英式理髮廳、羅馬假期咖啡座。一般1200/H、包場1800/H。",
    "price": "NT$1200~1800",
    "status": "open",
-   "status_note": "2026-12-23：PONPAI 頁可開，無公告，價格 NT$1200~1800，照片 31 張皆已存",
+   "status_note": "2026-12-30：PONPAI 店家頁可開，無歇業或休棚公告，價格與資料庫相同",
    "notes": "",
    "fb_only": false,
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-30",
    "sources": [
     {
      "kind": "ponpai",
@@ -14937,10 +14989,10 @@
    "features": "三層樓大空間。講堂、自然光、單色撞色、家景客廳、床景、小孩房、白/黑棚背景紙、拱門。現代簡約/北歐/韓風/居家/日式/侘寂。寵物友善。",
    "price": "NT$800（PONPAI 標示，未註明單位）",
    "status": "open",
-   "status_note": "2026-12-23：PONPAI 頁可開，無公告，照片 27 張皆已存",
+   "status_note": "2026-12-30：PONPAI 店家頁可開，無歇業或休棚公告，價格與資料庫相同",
    "notes": "",
    "fb_only": false,
-   "last_checked": "2026-12-23",
+   "last_checked": "2026-12-30",
    "sources": [
     {
      "kind": "ponpai",
@@ -16203,8 +16255,8 @@
     "白棚"
    ],
    "photo": {
-    "p": "img/Studio-AZURE/91de4ea0991c.webp",
-    "u": "https://www.facebook.com/photo/?fbid=1636775024467259",
+    "p": "img/Studio-AZURE/c2c66b5dd22d.webp",
+    "u": "https://www.facebook.com/photo/?fbid=1636775267800568",
     "exact": false
    },
    "s": 35
@@ -16265,7 +16317,11 @@
     "日式和風",
     "自然光"
    ],
-   "photo": null,
+   "photo": {
+    "p": "img/Studio-AZURE/91de4ea0991c.webp",
+    "u": "https://www.facebook.com/photo/?fbid=1636775024467259",
+    "exact": true
+   },
    "s": 35
   },
   {
@@ -23941,6 +23997,23 @@
    "s": 70
   },
   {
+   "id": 583,
+   "name": "冬日聖誕劇場（黑棚）",
+   "desc": "聖誕節限定棚景佈置",
+   "status": "limited",
+   "period": "展至 2027/1/24",
+   "price": "",
+   "tags": [
+    "黑棚"
+   ],
+   "photo": {
+    "p": "img/凱茲攝影部-Keizu-Studio/54401d9601eb.webp",
+    "u": "https://keizustudio2018-site.github.io/images/taisho/dsc-1541_orig.jpg",
+    "exact": false
+   },
+   "s": 70
+  },
+  {
    "id": 197,
    "name": "吉原遊廓",
    "desc": "日本吉原遊廓主題場景",
@@ -24008,6 +24081,23 @@
     "p": "img/凱茲攝影部-Keizu-Studio/01be415cb3cd.webp",
     "u": "https://keizustudio2018-site.github.io/images/vanity/dsc-1504_1_orig.jpg",
     "exact": true
+   },
+   "s": 70
+  },
+  {
+   "id": 582,
+   "name": "美國姑姑家",
+   "desc": "聖誕節限定棚景，位於三樓落地窗區",
+   "status": "limited",
+   "period": "展至 2027/1/1",
+   "price": "",
+   "tags": [
+    "自然光"
+   ],
+   "photo": {
+    "p": "img/凱茲攝影部-Keizu-Studio/f689d152b922.webp",
+    "u": "https://keizustudio2018-site.github.io/images/home/dsc-1504_2_orig.jpg",
+    "exact": false
    },
    "s": 70
   },
