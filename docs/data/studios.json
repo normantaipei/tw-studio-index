@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30",
+ "generated": "2026-12-31",
  "studios": [
   {
    "name": "光棚 Chic Light",
@@ -305,10 +305,10 @@
    "features": "近600坪兩層樓大型基地。南洋風溫室花園、天井自然光、歐式書房、復古門牆、禪風磚牆、旅行主題。歐/美/韓/南洋。婚紗/工商/藝術照/孕婦/全家福/Cosplay/Lolita/課程。",
    "price": "",
    "status": "open",
-   "status_note": "2026-12-24：官網場景頁可開，標示營業時間週五至週三 10:00-19:00，無公告",
+   "status_note": "2026-12-31：官網場景頁可開，無歇業公告",
    "notes": "",
    "fb_only": false,
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-31",
    "sources": [
     {
      "kind": "official",
@@ -1132,10 +1132,10 @@
    "features": "多主題實景棚,適合 Cosplay/人像/婚紗,網美打卡,全預約制。日式和風/台灣風/蘿莉塔/科技/復古。夢棚、粉紅娃娃機電競棚、港風棚、日系復古棚、韓風植栽棚、球池雲棚(各約6坪上限3人)。老件、書房、白/黑棚、黑白地板。Godox 燈具。",
    "price": "NT$800 ~ NT$1200（PONPAI 區間）",
    "status": "open",
-   "status_note": "2026-12-24：PONPAI 頁可開，無公告，照片 7 張皆已存",
+   "status_note": "2026-12-31：PONPAI 頁面可開，無歇業公告，價格區間未變",
    "notes": "",
    "fb_only": false,
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-31",
    "sources": [
     {
      "kind": "ponpai",
@@ -1181,10 +1181,10 @@
    "features": "40 坪實景住宅，可容納 18 人：山景陽台、自然光客廳、中島廚房、臥室床景",
    "price": "NT$1000～2500",
    "status": "open",
-   "status_note": "2026-12-29：PONPAI 新上架，NT$1000～2500，40 坪、可容納 18 人；頁面沒有地址與行政區",
+   "status_note": "2026-12-31：PONPAI 頁面可開，無歇業公告，價格未變",
    "notes": "",
    "fb_only": false,
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-31",
    "sources": [
     {
      "kind": "other",
@@ -1913,10 +1913,10 @@
    "features": "140 坪實景攝影棚，現代簡約、韓風、復古歐風、北歐風；自然光、拱門、床景、梳化間，另有白棚／無縫牆；NT$1000~1500",
    "price": "NT$1000 ~ NT$1500（PONPAI 區間）",
    "status": "open",
-   "status_note": "2026-12-24：PONPAI 頁可開，無公告，照片 4 張皆已存",
+   "status_note": "2026-12-31：PONPAI 頁面可開，無歇業公告，價格區間未變",
    "notes": "",
    "fb_only": false,
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-31",
    "sources": [
     {
      "kind": "ponpai",
@@ -2357,6 +2357,43 @@
    ]
   },
   {
+   "name": "信二家廚 ShinjiLiving-內湖店",
+   "city": "台北市",
+   "district": "內湖區",
+   "address": "台北市內湖區新明路143巷7號1樓",
+   "features": "5 米挑高的實景廚房＋日光棚，約 35 坪、可容納 40 人；廚房吧檯、自然光、背景紙、梳化間，居家／現代簡約／北歐風",
+   "price": "NT$1200 ~ NT$2400（PONPAI 區間）",
+   "status": "open",
+   "status_note": "2026-12-31：PONPAI 新上架頁面可開，無公告",
+   "notes": "",
+   "fb_only": false,
+   "last_checked": "2026-12-31",
+   "sources": [
+    {
+     "kind": "other",
+     "url": "https://ponpai.tw/studio/shinjiliving-neihu"
+    }
+   ],
+   "photos": [
+    {
+     "u": "https://asset.ponpai.tw/ponpai-prod/studio/bf278218-cd79-4e89-a8dd-f14a7149b61d",
+     "p": "img/信二家廚-ShinjiLiving-內湖店/8e000af929f5.webp"
+    },
+    {
+     "u": "https://asset.ponpai.tw/ponpai-prod/studio/0b77d30d-933b-4b8c-913d-84591468ae5e",
+     "p": "img/信二家廚-ShinjiLiving-內湖店/29166cb36f49.webp"
+    },
+    {
+     "u": "https://asset.ponpai.tw/ponpai-prod/studio/702138cf-c936-4a0d-a31d-08e50027dce3",
+     "p": "img/信二家廚-ShinjiLiving-內湖店/d3d271e2d12d.webp"
+    },
+    {
+     "u": "https://asset.ponpai.tw/ponpai-prod/studio/b68c3611-2867-49e3-9cab-e872781981b9",
+     "p": "img/信二家廚-ShinjiLiving-內湖店/c25a61d7e9a6.webp"
+    }
+   ]
+  },
+  {
    "name": "內湖｜青城攝影棚",
    "city": "台北市",
    "district": "內湖區",
@@ -2606,10 +2643,10 @@
    "features": "80坪實景棚，居家風／韓風／輕奢風／北歐風／無印風／科技風；場景含自然光、床景、家景客廳、梳化間、廚房吧檯、浴室廁所、綠色植物，另有白/黑棚背景紙與無縫牆。平面1,500/hr、動態1,800/hr。",
    "price": "NT$1500 ~ NT$1800（PONPAI 區間）",
    "status": "open",
-   "status_note": "2026-12-24：PONPAI 頁可開，無公告，照片 31 張皆已存",
+   "status_note": "2026-12-31：PONPAI 頁面可開，無歇業公告，價格區間未變",
    "notes": "",
    "fb_only": false,
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-31",
    "sources": [
     {
      "kind": "ponpai",
@@ -3190,10 +3227,10 @@
    "features": "實景攝影棚，居家風、韓風、侘寂風、北歐風；自然光、水泥牆、廚房吧檯、家景客廳、床景、庭園",
    "price": "",
    "status": "open",
-   "status_note": "2026-12-24：PONPAI 頁可開，無公告，照片 24 張皆已存",
+   "status_note": "2026-12-31：PONPAI 頁面可開，無歇業公告",
    "notes": "",
    "fb_only": false,
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-31",
    "sources": [
     {
      "kind": "other",
@@ -3855,10 +3892,10 @@
    "features": "主題實景,號稱「台灣唯一日式祭典攝影棚」。日式和風/中國風/奇幻/復古歐風;泳池水景、監獄牢房、教堂神社城堡、酒吧,約100坪容50-70人。漢服/浴衣/和服租借。日式祭典為戶外景。",
    "price": "NT$1200 ~ NT$1800（PONPAI 區間）",
    "status": "open",
-   "status_note": "2026-12-24：PONPAI 頁可開，無公告，照片 25 張皆已存",
+   "status_note": "2026-12-31：PONPAI 頁面可開，無歇業公告，價格區間未變",
    "notes": "",
    "fb_only": false,
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-31",
    "sources": [
     {
      "kind": "official",
@@ -4361,12 +4398,12 @@
    "district": "大同區",
    "address": "台北市大同區重慶北路三段37-1號2樓",
    "features": "自然光棚，朝西大片落地窗；白磚牆、藍灰沙發、紗簾窗光，附持續燈 3 支。6人內平面 $1,200/hr（自助優惠 $630 含稅），12人內動態／直播 $1,500/hr（自助 $840），13–20人 $1,800/hr（自助 $1,050），2 小時起租，目前只提供自助使用。捷運大橋頭站步行 3–5 分。",
-   "price": "",
+   "price": "平面攝影/寫真/cosplay $1,200/hr（自助 $630，6 人內）；動態/直播/多人 $1,500/hr（自助 $840，12 人內）；13–20 人 $1,800/hr（自助 $1,050）；20 人以上洽詢；每次至少 2 小時（自助價含稅）",
    "status": "open",
-   "status_note": "2026-12-24：官網頁可開，價格與預約說明皆在，無公告",
+   "status_note": "2026-12-31：官網租借頁可開，無歇業公告",
    "notes": "",
    "fb_only": false,
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-31",
    "sources": [
     {
      "kind": "official",
@@ -4388,10 +4425,10 @@
    "features": "32 坪自然光實景棚，挑高 3.1m，棚費含設備；場景含自然光、家景客廳、綠色植物、書房、床景，風格為居家／無印／北歐。平面 1,500/hr、動態 1,800/hr。",
    "price": "平面攝影/寫真/cosplay $1,500/hr（自助優惠 $1,260，1–6人）；動態/直播/團拍 $2,000/hr（自助 $1,575，1–12人）；13–22人多人方案 $2,500/hr（自助 $2,100）；23人以上洽詢；每次至少2小時；300w持續燈每次 $300（含稅）",
    "status": "open",
-   "status_note": "2026-12-24：官網可開，預約表單與每小時價格仍在、與已存一致，無公告",
+   "status_note": "2026-12-31：官網可開，無歇業公告，價格未變",
    "notes": "",
    "fb_only": false,
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-31",
    "sources": [
     {
      "kind": "ponpai",
@@ -5148,10 +5185,10 @@
    "features": "Cosplay 專門棚。多功能背景棚(黑/白/綠+可換色紙)、中式棚(多寶格)、日式棚(榻榻米+室外區),另有夢幻花藤白棚、Live house黑棚、巴洛克歐風。平日650/hr起、假日850/hr起,週三公休。",
    "price": "多功能背景棚 平日1H$800/加時$600、假日1H$900/加時$700；中式棚與日式棚 平日1H$900/加時$700、假日1H$1000/加時$800；可加購人數 $200/hr/人",
    "status": "open",
-   "status_note": "2026-12-24：棚景頁可開，中式棚/日式棚/多功能背景紙棚與價格皆與已知一致，無公告",
+   "status_note": "2026-12-31：官網棚景頁可開，三棚與價格都與已知一致，無公告",
    "notes": "",
    "fb_only": false,
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-31",
    "sources": [
     {
      "kind": "official",
@@ -5222,6 +5259,66 @@
     {
      "u": "https://static.wixstatic.com/media/d1fb29_23151cfffa564dcabfb054ad9f7556e7~mv2.jpg",
      "p": "img/三代目-Colorful-Studio/6fffc78e0a86.webp"
+    },
+    {
+     "u": "https://static.wixstatic.com/media/d1fb29_a362798e4551412f94c8b21a5ada1526~mv2.jpg",
+     "p": "img/三代目-Colorful-Studio/bc48a400d0c5.webp"
+    },
+    {
+     "u": "https://static.wixstatic.com/media/d1fb29_ba8b94f678e34e658776b28f101e2b3b~mv2.jpg",
+     "p": "img/三代目-Colorful-Studio/55e56a83d2fe.webp"
+    },
+    {
+     "u": "https://static.wixstatic.com/media/d1fb29_72d3915323b04de682eac365eb96c6c5~mv2.jpg",
+     "p": "img/三代目-Colorful-Studio/3e8cb45ac08d.webp"
+    },
+    {
+     "u": "https://static.wixstatic.com/media/d1fb29_ff6acb387c124467b054a2324c5c56ef~mv2.jpg",
+     "p": "img/三代目-Colorful-Studio/73673bb6112f.webp"
+    },
+    {
+     "u": "https://static.wixstatic.com/media/d1fb29_fc328003c3fb494aa3d9aa490d792ecf~mv2.jpg",
+     "p": "img/三代目-Colorful-Studio/046dae81cf3b.webp"
+    },
+    {
+     "u": "https://static.wixstatic.com/media/d1fb29_6ba1b173b05d4c7f96dedb0353f995ab~mv2.jpg",
+     "p": "img/三代目-Colorful-Studio/47020d25dea8.webp"
+    },
+    {
+     "u": "https://static.wixstatic.com/media/d1fb29_9023ddddaed642b191001c09515b0b14~mv2.jpg",
+     "p": "img/三代目-Colorful-Studio/b5c11f938b08.webp"
+    },
+    {
+     "u": "https://static.wixstatic.com/media/d1fb29_ede04cdf2c984f8a8c22c910b3d342c1~mv2.jpg",
+     "p": "img/三代目-Colorful-Studio/b37e2cced9a9.webp"
+    },
+    {
+     "u": "https://static.wixstatic.com/media/d1fb29_1e5fb28695d048cb8ea202018b6e362b~mv2.jpg",
+     "p": "img/三代目-Colorful-Studio/50a45de5753a.webp"
+    },
+    {
+     "u": "https://static.wixstatic.com/media/d1fb29_864823fd7b594031af201422c431186e~mv2.jpg",
+     "p": "img/三代目-Colorful-Studio/c068531fd050.webp"
+    },
+    {
+     "u": "https://static.wixstatic.com/media/d1fb29_3dd5c582f3c946269a37286a9d340e59~mv2.jpg",
+     "p": "img/三代目-Colorful-Studio/58a9c772bc17.webp"
+    },
+    {
+     "u": "https://static.wixstatic.com/media/d1fb29_c96a815010ad42898aeb2490c8bfa100~mv2.jpg",
+     "p": "img/三代目-Colorful-Studio/266b7bddc62f.webp"
+    },
+    {
+     "u": "https://static.wixstatic.com/media/d1fb29_2e49113217b64f8ca5f5942c80cf4516~mv2.jpg",
+     "p": "img/三代目-Colorful-Studio/312778bb8d11.webp"
+    },
+    {
+     "u": "https://static.wixstatic.com/media/d1fb29_bbc1f4a77a45442b9910d8337d583f1c~mv2.jpg",
+     "p": "img/三代目-Colorful-Studio/b4ede62e54e0.webp"
+    },
+    {
+     "u": "https://static.wixstatic.com/media/d1fb29_dd3e47a319cb4b1282ea5357f40110a5~mv2.jpg",
+     "p": "img/三代目-Colorful-Studio/85206d14d87f.webp"
     }
    ]
   },
@@ -6081,12 +6178,12 @@
    "district": "TSURU 鶴棚,東區",
    "address": "台南東區(官網未公開明確門牌)",
    "features": "小型創作棚,10+特殊棚景:天台、和風鶴棚、探險家閣樓、小房間、臥室、魚缸、素背景、薔薇花房、廢土電子終端、夢境放映室。人像創作/團拍/Cosplay。神牛/COMET 燈具、C-stand、監看螢幕。平假日約600/hr,上限4人。",
-   "price": "",
+   "price": "每小時：臥室 600、小房間 600、薔薇花房 500（上限 3 人）、探險家閣樓 800、水缸-深夢花匣 700、辦公室 700、素背景 500、夢境放映室 600（上限 3 人）、電子終端 600（上限 3 人）、鶴棚 800、天台 600，其餘上限 4 人；超過每人每小時 +100；1 小時起租，附前後各半小時整裝",
    "status": "open",
-   "status_note": "2026-12-25：官方 IG 2026-12-08 仍有發文；官網已搬到 twilightsuru.wixsite.com，舊 weebly 站已關閉",
+   "status_note": "2026-12-31：官網可開，新增限定景「水缸-深夢花匣」；「水缸」標示暫停開放；天台 10/13 起重啟預約（未標年份）",
    "notes": "",
    "fb_only": false,
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-31",
    "sources": [
     {
      "kind": "official",
@@ -6221,6 +6318,66 @@
     {
      "u": "https://static.wixstatic.com/media/a4a695_09003164428f4681b40481b08e824fa4~mv2.jpg",
      "p": "img/曙暮光工作室/48a1511f0746.webp"
+    },
+    {
+     "u": "https://static.wixstatic.com/media/a4a695_e47365751a734b778ed28cd0e0b60c7f~mv2.jpg",
+     "p": "img/曙暮光工作室/1c17ac772a82.webp"
+    },
+    {
+     "u": "https://static.wixstatic.com/media/a4a695_7f42f7b58a834f9daa7b042f8b2284c4~mv2.jpg",
+     "p": "img/曙暮光工作室/79f3cc1921b2.webp"
+    },
+    {
+     "u": "https://static.wixstatic.com/media/a4a695_feff6b736a094594aa5910a868eb7df8~mv2.jpg",
+     "p": "img/曙暮光工作室/07a28ab7bd59.webp"
+    },
+    {
+     "u": "https://static.wixstatic.com/media/a4a695_f279904b546b40a8aafcdcce41c49223~mv2.jpg",
+     "p": "img/曙暮光工作室/10d8814e1de5.webp"
+    },
+    {
+     "u": "https://static.wixstatic.com/media/a4a695_f6dff8880df246b0b9e203fe8f5a9c83~mv2.jpg",
+     "p": "img/曙暮光工作室/c852239e5010.webp"
+    },
+    {
+     "u": "https://static.wixstatic.com/media/a4a695_f6eeeb207bc34197ae5eadde77144f16~mv2.jpg",
+     "p": "img/曙暮光工作室/d6c26e1488ce.webp"
+    },
+    {
+     "u": "https://static.wixstatic.com/media/a4a695_cf58eaeda4944bbebc511323b28313ca~mv2.jpg",
+     "p": "img/曙暮光工作室/c470a103ad59.webp"
+    },
+    {
+     "u": "https://static.wixstatic.com/media/a4a695_913069caec9f431097519a7498b0c2b7~mv2.jpg",
+     "p": "img/曙暮光工作室/3aeee7592fe6.webp"
+    },
+    {
+     "u": "https://static.wixstatic.com/media/a4a695_586659c58dde4883bdfa116e9c7bc11d~mv2.jpg",
+     "p": "img/曙暮光工作室/dc8096faaf44.webp"
+    },
+    {
+     "u": "https://static.wixstatic.com/media/a4a695_582d4be24cf64bb48434e8374176f68b~mv2.jpg",
+     "p": "img/曙暮光工作室/7606ac0fc0dd.webp"
+    },
+    {
+     "u": "https://static.wixstatic.com/media/a4a695_d0947bdfc4a147d4a15483e0f1f26013~mv2.jpg",
+     "p": "img/曙暮光工作室/a1ec2a7488d3.webp"
+    },
+    {
+     "u": "https://static.wixstatic.com/media/a4a695_2c375d4348d8485eb48839cf57c45093~mv2.jpg",
+     "p": "img/曙暮光工作室/8549b8b5134e.webp"
+    },
+    {
+     "u": "https://static.wixstatic.com/media/a4a695_181bb45398114138860bb351a0c8b19c~mv2.jpg",
+     "p": "img/曙暮光工作室/a96acb59b2b7.webp"
+    },
+    {
+     "u": "https://static.wixstatic.com/media/a4a695_461aad67ec694d91834c4429d168ff14~mv2.jpg",
+     "p": "img/曙暮光工作室/8a3ce034f242.webp"
+    },
+    {
+     "u": "https://static.wixstatic.com/media/a4a695_3f814c1882ee4aff8535bfc3a4c05f67~mv2.jpg",
+     "p": "img/曙暮光工作室/37d82150d83f.webp"
     }
    ]
   },
@@ -7031,12 +7188,12 @@
    "district": "西區",
    "address": "嘉義市西區西榮街213號",
    "features": "2015創立的 Cosplay 主題實景棚,裝潢擺設皆棚主手工打造。4主題場景:總督書房、愛麗絲的宴會廳、龍鳳閣(中式)、中東棚。歐式書房/歐風宴會廳/中式古典。距嘉義火車站後站步行約6分。",
-   "price": "",
+   "price": "2026-10-25 起適用（含 5 人，第 6 人每次 +200）：單棚 平日 1h 500／2h 950／3h 1,350／4h 1,700，假日 600／1,150／1,650／2,000，超過 4 小時每小時 +400／+450；單層（上限 10 人）平日 1h 950／2h 1,750／3h 2,500／4h 3,100，假日 1,150／2,100／3,000／3,650；全館 5h（上限 18 人）平日 6,000／假日 8,000；平日娃娃方案 4h 2,000（上限 4 人）",
    "status": "open",
-   "status_note": "2026-12-25：Google 地圖顯示營業中；官網已搬到 kagestudio7.wordpress.com，舊 weebly 站已關閉",
+   "status_note": "2026-12-31：官網可開，四棚與已知一致，無歇業或搬遷公告；價格頁為 2026-10-25 起適用的版本",
    "notes": "",
    "fb_only": false,
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-31",
    "sources": [
     {
      "kind": "official",
@@ -7333,10 +7490,10 @@
    "features": "65坪實景攝影棚，2500元/時、低消3小時。場景含自然光、家景客廳、磚牆、綠色植物、浴室、咖啡廳、廚房、酒吧、床景。頁面未列地址。",
    "price": "NT$2500（PONPAI 顯示，未註明計價單位）",
    "status": "open",
-   "status_note": "2026-12-24：PONPAI 頁可開，無公告，照片 26 張皆已存",
+   "status_note": "2026-12-31：PONPAI 頁面可開，無歇業公告，價格未變",
    "notes": "",
    "fb_only": false,
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-31",
    "sources": [
     {
      "kind": "ponpai",
@@ -7868,10 +8025,10 @@
    "features": "20坪公寓家景實景棚，附頂樓天臺；居家／北歐／韓風，自然光、廚房吧檯、床景、客廳、浴室、陽台頂樓，容納18人，捷運10分內",
    "price": "",
    "status": "open",
-   "status_note": "2026-12-24：PONPAI 頁可開，無公告，照片 29 張皆已存",
+   "status_note": "2026-12-31：PONPAI 頁面可開，無歇業公告",
    "notes": "",
    "fb_only": false,
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-31",
    "sources": [
     {
      "kind": "ponpai",
@@ -9493,10 +9650,10 @@
    "features": "3層約200坪、50+角度。工業/韓風/華麗宮廷歐風/中東風/居家;拱門、床景、酒吧、書房、壁爐、乾燥花、白/黑棚/背景紙。婚紗/寫真/網拍/Cosplay。",
    "price": "NT$875 ~ NT$1500（PONPAI 區間）",
    "status": "open",
-   "status_note": "2026-12-24：PONPAI 頁可開，無公告，照片 25 張皆已存",
+   "status_note": "2026-12-31：PONPAI 頁面可開，無歇業公告，價格區間未變",
    "notes": "",
    "fb_only": false,
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-31",
    "sources": [
     {
      "kind": "ponpai",
@@ -11817,10 +11974,10 @@
    "features": "",
    "price": "",
    "status": "suspect_closed",
-   "status_note": "2026-12-24：無網址可查，WebSearch 查不到此店資料；未見歇業公告，維持疑似，待人工確認",
+   "status_note": "2026-12-31：搜尋查無此店的官網、粉專或地圖頁，也沒看到歇業公告；維持疑似歇業，需人工確認",
    "notes": "完全找不到 FB 以外公開來源(搜尋僅命中名稱相近的其他業者)。",
    "fb_only": true,
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-31",
    "sources": [],
    "photos": []
   },
@@ -13010,10 +13167,10 @@
    "features": "",
    "price": "頁面未列場地價格；燈具可加價租借",
    "status": "open",
-   "status_note": "2026-12-24：預約頁可開，仍介紹室內棚景與天台，提示需電話預約，無歇業公告",
+   "status_note": "2026-12-31：預約頁可開，無歇業公告",
    "notes": "完全找不到 FB 以外公開來源。",
    "fb_only": true,
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-31",
    "sources": [
     {
      "kind": "fb",
@@ -14021,10 +14178,10 @@
    "features": "實景攝影棚，適合 Cosplay 與婚紗攝影。60 坪、可容 25 人。風格：復古歐風、北歐風、奇幻風、希臘風、中世紀風、哥德風、日式和風、中國風。場景：庭園、教堂/神社/城堡、書房、廢墟/地窖、花牆、綠色植物、床景、磚牆。NT$800～1600。",
    "price": "NT$800 ~ NT$1600（PONPAI 區間）",
    "status": "open",
-   "status_note": "2026-12-24：PONPAI 頁可開，無公告，照片 31 張皆已存",
+   "status_note": "2026-12-31：PONPAI 頁面可開，無歇業公告，價格區間未變",
    "notes": "",
    "fb_only": false,
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-31",
    "sources": [
     {
      "kind": "official",
@@ -14793,10 +14950,10 @@
    "features": "",
    "price": "",
    "status": "suspect_closed",
-   "status_note": "2026-12-24：無網址可查，WebSearch 查不到此店資料；未見歇業公告，維持疑似，待人工確認",
+   "status_note": "2026-12-31：搜尋查無此店的官網、粉專或地圖頁，也沒看到歇業公告；維持疑似歇業，需人工確認",
    "notes": "完全找不到對應公開來源(同名者皆為不相關的建築事務所/後製公司)。",
    "fb_only": false,
-   "last_checked": "2026-12-24",
+   "last_checked": "2026-12-31",
    "sources": [],
    "photos": []
   },
@@ -15437,7 +15594,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/c57fb18f-b5b4-40ed-81f1-81b5c7fa8a70",
     "exact": true
    },
-   "s": 46
+   "s": 47
   },
   {
    "id": 17,
@@ -15451,7 +15608,7 @@
     "蘿莉塔"
    ],
    "photo": null,
-   "s": 56
+   "s": 57
   },
   {
    "id": 566,
@@ -15472,7 +15629,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/fdd737db-e91e-4bce-b288-a464d013e7f7",
     "exact": true
    },
-   "s": 31
+   "s": 32
   },
   {
    "id": 577,
@@ -15498,7 +15655,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/8949e2c4-6580-4839-b33c-172d8f37e0b2",
     "exact": true
    },
-   "s": 32
+   "s": 33
   },
   {
    "id": 26,
@@ -15516,7 +15673,7 @@
     "u": "https://blancstudio.weebly.com/uploads/2/6/9/7/26976409/4355945_orig.jpg",
     "exact": true
    },
-   "s": 34
+   "s": 35
   },
   {
    "id": 27,
@@ -15534,7 +15691,7 @@
     "u": "https://blancstudio.weebly.com/uploads/2/6/9/7/26976409/002.jpg",
     "exact": false
    },
-   "s": 34
+   "s": 35
   },
   {
    "id": 28,
@@ -15552,7 +15709,7 @@
     "u": "https://blancstudio.weebly.com/uploads/2/6/9/7/26976409/1_orig.jpg",
     "exact": true
    },
-   "s": 34
+   "s": 35
   },
   {
    "id": 29,
@@ -15571,7 +15728,7 @@
     "u": "https://blancstudio.weebly.com/uploads/2/6/9/7/26976409/002_orig.jpg",
     "exact": true
    },
-   "s": 34
+   "s": 35
   },
   {
    "id": 30,
@@ -15590,7 +15747,7 @@
     "u": "https://static.wixstatic.com/media/e664e7_fec5f86b7b274e0a8ebd8b6587784446~mv2.jpg/v1/fit/w_1200,h_1200,q_85/e664e7_fec5f86b7b274e0a8ebd8b6587784446~mv2.jpg",
     "exact": true
    },
-   "s": 52
+   "s": 53
   },
   {
    "id": 31,
@@ -15609,7 +15766,7 @@
     "u": "https://static.wixstatic.com/media/e664e7_8e697365117243bc8a890739487ff20d~mv2.jpg/v1/fit/w_1200,h_1200,q_85/e664e7_8e697365117243bc8a890739487ff20d~mv2.jpg",
     "exact": true
    },
-   "s": 52
+   "s": 53
   },
   {
    "id": 32,
@@ -15627,7 +15784,7 @@
     "u": "https://static.wixstatic.com/media/e664e7_147d70355e9544d4953aaf959b5191cb~mv2.jpg/v1/fit/w_1200,h_1200,q_85/e664e7_147d70355e9544d4953aaf959b5191cb~mv2.jpg",
     "exact": true
    },
-   "s": 52
+   "s": 53
   },
   {
    "id": 33,
@@ -15646,7 +15803,7 @@
     "u": "https://static.wixstatic.com/media/e664e7_fa76cccded0b461794d9638859706d7c~mv2.jpg/v1/fit/w_1200,h_1200,q_85/e664e7_fa76cccded0b461794d9638859706d7c~mv2.jpg",
     "exact": true
    },
-   "s": 52
+   "s": 53
   },
   {
    "id": 34,
@@ -15665,7 +15822,7 @@
     "u": "https://static.wixstatic.com/media/e664e7_7093120a00e14a1c98997fe668c3a34f~mv2.jpg/v1/fit/w_1200,h_1200,q_85/e664e7_7093120a00e14a1c98997fe668c3a34f~mv2.jpg",
     "exact": true
    },
-   "s": 52
+   "s": 53
   },
   {
    "id": 40,
@@ -15792,7 +15949,7 @@
     "u": "https://static.wixstatic.com/media/6931bb_a8cc278f5b8b429ba94b56e51ba08194~mv2.jpg/v1/fill/w_980,h_651,al_c,q_85,usm_0.66_1.00_0.01,enc_auto/4.jpg",
     "exact": true
    },
-   "s": 57
+   "s": 58
   },
   {
    "id": 51,
@@ -15811,7 +15968,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/f0d43fb2-5b59-4f5e-be8f-8e5001ddca4a",
     "exact": true
    },
-   "s": 57
+   "s": 58
   },
   {
    "id": 52,
@@ -15829,7 +15986,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/c930adda-51f6-483a-b861-fbc66f096865",
     "exact": true
    },
-   "s": 57
+   "s": 58
   },
   {
    "id": 53,
@@ -15848,7 +16005,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/325755e5-07bc-40e7-9269-489f93f1896e",
     "exact": true
    },
-   "s": 57
+   "s": 58
   },
   {
    "id": 54,
@@ -15867,7 +16024,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/113d48ff-4fc5-4ddc-80df-323fdb8f0533",
     "exact": true
    },
-   "s": 30
+   "s": 31
   },
   {
    "id": 55,
@@ -15884,7 +16041,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/74aada92-81f6-4573-8cb7-bb8969926bb1",
     "exact": true
    },
-   "s": 30
+   "s": 31
   },
   {
    "id": 56,
@@ -15901,7 +16058,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/ca3f3c63-10e2-4672-a06e-a60196f827a6",
     "exact": true
    },
-   "s": 30
+   "s": 31
   },
   {
    "id": 57,
@@ -15918,7 +16075,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/ed0bf0d7-6b76-497d-9dbc-f7cd70422df0",
     "exact": true
    },
-   "s": 30
+   "s": 31
   },
   {
    "id": 58,
@@ -15936,7 +16093,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/0bc235c1-2925-41ae-8cf6-48ac2fb3796a",
     "exact": false
    },
-   "s": 30
+   "s": 31
   },
   {
    "id": 581,
@@ -16144,7 +16301,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/2a8654dc-75d1-4a30-9b7a-cc08ca149d44",
     "exact": true
    },
-   "s": 48
+   "s": 49
   },
   {
    "id": 155,
@@ -16164,7 +16321,7 @@
     "u": "https://static.wixstatic.com/media/ba4659_939ba8f9bf414c72a65261e5c8008115~mv2.jpg/v1/fill/w_725,h_528,q_90,enc_avif,quality_auto/ba4659_939ba8f9bf414c72a65261e5c8008115~mv2.jpg",
     "exact": true
    },
-   "s": 33
+   "s": 34
   },
   {
    "id": 156,
@@ -16184,7 +16341,7 @@
     "u": "https://static.wixstatic.com/media/ba4659_b56959fd430147fb91e5326ef9b80862~mv2.jpg/v1/fit/w_725,h_534,q_90,enc_avif,quality_auto/ba4659_b56959fd430147fb91e5326ef9b80862~mv2.jpg",
     "exact": true
    },
-   "s": 33
+   "s": 34
   },
   {
    "id": 157,
@@ -16203,7 +16360,7 @@
     "u": "https://static.wixstatic.com/media/ba4659_39a7b22a4baa4177882390e8303a799d~mv2.jpg/v1/fit/w_725,h_513,q_90,enc_avif,quality_auto/ba4659_39a7b22a4baa4177882390e8303a799d~mv2.jpg",
     "exact": true
    },
-   "s": 33
+   "s": 34
   },
   {
    "id": 158,
@@ -16222,7 +16379,7 @@
     "u": "https://static.wixstatic.com/media/ba4659_519daa2174834fb78a3d18c4eef39194~mv2.jpg/v1/fit/w_725,h_513,q_90,enc_avif,quality_auto/ba4659_519daa2174834fb78a3d18c4eef39194~mv2.jpg",
     "exact": true
    },
-   "s": 33
+   "s": 34
   },
   {
    "id": 159,
@@ -16241,7 +16398,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/0e7c9e05-7ba5-49c7-83e1-8cb87bf4f9e5",
     "exact": true
    },
-   "s": 33
+   "s": 34
   },
   {
    "id": 160,
@@ -16259,7 +16416,7 @@
     "u": "https://www.facebook.com/photo/?fbid=1636775267800568",
     "exact": false
    },
-   "s": 35
+   "s": 36
   },
   {
    "id": 161,
@@ -16273,7 +16430,7 @@
     "廢墟頹廢"
    ],
    "photo": null,
-   "s": 35
+   "s": 36
   },
   {
    "id": 162,
@@ -16286,7 +16443,7 @@
     "日式和風"
    ],
    "photo": null,
-   "s": 35
+   "s": 36
   },
   {
    "id": 163,
@@ -16304,7 +16461,7 @@
     "u": "https://www.facebook.com/photo/?fbid=1653428799468548",
     "exact": true
    },
-   "s": 35
+   "s": 36
   },
   {
    "id": 164,
@@ -16322,7 +16479,7 @@
     "u": "https://www.facebook.com/photo/?fbid=1636775024467259",
     "exact": true
    },
-   "s": 35
+   "s": 36
   },
   {
    "id": 165,
@@ -16339,7 +16496,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/76de56a1-b856-47ba-86b7-fff693566176?img_resize_type=high",
     "exact": false
    },
-   "s": 36
+   "s": 37
   },
   {
    "id": 166,
@@ -16356,7 +16513,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/89c31e14-ead0-4b15-970f-5711d5464b41?img_resize_type=high",
     "exact": false
    },
-   "s": 36
+   "s": 37
   },
   {
    "id": 167,
@@ -16376,7 +16533,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/54f76dcb-6e79-4e2e-a000-76a4ccec38b9?img_resize_type=high",
     "exact": true
    },
-   "s": 36
+   "s": 37
   },
   {
    "id": 168,
@@ -16394,7 +16551,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/8b22a63d-3ddb-4c29-96c3-aba1d457dde1?img_resize_type=high",
     "exact": false
    },
-   "s": 36
+   "s": 37
   },
   {
    "id": 169,
@@ -16412,7 +16569,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/8b5637de-1f14-4974-91e3-5a8a446afc51?img_resize_type=high",
     "exact": false
    },
-   "s": 36
+   "s": 37
   },
   {
    "id": 170,
@@ -16429,7 +16586,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/cf818d1c-c962-4012-9ce6-9da85bf39f70?img_resize_type=high",
     "exact": true
    },
-   "s": 36
+   "s": 37
   },
   {
    "id": 171,
@@ -16446,7 +16603,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/df8cca68-f379-4f6c-885d-7431602c5656?img_resize_type=high",
     "exact": true
    },
-   "s": 36
+   "s": 37
   },
   {
    "id": 172,
@@ -16463,7 +16620,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/b4a7a8cc-5921-40c1-b30f-3b0ed8b2c99a?img_resize_type=high",
     "exact": false
    },
-   "s": 36
+   "s": 37
   },
   {
    "id": 565,
@@ -16528,7 +16685,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/f1582989-b034-4d08-a4be-4c4f0898a7e8",
     "exact": true
    },
-   "s": 49
+   "s": 50
   },
   {
    "id": 578,
@@ -16594,7 +16751,7 @@
     "u": "https://colorfulstudio3rd.weebly.com/uploads/9/7/1/8/97185638/img-8978.jpeg",
     "exact": false
    },
-   "s": 51
+   "s": 52
   },
   {
    "id": 182,
@@ -16613,7 +16770,7 @@
     "u": "https://static.wixstatic.com/media/d1fb29_5fc616236238477d94f3bc90c420e44a~mv2.jpg/v1/fit/w_530,h_422,q_90,enc_avif,quality_auto/d1fb29_5fc616236238477d94f3bc90c420e44a~mv2.jpg",
     "exact": true
    },
-   "s": 51
+   "s": 52
   },
   {
    "id": 183,
@@ -16633,7 +16790,7 @@
     "u": "https://static.wixstatic.com/media/d1fb29_b2086715ff2842479b2aae02f2fb1b79~mv2.jpg/v1/fit/w_530,h_422,q_90,enc_avif,quality_auto/d1fb29_b2086715ff2842479b2aae02f2fb1b79~mv2.jpg",
     "exact": true
    },
-   "s": 51
+   "s": 52
   },
   {
    "id": 184,
@@ -16651,7 +16808,7 @@
     "u": "https://static.wixstatic.com/media/d1fb29_d942447b050743868fc4bdfdbd3cf602~mv2.jpg/v1/crop/x_0,y_363,w_2000,h_1333/fill/w_470,h_310,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/DSCF2918_edited.jpg",
     "exact": false
    },
-   "s": 51
+   "s": 52
   },
   {
    "id": 185,
@@ -16668,7 +16825,7 @@
     "u": "https://static.wixstatic.com/media/d1fb29_42f356360aef4662b6a72ebed62a2a1b~mv2.jpg/v1/fit/w_530,h_422,q_90,enc_avif,quality_auto/d1fb29_42f356360aef4662b6a72ebed62a2a1b~mv2.jpg",
     "exact": false
    },
-   "s": 51
+   "s": 52
   },
   {
    "id": 186,
@@ -16688,7 +16845,42 @@
     "u": "https://static.wixstatic.com/media/d1fb29_f25bb10c589d4841bec32432c5578642~mv2.jpg/v1/fit/w_530,h_422,q_90,enc_avif,quality_auto/d1fb29_f25bb10c589d4841bec32432c5578642~mv2.jpg",
     "exact": true
    },
-   "s": 51
+   "s": 52
+  },
+  {
+   "id": 585,
+   "name": "廚房區",
+   "desc": "約 12 坪的白色系實景廚房：大面窗加百葉、磁磚中島吧檯與高腳椅、整排流理台",
+   "status": "active",
+   "period": "",
+   "price": "",
+   "tags": [
+    "廚房",
+    "自然光"
+   ],
+   "photo": {
+    "p": "img/信二家廚-ShinjiLiving-內湖店/8e000af929f5.webp",
+    "u": "https://asset.ponpai.tw/ponpai-prod/studio/bf278218-cd79-4e89-a8dd-f14a7149b61d",
+    "exact": true
+   },
+   "s": 25
+  },
+  {
+   "id": 586,
+   "name": "日光棚景傢俱景區",
+   "desc": "挑高的開窗空間，可用自然光，另有背景紙與傢俱",
+   "status": "active",
+   "period": "",
+   "price": "",
+   "tags": [
+    "自然光"
+   ],
+   "photo": {
+    "p": "img/信二家廚-ShinjiLiving-內湖店/c25a61d7e9a6.webp",
+    "u": "https://asset.ponpai.tw/ponpai-prod/studio/b68c3611-2867-49e3-9cab-e872781981b9",
+    "exact": true
+   },
+   "s": 25
   },
   {
    "id": 510,
@@ -16706,7 +16898,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/b9f5236b-239a-4159-9e8a-59f7cddc78d5",
     "exact": true
    },
-   "s": 53
+   "s": 54
   },
   {
    "id": 511,
@@ -16723,7 +16915,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/82bc0ba9-1fe6-4b71-a04c-bba547975a79",
     "exact": true
    },
-   "s": 53
+   "s": 54
   },
   {
    "id": 509,
@@ -16740,7 +16932,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/e19a369f-b8ae-40a6-8d1f-b6485a515374",
     "exact": false
    },
-   "s": 53
+   "s": 54
   },
   {
    "id": 512,
@@ -16757,7 +16949,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/7f78d7d9-5b3c-4a79-9209-2c38b1661ce7",
     "exact": true
    },
-   "s": 53
+   "s": 54
   },
   {
    "id": 508,
@@ -16776,7 +16968,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/5d318f1a-9202-4d46-a066-eaafa0664b8e",
     "exact": false
    },
-   "s": 53
+   "s": 54
   },
   {
    "id": 507,
@@ -16793,7 +16985,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/35b67bec-dcb8-46d0-9ad5-f4a0d8eb3bd5",
     "exact": true
    },
-   "s": 53
+   "s": 54
   },
   {
    "id": 557,
@@ -16816,7 +17008,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/8049c721-e673-4e61-814e-0357d063c7a0",
     "exact": true
    },
-   "s": 25
+   "s": 26
   },
   {
    "id": 204,
@@ -16834,7 +17026,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/112546b7-244d-43dd-828d-aee03d76e125",
     "exact": true
    },
-   "s": 28
+   "s": 29
   },
   {
    "id": 205,
@@ -16851,7 +17043,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/5231276b-4fe1-45a9-a945-a09da4497dad",
     "exact": true
    },
-   "s": 28
+   "s": 29
   },
   {
    "id": 206,
@@ -16868,7 +17060,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/59bab1cc-7608-4170-b183-6977b1dc2012",
     "exact": true
    },
-   "s": 28
+   "s": 29
   },
   {
    "id": 207,
@@ -16885,7 +17077,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/a3045c59-b940-4bbc-a471-9269f4a91408",
     "exact": true
    },
-   "s": 28
+   "s": 29
   },
   {
    "id": 208,
@@ -16902,7 +17094,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/3da481b3-ba4d-4285-b27d-4329328edcf8",
     "exact": true
    },
-   "s": 28
+   "s": 29
   },
   {
    "id": 554,
@@ -16921,7 +17113,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/3345c9ec-f885-42e3-b4d8-6f22c16ce7c4",
     "exact": true
    },
-   "s": 29
+   "s": 30
   },
   {
    "id": 275,
@@ -16940,7 +17132,7 @@
     "u": "https://www.facebook.com/photo/?fbid=1269892075148126",
     "exact": false
    },
-   "s": 50
+   "s": 51
   },
   {
    "id": 276,
@@ -16959,7 +17151,7 @@
     "u": "https://www.facebook.com/photo/?fbid=1269892181814782",
     "exact": false
    },
-   "s": 50
+   "s": 51
   },
   {
    "id": 291,
@@ -17028,7 +17220,7 @@
     "u": "https://cdn.tinybook.cc/wp-content/uploads/sites/6051/2026/06/6a1ebd8d9099c.jpg",
     "exact": true
    },
-   "s": 38
+   "s": 39
   },
   {
    "id": 572,
@@ -17047,7 +17239,7 @@
     "u": "https://cdn.tinybook.cc/wp-content/uploads/sites/6051/2026/06/6a1ebd575a772.jpg",
     "exact": true
    },
-   "s": 38
+   "s": 39
   },
   {
    "id": 573,
@@ -17065,7 +17257,7 @@
     "u": "https://cdn.tinybook.cc/wp-content/uploads/sites/6051/2026/06/6a1ebd97e4feb.jpg",
     "exact": true
    },
-   "s": 38
+   "s": 39
   },
   {
    "id": 487,
@@ -17083,7 +17275,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/1f6cf595-2cb8-4c5d-9138-e4a4661ffd15",
     "exact": true
    },
-   "s": 26
+   "s": 27
   },
   {
    "id": 488,
@@ -17101,7 +17293,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/ad79a9ab-66ca-4f83-bb58-f21a24764945",
     "exact": true
    },
-   "s": 26
+   "s": 27
   },
   {
    "id": 489,
@@ -17118,7 +17310,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/f6c6a516-6de4-447e-885c-8595c5ec51c6",
     "exact": true
    },
-   "s": 26
+   "s": 27
   },
   {
    "id": 490,
@@ -17135,7 +17327,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/84be953c-6cc8-4bba-8a52-a0cb74282d42",
     "exact": true
    },
-   "s": 26
+   "s": 27
   },
   {
    "id": 491,
@@ -17152,7 +17344,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/9749badc-509b-4233-89b9-96c8d7e678bd",
     "exact": true
    },
-   "s": 26
+   "s": 27
   },
   {
    "id": 305,
@@ -17170,7 +17362,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/43108c0d-bd63-4c78-8a8d-9c26ca778ec0",
     "exact": true
    },
-   "s": 39
+   "s": 40
   },
   {
    "id": 306,
@@ -17188,7 +17380,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/6d145003-08c4-4db9-9573-b60994ccd392",
     "exact": true
    },
-   "s": 39
+   "s": 40
   },
   {
    "id": 307,
@@ -17205,7 +17397,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/4c80f292-db0a-48dc-8f91-d98a7c0c7f66",
     "exact": true
    },
-   "s": 39
+   "s": 40
   },
   {
    "id": 308,
@@ -17222,7 +17414,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/13642ea4-98e8-4623-a041-b252cd7cf3f6?img_resize_type=high",
     "exact": false
    },
-   "s": 39
+   "s": 40
   },
   {
    "id": 309,
@@ -17240,7 +17432,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/984ac82b-ac16-4e54-a8a7-0894eeb3a5af",
     "exact": true
    },
-   "s": 39
+   "s": 40
   },
   {
    "id": 310,
@@ -17257,7 +17449,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/f42ab3b9-f2bb-491f-af56-85500b4a4e38",
     "exact": true
    },
-   "s": 39
+   "s": 40
   },
   {
    "id": 311,
@@ -17277,7 +17469,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/54da362f-a38d-44ff-bb2c-ed4a4f699073",
     "exact": true
    },
-   "s": 39
+   "s": 40
   },
   {
    "id": 312,
@@ -17295,7 +17487,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/d59bb852-2ca9-40bd-a21f-3d3b6dee0716",
     "exact": true
    },
-   "s": 39
+   "s": 40
   },
   {
    "id": 313,
@@ -17313,7 +17505,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/b2f6be0e-e92d-4b50-b7fa-f04157e7926f",
     "exact": true
    },
-   "s": 39
+   "s": 40
   },
   {
    "id": 314,
@@ -17332,7 +17524,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/fac1079e-c6e7-4929-9cae-a7c46783c865",
     "exact": true
    },
-   "s": 39
+   "s": 40
   },
   {
    "id": 315,
@@ -17350,7 +17542,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/3544fb4d-c07e-4ea7-823c-8e32838eff2d?img_resize_type=high",
     "exact": false
    },
-   "s": 39
+   "s": 40
   },
   {
    "id": 316,
@@ -17368,7 +17560,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/3f4a48af-c004-4057-b233-84046db0d555?img_resize_type=high",
     "exact": false
    },
-   "s": 39
+   "s": 40
   },
   {
    "id": 564,
@@ -17392,7 +17584,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/1a9e7575-bcac-461e-bfd9-cd06c8a9d249",
     "exact": true
    },
-   "s": 27
+   "s": 28
   },
   {
    "id": 568,
@@ -17410,7 +17602,7 @@
     "u": "https://www.makotofoto.com/images/makoto/makotofoto-01.jpg",
     "exact": true
    },
-   "s": 40
+   "s": 41
   },
   {
    "id": 492,
@@ -17431,7 +17623,7 @@
     "u": "https://www.makotofoto.com/images/komuro/nikkokomuro-01.jpg",
     "exact": true
    },
-   "s": 41
+   "s": 42
   },
   {
    "id": 567,
@@ -17450,7 +17642,7 @@
     "u": "https://www.makotofoto.com/images/ruins/ruinsfoto-01.jpg",
     "exact": true
    },
-   "s": 42
+   "s": 43
   },
   {
    "id": 495,
@@ -17471,7 +17663,7 @@
     "u": "https://www.makotofoto.com/images/chifeng/nikkochifeng-01.jpg",
     "exact": true
    },
-   "s": 43
+   "s": 44
   },
   {
    "id": 504,
@@ -17564,7 +17756,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/1ed5fedc-9d2d-4830-ad63-b7022cb09685",
     "exact": true
    },
-   "s": 44
+   "s": 45
   },
   {
    "id": 401,
@@ -17582,7 +17774,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/bd8f77e3-ad63-4e68-8ed1-9a885988a425",
     "exact": true
    },
-   "s": 54
+   "s": 55
   },
   {
    "id": 402,
@@ -17601,7 +17793,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/a366e776-67fe-4452-b7e7-913091fdc9ec",
     "exact": true
    },
-   "s": 54
+   "s": 55
   },
   {
    "id": 403,
@@ -17618,7 +17810,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/5f6ee481-820e-46ea-8d82-92e105f5095b",
     "exact": true
    },
-   "s": 54
+   "s": 55
   },
   {
    "id": 404,
@@ -17635,7 +17827,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/0e16cf55-5902-4c7b-89ca-f6f37f9e7d80",
     "exact": true
    },
-   "s": 54
+   "s": 55
   },
   {
    "id": 405,
@@ -17652,7 +17844,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/9bf0d4b6-3b8c-4f01-83f1-3b4658bae0d5",
     "exact": true
    },
-   "s": 54
+   "s": 55
   },
   {
    "id": 406,
@@ -17670,7 +17862,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/78582f9e-163d-4142-926f-b0721de8901e",
     "exact": true
    },
-   "s": 54
+   "s": 55
   },
   {
    "id": 407,
@@ -17688,7 +17880,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/c91357d5-8362-4a7c-a004-4d1ffda5f56e",
     "exact": true
    },
-   "s": 54
+   "s": 55
   },
   {
    "id": 416,
@@ -17707,7 +17899,7 @@
     "u": "https://www.facebook.com/photo/?fbid=122128902068718893",
     "exact": true
    },
-   "s": 58
+   "s": 59
   },
   {
    "id": 579,
@@ -17729,7 +17921,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/3fe4a347-de46-4496-8dfb-b28720cfac72",
     "exact": true
    },
-   "s": 55
+   "s": 56
   },
   {
    "id": 562,
@@ -17752,7 +17944,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/34087c40-a788-4814-9803-7e180f60f575",
     "exact": true
    },
-   "s": 59
+   "s": 60
   },
   {
    "id": 496,
@@ -17881,7 +18073,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/7db0cb6f-ac56-48b2-87fa-7847391c1bd4",
     "exact": true
    },
-   "s": 45
+   "s": 46
   },
   {
    "id": 459,
@@ -17898,7 +18090,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/1c4b2b50-a46b-4e46-bdf6-93a3d16b792f",
     "exact": true
    },
-   "s": 45
+   "s": 46
   },
   {
    "id": 460,
@@ -17916,7 +18108,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/1fd13f72-527d-4a4e-95eb-b0c0a1b7c667",
     "exact": true
    },
-   "s": 45
+   "s": 46
   },
   {
    "id": 461,
@@ -17933,7 +18125,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/f78c6e7d-f969-40ba-86c5-a95ac43d9c44",
     "exact": true
    },
-   "s": 45
+   "s": 46
   },
   {
    "id": 462,
@@ -17953,7 +18145,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/cc8b3aef-b279-4af8-aa1d-6174e23d47ff",
     "exact": true
    },
-   "s": 45
+   "s": 46
   },
   {
    "id": 463,
@@ -17970,7 +18162,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/7f4560b0-6956-4bc5-b305-35d9cc8c2426",
     "exact": true
    },
-   "s": 45
+   "s": 46
   },
   {
    "id": 464,
@@ -17987,7 +18179,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/f5569d02-2fb3-4fdf-8dac-b46f0e7ca9ee",
     "exact": true
    },
-   "s": 45
+   "s": 46
   },
   {
    "id": 465,
@@ -18004,7 +18196,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/71e1d989-d730-4443-a990-3b158ee5eed0",
     "exact": true
    },
-   "s": 45
+   "s": 46
   },
   {
    "id": 466,
@@ -18021,7 +18213,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/16211d82-9dbb-4850-982e-e1049d0645e1",
     "exact": false
    },
-   "s": 45
+   "s": 46
   },
   {
    "id": 517,
@@ -18040,7 +18232,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/bd9d9a96-0222-48ab-910b-c26f073e4cae",
     "exact": true
    },
-   "s": 82
+   "s": 83
   },
   {
    "id": 18,
@@ -18060,7 +18252,7 @@
     "u": "https://www.artworkstudio.tw/upload/album/20251119121604t648g.jpg",
     "exact": true
    },
-   "s": 104
+   "s": 105
   },
   {
    "id": 532,
@@ -18080,7 +18272,7 @@
     "u": "https://www.artworkstudio.tw/upload/album/20260602150440hy7dy.jpg",
     "exact": true
    },
-   "s": 104
+   "s": 105
   },
   {
    "id": 533,
@@ -18098,7 +18290,7 @@
     "u": "https://www.artworkstudio.tw/upload/album/20250901114345jo9i7.png",
     "exact": true
    },
-   "s": 104
+   "s": 105
   },
   {
    "id": 534,
@@ -18117,7 +18309,7 @@
     "u": "https://www.artworkstudio.tw/upload/album/20260916104523sipup.JPG",
     "exact": true
    },
-   "s": 104
+   "s": 105
   },
   {
    "id": 535,
@@ -18138,7 +18330,7 @@
     "u": "https://www.artworkstudio.tw/upload/album/20260602150758guhaj.jpg",
     "exact": true
    },
-   "s": 104
+   "s": 105
   },
   {
    "id": 19,
@@ -18158,7 +18350,7 @@
     "u": "https://www.artworkstudio.tw/upload/banner/20250827110527wy15r.jpg",
     "exact": true
    },
-   "s": 104
+   "s": 105
   },
   {
    "id": 20,
@@ -18179,7 +18371,7 @@
     "u": "https://www.artworkstudio.tw/upload/banner/20250827111236yq0ge.jpg",
     "exact": true
    },
-   "s": 104
+   "s": 105
   },
   {
    "id": 21,
@@ -18200,7 +18392,7 @@
     "u": "https://annieko.tw/wp-content/uploads/20260423221215_0_4c4917.jpg",
     "exact": true
    },
-   "s": 120
+   "s": 121
   },
   {
    "id": 22,
@@ -18219,7 +18411,7 @@
     "u": "https://annieko.tw/wp-content/uploads/20260423221143_0_d05124.jpg",
     "exact": true
    },
-   "s": 120
+   "s": 121
   },
   {
    "id": 23,
@@ -18240,7 +18432,7 @@
     "u": "https://annieko.tw/wp-content/uploads/20260423221137_0_b9edd5.jpg",
     "exact": true
    },
-   "s": 120
+   "s": 121
   },
   {
    "id": 24,
@@ -18257,7 +18449,7 @@
     "u": "https://annieko.tw/wp-content/uploads/20260423221132_0_142099.jpg",
     "exact": true
    },
-   "s": 120
+   "s": 121
   },
   {
    "id": 25,
@@ -18277,7 +18469,7 @@
     "u": "https://annieko.tw/wp-content/uploads/20260423221104_0_2a4212.jpg",
     "exact": true
    },
-   "s": 120
+   "s": 121
   },
   {
    "id": 46,
@@ -18298,7 +18490,7 @@
     "u": "https://frontierstudiotw.com/images/rooms/c86.jpg",
     "exact": true
    },
-   "s": 83
+   "s": 84
   },
   {
    "id": 47,
@@ -18317,7 +18509,7 @@
     "u": "https://frontierstudiotw.com/images/rooms/j01.jpg",
     "exact": true
    },
-   "s": 83
+   "s": 84
   },
   {
    "id": 48,
@@ -18335,7 +18527,7 @@
     "u": "https://frontierstudiotw.com/images/rooms/b01.jpg",
     "exact": true
    },
-   "s": 83
+   "s": 84
   },
   {
    "id": 49,
@@ -18354,7 +18546,7 @@
     "u": "https://frontierstudiotw.com/images/rooms/f01.jpg",
     "exact": true
    },
-   "s": 83
+   "s": 84
   },
   {
    "id": 50,
@@ -18374,7 +18566,7 @@
     "u": "https://frontierstudiotw.com/images/rooms/e30.jpg",
     "exact": true
    },
-   "s": 83
+   "s": 84
   },
   {
    "id": 65,
@@ -18392,7 +18584,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/a19bd738-91aa-4c64-be1d-e17ed60bdb83",
     "exact": true
    },
-   "s": 122
+   "s": 123
   },
   {
    "id": 66,
@@ -18411,7 +18603,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/590fde53-c30e-4150-bee3-1473cf4ff118",
     "exact": true
    },
-   "s": 122
+   "s": 123
   },
   {
    "id": 67,
@@ -18431,7 +18623,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/fe417b39-297b-43d3-b26a-b4aff87b138a",
     "exact": true
    },
-   "s": 122
+   "s": 123
   },
   {
    "id": 68,
@@ -18449,7 +18641,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/ba3a102a-37f9-42ab-94d8-56aed90bb793",
     "exact": true
    },
-   "s": 122
+   "s": 123
   },
   {
    "id": 69,
@@ -18468,7 +18660,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/f0641e79-74b1-4d5e-b960-a8bb88662fa2",
     "exact": true
    },
-   "s": 122
+   "s": 123
   },
   {
    "id": 70,
@@ -18486,7 +18678,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/d90b8f61-072f-4b67-8448-fe609aafd78a",
     "exact": true
    },
-   "s": 122
+   "s": 123
   },
   {
    "id": 71,
@@ -18504,7 +18696,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/13cb74c5-1113-46d3-be8c-962c92e4d524",
     "exact": true
    },
-   "s": 122
+   "s": 123
   },
   {
    "id": 72,
@@ -18522,7 +18714,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/a6c0eb19-1afc-4f3b-a6cf-41d11ade21a8",
     "exact": true
    },
-   "s": 122
+   "s": 123
   },
   {
    "id": 73,
@@ -18541,7 +18733,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/0bfc63dc-7f86-47b4-86cf-68d168d7f556",
     "exact": false
    },
-   "s": 122
+   "s": 123
   },
   {
    "id": 74,
@@ -18560,7 +18752,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/586312b6-97d7-4754-93e4-815a6527d63b",
     "exact": true
    },
-   "s": 122
+   "s": 123
   },
   {
    "id": 75,
@@ -18578,7 +18770,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/c39664a4-7e76-4337-accf-4adb9862d9a7",
     "exact": true
    },
-   "s": 122
+   "s": 123
   },
   {
    "id": 76,
@@ -18596,7 +18788,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/39fd4ece-1ace-42b7-94e4-d204620aa2c5",
     "exact": true
    },
-   "s": 122
+   "s": 123
   },
   {
    "id": 77,
@@ -18616,7 +18808,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/bc724894-9c2d-460e-afc3-289a997dfb7b",
     "exact": true
    },
-   "s": 122
+   "s": 123
   },
   {
    "id": 78,
@@ -18635,7 +18827,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/708147a0-9499-4b7b-b26c-4b4c28c04915",
     "exact": true
    },
-   "s": 122
+   "s": 123
   },
   {
    "id": 79,
@@ -18654,7 +18846,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/81c48530-0de7-4a19-809e-3b6897cdd5c4",
     "exact": true
    },
-   "s": 122
+   "s": 123
   },
   {
    "id": 80,
@@ -18673,7 +18865,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/e13e067b-342b-46a7-adda-7e48911f873b",
     "exact": true
    },
-   "s": 122
+   "s": 123
   },
   {
    "id": 520,
@@ -18698,7 +18890,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/77dcb0fd-1b65-49b3-b968-9bdeea07d45a?img_resize_type=high",
     "exact": true
    },
-   "s": 105
+   "s": 106
   },
   {
    "id": 539,
@@ -18716,7 +18908,7 @@
     "u": "https://www.liyispace.com/_next/image?url=%2Fimages%2Fscenes%2Fsunset-terrace-01.jpg&w=3840&q=75&dpl=dpl_D1iW6kNjUh2rUZdDBo8TTyXWwnZa",
     "exact": true
    },
-   "s": 105
+   "s": 106
   },
   {
    "id": 538,
@@ -18735,7 +18927,7 @@
     "u": "https://www.liyispace.com/_next/image?url=%2Fimages%2Fscenes%2Fstar-01.jpg&w=3840&q=75&dpl=dpl_D1iW6kNjUh2rUZdDBo8TTyXWwnZa",
     "exact": true
    },
-   "s": 105
+   "s": 106
   },
   {
    "id": 543,
@@ -18753,7 +18945,7 @@
     "u": "https://www.liyispace.com/_next/image?url=%2Fimages%2Fscenes%2Fmirror-field-01.jpg&w=3840&q=75&dpl=dpl_D1iW6kNjUh2rUZdDBo8TTyXWwnZa",
     "exact": true
    },
-   "s": 105
+   "s": 106
   },
   {
    "id": 541,
@@ -18771,7 +18963,7 @@
     "u": "https://www.liyispace.com/_next/image?url=%2Fimages%2Fscenes%2Fwarm-zone-01.jpg&w=3840&q=75&dpl=dpl_D1iW6kNjUh2rUZdDBo8TTyXWwnZa",
     "exact": true
    },
-   "s": 105
+   "s": 106
   },
   {
    "id": 540,
@@ -18790,7 +18982,7 @@
     "u": "https://www.liyispace.com/_next/image?url=%2Fimages%2Fscenes%2Fdusk-corner-01.jpg&w=3840&q=75&dpl=dpl_D1iW6kNjUh2rUZdDBo8TTyXWwnZa",
     "exact": true
    },
-   "s": 105
+   "s": 106
   },
   {
    "id": 537,
@@ -18809,7 +19001,7 @@
     "u": "https://www.liyispace.com/_next/image?url=%2Fimages%2Fscenes%2Fmoon-01.jpg&w=3840&q=75&dpl=dpl_D1iW6kNjUh2rUZdDBo8TTyXWwnZa",
     "exact": true
    },
-   "s": 105
+   "s": 106
   },
   {
    "id": 542,
@@ -18828,7 +19020,7 @@
     "u": "https://www.liyispace.com/_next/image?url=%2Fimages%2Fscenes%2Flight-bath-01.jpg&w=3840&q=75&dpl=dpl_D1iW6kNjUh2rUZdDBo8TTyXWwnZa",
     "exact": true
    },
-   "s": 105
+   "s": 106
   },
   {
    "id": 544,
@@ -18846,7 +19038,7 @@
     "u": "https://www.liyispace.com/_next/image?url=%2Fimages%2Fscenes%2Fknowing-island-01.jpg&w=3840&q=75&dpl=dpl_D1iW6kNjUh2rUZdDBo8TTyXWwnZa",
     "exact": true
    },
-   "s": 105
+   "s": 106
   },
   {
    "id": 536,
@@ -18865,7 +19057,7 @@
     "u": "https://www.liyispace.com/_next/image?url=%2Fimages%2Fscenes%2Fcloud-01.jpg&w=3840&q=75&dpl=dpl_D1iW6kNjUh2rUZdDBo8TTyXWwnZa",
     "exact": true
    },
-   "s": 105
+   "s": 106
   },
   {
    "id": 85,
@@ -18883,7 +19075,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/075e11fe-6716-4f01-9ad9-35a9ad6ad10d",
     "exact": true
    },
-   "s": 98
+   "s": 99
   },
   {
    "id": 86,
@@ -18901,7 +19093,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/dfd17d59-539a-4152-96d4-e3434430a5e2",
     "exact": false
    },
-   "s": 98
+   "s": 99
   },
   {
    "id": 87,
@@ -18919,7 +19111,7 @@
     "u": "https://static.wixstatic.com/media/14bb71_0cf4c97007ac400a9fbc1d9d37a1b7ce~mv2.jpg",
     "exact": true
    },
-   "s": 98
+   "s": 99
   },
   {
    "id": 88,
@@ -18936,7 +19128,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/f3c99c75-b4bb-49b3-88f9-dfe54aa40c4c",
     "exact": false
    },
-   "s": 98
+   "s": 99
   },
   {
    "id": 89,
@@ -18955,7 +19147,7 @@
     "u": "https://static.wixstatic.com/media/14bb71_0bdc7929a1624357a5f351ed6f2d4d3d~mv2.jpg",
     "exact": true
    },
-   "s": 98
+   "s": 99
   },
   {
    "id": 90,
@@ -18975,7 +19167,7 @@
     "u": "https://static.wixstatic.com/media/14bb71_135b268c2e524075832464e50bfbfef8~mv2.jpg",
     "exact": true
    },
-   "s": 98
+   "s": 99
   },
   {
    "id": 91,
@@ -18993,7 +19185,7 @@
     "u": "https://static.wixstatic.com/media/14bb71_16e99de0440a4bd49b2babaad440e123~mv2.jpg",
     "exact": true
    },
-   "s": 98
+   "s": 99
   },
   {
    "id": 556,
@@ -19017,7 +19209,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/e904c7b6-cf0f-4db0-b2a1-38c215de08c4",
     "exact": true
    },
-   "s": 92
+   "s": 93
   },
   {
    "id": 563,
@@ -19041,7 +19233,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/c8f7a039-1d9c-4f80-b1c8-3e06458272fb",
     "exact": true
    },
-   "s": 77
+   "s": 78
   },
   {
    "id": 118,
@@ -19059,7 +19251,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/69420888-46db-4052-a5f7-2af70302a081",
     "exact": true
    },
-   "s": 106
+   "s": 107
   },
   {
    "id": 119,
@@ -19076,7 +19268,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/e58007bb-2b7c-4b02-8c06-f8ea699d5795",
     "exact": true
    },
-   "s": 106
+   "s": 107
   },
   {
    "id": 120,
@@ -19095,7 +19287,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/04399dca-5da5-449c-9732-c48f703d790c",
     "exact": true
    },
-   "s": 106
+   "s": 107
   },
   {
    "id": 121,
@@ -19113,7 +19305,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/f4028d8c-cf5a-4ff6-a6af-14cedea167e2",
     "exact": true
    },
-   "s": 106
+   "s": 107
   },
   {
    "id": 122,
@@ -19131,7 +19323,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/0675152f-0840-4e73-9869-aa83cf94d787",
     "exact": true
    },
-   "s": 106
+   "s": 107
   },
   {
    "id": 123,
@@ -19148,7 +19340,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/164e668a-e364-46a5-a8bf-e0540bd951cf",
     "exact": false
    },
-   "s": 106
+   "s": 107
   },
   {
    "id": 124,
@@ -19165,7 +19357,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/171920d4-26de-4911-a989-adb023e6cac0",
     "exact": false
    },
-   "s": 106
+   "s": 107
   },
   {
    "id": 125,
@@ -19183,7 +19375,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/d26339f5-1110-46fa-ab52-72893c0bf076",
     "exact": true
    },
-   "s": 106
+   "s": 107
   },
   {
    "id": 126,
@@ -19201,7 +19393,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/2c468bbb-2bfe-4673-b1fd-5ffa495c9e6a",
     "exact": true
    },
-   "s": 106
+   "s": 107
   },
   {
    "id": 127,
@@ -19219,7 +19411,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/185ef964-1c47-4416-9213-b60f1ed6b6f8",
     "exact": false
    },
-   "s": 106
+   "s": 107
   },
   {
    "id": 128,
@@ -19236,7 +19428,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/0e87382b-51ff-4454-82ee-2bbdc33c0789",
     "exact": true
    },
-   "s": 106
+   "s": 107
   },
   {
    "id": 129,
@@ -19254,7 +19446,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/1b011d84-aa78-4fe8-b4e1-1467ef9f447d",
     "exact": true
    },
-   "s": 106
+   "s": 107
   },
   {
    "id": 130,
@@ -19273,7 +19465,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/ee7e48fd-c11b-48d4-9e64-098e06da4e6b",
     "exact": true
    },
-   "s": 106
+   "s": 107
   },
   {
    "id": 131,
@@ -19292,7 +19484,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/c1745588-b91e-480c-bd3a-6bf8c99d3ef1",
     "exact": true
    },
-   "s": 106
+   "s": 107
   },
   {
    "id": 146,
@@ -19306,7 +19498,7 @@
     "花景"
    ],
    "photo": null,
-   "s": 102
+   "s": 103
   },
   {
    "id": 147,
@@ -19319,7 +19511,7 @@
     "工業風"
    ],
    "photo": null,
-   "s": 102
+   "s": 103
   },
   {
    "id": 148,
@@ -19332,7 +19524,7 @@
     "日式和風"
    ],
    "photo": null,
-   "s": 102
+   "s": 103
   },
   {
    "id": 149,
@@ -19346,7 +19538,7 @@
     "異國風"
    ],
    "photo": null,
-   "s": 102
+   "s": 103
   },
   {
    "id": 150,
@@ -19359,7 +19551,7 @@
     "酒吧舞台"
    ],
    "photo": null,
-   "s": 102
+   "s": 103
   },
   {
    "id": 151,
@@ -19377,7 +19569,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/185306f9-59a6-4fca-aa01-b732c623c576",
     "exact": true
    },
-   "s": 93
+   "s": 94
   },
   {
    "id": 152,
@@ -19394,7 +19586,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/0dbfeb62-0f2d-4ab7-812e-8fc75f05b606",
     "exact": true
    },
-   "s": 93
+   "s": 94
   },
   {
    "id": 153,
@@ -19413,7 +19605,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/a3f14701-eed1-47ca-ae18-514070333a75",
     "exact": true
    },
-   "s": 93
+   "s": 94
   },
   {
    "id": 154,
@@ -19430,7 +19622,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/feef260b-ad25-4702-994c-8cb95269b7ba",
     "exact": true
    },
-   "s": 93
+   "s": 94
   },
   {
    "id": 552,
@@ -19450,7 +19642,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/fb0cc5c8-486b-4332-8f01-9ac273a3f167",
     "exact": true
    },
-   "s": 84
+   "s": 85
   },
   {
    "id": 499,
@@ -19477,7 +19669,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/0a53ebdc-a3bc-49a1-add5-88a9c60ee1fa",
     "exact": true
    },
-   "s": 107
+   "s": 108
   },
   {
    "id": 559,
@@ -19496,7 +19688,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/9497e1ba-cae2-416f-9eb0-092b83d66da2",
     "exact": true
    },
-   "s": 100
+   "s": 101
   },
   {
    "id": 558,
@@ -19517,7 +19709,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/45a5d236-4c7a-4e2d-84ac-cd238ab7a772",
     "exact": true
    },
-   "s": 100
+   "s": 101
   },
   {
    "id": 195,
@@ -19536,7 +19728,7 @@
     "u": "https://www.instagram.com/lightandtree.studio/p/Ctk5aKhS4TB/",
     "exact": true
    },
-   "s": 87
+   "s": 88
   },
   {
    "id": 209,
@@ -19556,7 +19748,7 @@
     "u": "https://static.wixstatic.com/media/36dcad_5262a2962efe4d43ae05ba9d89c0bc22~mv2.jpg",
     "exact": true
    },
-   "s": 121
+   "s": 122
   },
   {
    "id": 210,
@@ -19576,7 +19768,7 @@
     "u": "https://static.wixstatic.com/media/36dcad_7b8c9e729c6b46aa837c056500d6297d~mv2.jpg",
     "exact": true
    },
-   "s": 121
+   "s": 122
   },
   {
    "id": 247,
@@ -19601,7 +19793,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/0261f9ea-da4b-450d-92dd-bba63185b088",
     "exact": true
    },
-   "s": 94
+   "s": 95
   },
   {
    "id": 248,
@@ -19618,7 +19810,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/84a4fc27-9743-493b-86bb-db7484e10780",
     "exact": true
    },
-   "s": 94
+   "s": 95
   },
   {
    "id": 249,
@@ -19636,7 +19828,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/ab9e42ea-6d37-45d6-a8cd-e83493a6862f",
     "exact": true
    },
-   "s": 94
+   "s": 95
   },
   {
    "id": 250,
@@ -19653,7 +19845,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/9940396b-e14a-4a14-86c9-081742dac481",
     "exact": true
    },
-   "s": 94
+   "s": 95
   },
   {
    "id": 251,
@@ -19671,7 +19863,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/03d47ab2-ba5a-4484-a5dc-230d2ebdb5c2",
     "exact": true
    },
-   "s": 94
+   "s": 95
   },
   {
    "id": 252,
@@ -19689,7 +19881,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/79f3db47-7489-4639-842a-7b74a9ab10dc",
     "exact": true
    },
-   "s": 94
+   "s": 95
   },
   {
    "id": 253,
@@ -19706,7 +19898,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/0f10c512-988c-4c20-9ec4-3dbd1a51ee6c",
     "exact": false
    },
-   "s": 94
+   "s": 95
   },
   {
    "id": 262,
@@ -19724,7 +19916,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/4040ab3e-7bc2-4306-b99d-108b7dc8774f",
     "exact": true
    },
-   "s": 101
+   "s": 102
   },
   {
    "id": 263,
@@ -19741,7 +19933,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/df59e0ba-7e7a-4190-92f0-4c5854e2a48f",
     "exact": true
    },
-   "s": 101
+   "s": 102
   },
   {
    "id": 264,
@@ -19758,7 +19950,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/5a882ad5-7bb8-4869-a57b-f06934b8811c",
     "exact": true
    },
-   "s": 101
+   "s": 102
   },
   {
    "id": 265,
@@ -19776,7 +19968,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/46255e96-f1b4-4c8e-ac14-439bf032332b",
     "exact": true
    },
-   "s": 101
+   "s": 102
   },
   {
    "id": 266,
@@ -19793,7 +19985,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/990df20c-3a2f-4b69-9bac-43a22e99f491",
     "exact": true
    },
-   "s": 101
+   "s": 102
   },
   {
    "id": 267,
@@ -19811,7 +20003,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/4a724907-ce11-41dc-a7fb-59f874fbcc10",
     "exact": true
    },
-   "s": 101
+   "s": 102
   },
   {
    "id": 268,
@@ -19829,7 +20021,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/d1ef071d-5d67-4383-b7ab-adfe21201a94?img_resize_type=high",
     "exact": true
    },
-   "s": 101
+   "s": 102
   },
   {
    "id": 269,
@@ -19847,7 +20039,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/07f6d077-835b-46f8-9129-f856d18dd3cf",
     "exact": false
    },
-   "s": 101
+   "s": 102
   },
   {
    "id": 277,
@@ -19864,7 +20056,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/01db3951-1fc8-4117-824b-7cc58bbb292d",
     "exact": false
    },
-   "s": 95
+   "s": 96
   },
   {
    "id": 278,
@@ -19886,7 +20078,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/66525227-f008-4127-86d1-c195d67d6633",
     "exact": true
    },
-   "s": 95
+   "s": 96
   },
   {
    "id": 279,
@@ -19904,7 +20096,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/608451ec-8e41-4823-848b-cb5bdfc1aa62",
     "exact": true
    },
-   "s": 95
+   "s": 96
   },
   {
    "id": 280,
@@ -19922,7 +20114,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/e8e89e53-f432-4ffd-8810-1a84c31d4146",
     "exact": true
    },
-   "s": 95
+   "s": 96
   },
   {
    "id": 281,
@@ -19939,7 +20131,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/0dc4e0be-6c07-4b1a-9258-2d4025b0f1bf",
     "exact": false
    },
-   "s": 95
+   "s": 96
   },
   {
    "id": 502,
@@ -19967,7 +20159,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/e8e89e53-f432-4ffd-8810-1a84c31d4146",
     "exact": true
    },
-   "s": 96
+   "s": 97
   },
   {
    "id": 571,
@@ -19985,7 +20177,7 @@
     "u": "https://cdn.tinybook.cc/wp-content/uploads/sites/6051/2026/05/6a12e1011a9fe.jpg",
     "exact": true
    },
-   "s": 103
+   "s": 104
   },
   {
    "id": 292,
@@ -20005,7 +20197,7 @@
     "u": "https://shelflife-creative.com/studio-archive/insight-photos/photo-47.webp",
     "exact": true
    },
-   "s": 109
+   "s": 110
   },
   {
    "id": 293,
@@ -20029,7 +20221,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/103caba1-dab5-418b-a5e0-0ae61d89e8e6",
     "exact": false
    },
-   "s": 109
+   "s": 110
   },
   {
    "id": 294,
@@ -20047,7 +20239,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/0bf98f59-bb8d-42d7-b7c7-75a051cafdc6",
     "exact": true
    },
-   "s": 109
+   "s": 110
   },
   {
    "id": 295,
@@ -20070,7 +20262,7 @@
     "u": "https://shelflife-creative.com/studio-archive/insight-photos/photo-49.webp",
     "exact": true
    },
-   "s": 109
+   "s": 110
   },
   {
    "id": 296,
@@ -20088,7 +20280,7 @@
     "u": "https://shelflife-creative.com/studio-archive/insight-photos/photo-40.webp",
     "exact": true
    },
-   "s": 109
+   "s": 110
   },
   {
    "id": 297,
@@ -20108,7 +20300,7 @@
     "u": "https://shelflife-creative.com/studio-archive/insight-photos/photo-34.webp",
     "exact": true
    },
-   "s": 109
+   "s": 110
   },
   {
    "id": 298,
@@ -20128,7 +20320,7 @@
     "u": "https://shelflife-creative.com/studio-archive/insight-photos/photo-25.webp",
     "exact": true
    },
-   "s": 109
+   "s": 110
   },
   {
    "id": 299,
@@ -20147,7 +20339,7 @@
     "u": "https://shelflife-creative.com/studio-archive/insight-photos/photo-51.webp",
     "exact": true
    },
-   "s": 109
+   "s": 110
   },
   {
    "id": 300,
@@ -20164,7 +20356,7 @@
     "u": "https://shelflife-creative.com/studio-archive/insight-photos/photo-39.webp",
     "exact": true
    },
-   "s": 109
+   "s": 110
   },
   {
    "id": 301,
@@ -20182,7 +20374,7 @@
     "u": "https://shelflife-creative.com/studio-archive/insight-photos/photo-20.webp",
     "exact": true
    },
-   "s": 109
+   "s": 110
   },
   {
    "id": 302,
@@ -20200,7 +20392,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/22397dac-3c2e-4330-a0c5-cfe9d82f3eb3",
     "exact": false
    },
-   "s": 109
+   "s": 110
   },
   {
    "id": 303,
@@ -20218,7 +20410,7 @@
     "u": "https://shelflife-creative.com/studio-archive/insight-photos/photo-32.webp",
     "exact": true
    },
-   "s": 109
+   "s": 110
   },
   {
    "id": 304,
@@ -20235,7 +20427,7 @@
     "u": "https://shelflife-creative.com/studio-archive/insight-photos/photo-57.webp",
     "exact": true
    },
-   "s": 109
+   "s": 110
   },
   {
    "id": 317,
@@ -20253,7 +20445,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/94b079d3-84c7-423d-8394-c940cdf31a99",
     "exact": true
    },
-   "s": 88
+   "s": 89
   },
   {
    "id": 318,
@@ -20270,7 +20462,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/84aeba5f-77e7-4a38-ab7c-74682c269473",
     "exact": true
    },
-   "s": 88
+   "s": 89
   },
   {
    "id": 319,
@@ -20287,7 +20479,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/0683779b-64d3-489a-8774-386c7eb4b156",
     "exact": true
    },
-   "s": 88
+   "s": 89
   },
   {
    "id": 320,
@@ -20305,7 +20497,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/73e9f130-3276-4665-a3db-01536edf84ff",
     "exact": true
    },
-   "s": 88
+   "s": 89
   },
   {
    "id": 321,
@@ -20323,7 +20515,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/0b1522ee-f39f-43ff-9225-a548ef56804c",
     "exact": true
    },
-   "s": 88
+   "s": 89
   },
   {
    "id": 322,
@@ -20341,7 +20533,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/064d00ec-f395-453f-833f-68bf32764dcd",
     "exact": true
    },
-   "s": 88
+   "s": 89
   },
   {
    "id": 323,
@@ -20359,7 +20551,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/7b591cef-ef0e-4b5c-b017-b735cd2d98d4",
     "exact": true
    },
-   "s": 88
+   "s": 89
   },
   {
    "id": 324,
@@ -20377,7 +20569,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/1dc75ff3-ea5a-4eb9-bdf8-82c7d72f8189",
     "exact": false
    },
-   "s": 88
+   "s": 89
   },
   {
    "id": 335,
@@ -20403,7 +20595,7 @@
     "u": "https://static.wixstatic.com/media/ed4b7e_04b46f4006214efab93c53540e869b1d~mv2.jpg",
     "exact": true
    },
-   "s": 110
+   "s": 111
   },
   {
    "id": 523,
@@ -20426,7 +20618,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/363077a5-da5e-4a6f-b9da-34a49837a491?img_resize_type=high",
     "exact": true
    },
-   "s": 111
+   "s": 112
   },
   {
    "id": 345,
@@ -20450,7 +20642,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/d23e581f-ddff-440d-8678-092f38689fb8?img_resize_type=high",
     "exact": true
    },
-   "s": 117
+   "s": 118
   },
   {
    "id": 373,
@@ -20469,7 +20661,7 @@
     "u": "https://i.imgur.com/GBWuLUQ.jpeg",
     "exact": true
    },
-   "s": 113
+   "s": 114
   },
   {
    "id": 378,
@@ -20488,7 +20680,7 @@
     "u": "https://images.vocus.cc/547b40cf-1af2-4871-b1f0-4c7628bb039e.jpg",
     "exact": true
    },
-   "s": 81
+   "s": 82
   },
   {
    "id": 379,
@@ -20506,7 +20698,7 @@
     "u": "https://images.vocus.cc/228f0f83-67b6-4958-8537-ce5b1ba60327.jpg",
     "exact": true
    },
-   "s": 81
+   "s": 82
   },
   {
    "id": 380,
@@ -20526,7 +20718,7 @@
     "u": "https://static.wixstatic.com/media/4301c7_f58c3eac53c64c72b125ded4f9d283f6~mv2.png",
     "exact": true
    },
-   "s": 91
+   "s": 92
   },
   {
    "id": 381,
@@ -20547,7 +20739,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/a1c70c99-c7e8-473d-ac97-38687ca61b2b?img_resize_type=high",
     "exact": false
    },
-   "s": 91
+   "s": 92
   },
   {
    "id": 382,
@@ -20565,7 +20757,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/e08332f7-8af8-4bce-a3a6-bd56464b232f?img_resize_type=high",
     "exact": false
    },
-   "s": 91
+   "s": 92
   },
   {
    "id": 383,
@@ -20580,7 +20772,7 @@
     "u": "https://static.wixstatic.com/media/4301c7_3a20b33f69eb4552bd0d0df8cd34de56~mv2.png",
     "exact": true
    },
-   "s": 91
+   "s": 92
   },
   {
    "id": 384,
@@ -20599,7 +20791,7 @@
     "u": "https://static.wixstatic.com/media/4301c7_e976e5530e284b7e88e0fc45f039296e~mv2.jpg",
     "exact": true
    },
-   "s": 91
+   "s": 92
   },
   {
    "id": 385,
@@ -20614,7 +20806,7 @@
     "u": "https://static.wixstatic.com/media/4301c7_6ef3084b71af4298afaf728640243f7d~mv2.jpg",
     "exact": true
    },
-   "s": 91
+   "s": 92
   },
   {
    "id": 386,
@@ -20632,7 +20824,7 @@
     "u": "https://static.wixstatic.com/media/4301c7_688b1ae52927408a847b560fd5f5818f~mv2.jpg/v1/fill/w_2500,h_1250,al_c/4301c7_688b1ae52927408a847b560fd5f5818f~mv2.jpg",
     "exact": false
    },
-   "s": 91
+   "s": 92
   },
   {
    "id": 387,
@@ -20649,7 +20841,7 @@
     "u": "https://static.wixstatic.com/media/11062b_95d34f15761e4114a57b17823228948ef000.jpg/v1/fill/w_1920,h_1080,al_c,q_90,enc_avif,quality_auto/11062b_95d34f15761e4114a57b17823228948ef000.jpg",
     "exact": true
    },
-   "s": 91
+   "s": 92
   },
   {
    "id": 580,
@@ -20669,7 +20861,7 @@
     "u": "https://static.wixstatic.com/media/4301c7_3b8c26b027564d1b9e690f37deed731d~mv2.jpg",
     "exact": true
    },
-   "s": 91
+   "s": 92
   },
   {
    "id": 388,
@@ -20689,7 +20881,7 @@
     "u": "https://static.wixstatic.com/media/4301c7_c22ccac93da749568be9d768dab25adc~mv2.jpg",
     "exact": true
    },
-   "s": 91
+   "s": 92
   },
   {
    "id": 389,
@@ -20708,7 +20900,7 @@
     "u": "https://static.wixstatic.com/media/4301c7_99d0d37315c04833b3fa267aa532097c~mv2.jpg",
     "exact": true
    },
-   "s": 91
+   "s": 92
   },
   {
    "id": 390,
@@ -20723,7 +20915,7 @@
     "u": "https://static.wixstatic.com/media/4301c7_241c601f4c104c6e9fefac5c554afe7d~mv2.png",
     "exact": true
    },
-   "s": 91
+   "s": 92
   },
   {
    "id": 391,
@@ -20743,7 +20935,7 @@
     "u": "https://static.wixstatic.com/media/4301c7_afe723d211e343efad248c78c7e821ae~mv2.jpg",
     "exact": true
    },
-   "s": 91
+   "s": 92
   },
   {
    "id": 408,
@@ -20762,7 +20954,7 @@
     "u": "https://mrrabbitphotolab.com/wp-content/uploads/2026/10/b_e785a7e78987_1-1.jpg",
     "exact": true
    },
-   "s": 89
+   "s": 90
   },
   {
    "id": 409,
@@ -20781,7 +20973,7 @@
     "u": "https://mrrabbitphotolab.com/wp-content/uploads/2026/10/g_e785a7e78987_2.jpg",
     "exact": true
    },
-   "s": 89
+   "s": 90
   },
   {
    "id": 410,
@@ -20794,7 +20986,7 @@
     "中式古風"
    ],
    "photo": null,
-   "s": 89
+   "s": 90
   },
   {
    "id": 411,
@@ -20812,7 +21004,7 @@
     "u": "https://mrrabbitphotolab.com/wp-content/uploads/2026/08/a_e785a7e78987_1.jpg",
     "exact": true
    },
-   "s": 89
+   "s": 90
   },
   {
    "id": 412,
@@ -20826,7 +21018,7 @@
     "白棚"
    ],
    "photo": null,
-   "s": 89
+   "s": 90
   },
   {
    "id": 413,
@@ -20845,7 +21037,7 @@
     "u": "https://mrrabbitphotolab.com/wp-content/uploads/2026/08/e_e785a7e78987_12.jpg",
     "exact": true
    },
-   "s": 89
+   "s": 90
   },
   {
    "id": 414,
@@ -20859,7 +21051,7 @@
     "花景"
    ],
    "photo": null,
-   "s": 89
+   "s": 90
   },
   {
    "id": 415,
@@ -20878,7 +21070,7 @@
     "u": "https://mrrabbitphotolab.com/wp-content/uploads/2026/08/c_e785a7e78987_1.jpg",
     "exact": true
    },
-   "s": 89
+   "s": 90
   },
   {
    "id": 553,
@@ -20898,7 +21090,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/e867c3dc-fa9d-488e-b2cb-ed9500927a3e",
     "exact": true
    },
-   "s": 78
+   "s": 79
   },
   {
    "id": 442,
@@ -20916,7 +21108,7 @@
     "u": "https://www.facebook.com/photo/?fbid=1242179898120065",
     "exact": true
    },
-   "s": 114
+   "s": 115
   },
   {
    "id": 443,
@@ -20931,7 +21123,7 @@
     "黑棚"
    ],
    "photo": null,
-   "s": 90
+   "s": 91
   },
   {
    "id": 444,
@@ -20952,7 +21144,7 @@
     "u": "http://felidaestudio.com/images/project_img02.jpg",
     "exact": true
    },
-   "s": 115
+   "s": 116
   },
   {
    "id": 445,
@@ -20972,7 +21164,7 @@
     "u": "http://felidaestudio.com/images/project_img03.jpg",
     "exact": true
    },
-   "s": 115
+   "s": 116
   },
   {
    "id": 446,
@@ -20992,7 +21184,7 @@
     "u": "http://felidaestudio.com/images/project_img11.jpg",
     "exact": true
    },
-   "s": 115
+   "s": 116
   },
   {
    "id": 447,
@@ -21014,7 +21206,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/85400fa0-169b-45c0-8a6c-f01195ce35b3",
     "exact": true
    },
-   "s": 79
+   "s": 80
   },
   {
    "id": 527,
@@ -21034,7 +21226,7 @@
     "u": "https://alloycomxa.com/assets/this/007.jpg",
     "exact": true
    },
-   "s": 97
+   "s": 98
   },
   {
    "id": 546,
@@ -21051,7 +21243,7 @@
     "u": "https://alloycomxa.com/assets/this/008.jpg",
     "exact": true
    },
-   "s": 97
+   "s": 98
   },
   {
    "id": 547,
@@ -21069,7 +21261,7 @@
     "u": "https://alloycomxa.com/assets/this/009.jpg",
     "exact": true
    },
-   "s": 97
+   "s": 98
   },
   {
    "id": 525,
@@ -21087,7 +21279,7 @@
     "u": "https://alloycomxa.com/assets/this/004.jpg",
     "exact": true
    },
-   "s": 97
+   "s": 98
   },
   {
    "id": 529,
@@ -21104,7 +21296,7 @@
     "u": "https://alloycomxa.com/assets/this/002.jpg",
     "exact": true
    },
-   "s": 97
+   "s": 98
   },
   {
    "id": 526,
@@ -21123,7 +21315,7 @@
     "u": "https://alloycomxa.com/assets/this/003.jpg",
     "exact": true
    },
-   "s": 97
+   "s": 98
   },
   {
    "id": 530,
@@ -21140,7 +21332,7 @@
     "u": "https://alloycomxa.com/assets/this/020.jpg",
     "exact": true
    },
-   "s": 97
+   "s": 98
   },
   {
    "id": 528,
@@ -21157,7 +21349,7 @@
     "u": "https://alloycomxa.com/assets/this/005.jpg",
     "exact": true
    },
-   "s": 97
+   "s": 98
   },
   {
    "id": 545,
@@ -21174,7 +21366,7 @@
     "u": "https://alloycomxa.com/assets/this/006.jpg",
     "exact": true
    },
-   "s": 97
+   "s": 98
   },
   {
    "id": 555,
@@ -21195,7 +21387,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/ffb31b46-3805-437f-a40f-b3d23bd548cd",
     "exact": true
    },
-   "s": 80
+   "s": 81
   },
   {
    "id": 467,
@@ -21214,7 +21406,7 @@
     "u": "https://skyceiling9.weebly.com/uploads/6/3/8/8/63889309/5237069_orig.jpg",
     "exact": true
    },
-   "s": 118
+   "s": 119
   },
   {
    "id": 468,
@@ -21232,7 +21424,7 @@
     "u": "https://skyceiling9.weebly.com/uploads/6/3/8/8/63889309/1406976_orig.jpg",
     "exact": true
    },
-   "s": 118
+   "s": 119
   },
   {
    "id": 469,
@@ -21251,7 +21443,7 @@
     "u": "http://skyceiling9.weebly.com/uploads/6/3/8/8/63889309/786149_orig.jpg",
     "exact": true
    },
-   "s": 118
+   "s": 119
   },
   {
    "id": 494,
@@ -21271,7 +21463,7 @@
     "u": "https://www.facebook.com/photo/?fbid=122140664829233002",
     "exact": false
    },
-   "s": 116
+   "s": 117
   },
   {
    "id": 493,
@@ -21290,7 +21482,7 @@
     "u": "https://www.facebook.com/photo/?fbid=122140664955233002",
     "exact": true
    },
-   "s": 116
+   "s": 117
   },
   {
    "id": 35,
@@ -21308,7 +21500,7 @@
     "u": "https://www.facebook.com/photo/?fbid=122311272338064809",
     "exact": false
    },
-   "s": 128
+   "s": 129
   },
   {
    "id": 36,
@@ -21325,7 +21517,7 @@
     "u": "https://www.facebook.com/photo/?fbid=122311272308064809",
     "exact": true
    },
-   "s": 128
+   "s": 129
   },
   {
    "id": 37,
@@ -21338,7 +21530,7 @@
     "單色背景"
    ],
    "photo": null,
-   "s": 128
+   "s": 129
   },
   {
    "id": 38,
@@ -21351,7 +21543,7 @@
     "自然光"
    ],
    "photo": null,
-   "s": 128
+   "s": 129
   },
   {
    "id": 39,
@@ -21364,7 +21556,7 @@
     "韓系"
    ],
    "photo": null,
-   "s": 128
+   "s": 129
   },
   {
    "id": 103,
@@ -21386,7 +21578,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/b42f494d-c2ce-4403-9b90-c74270787c21?img_resize_type=high",
     "exact": true
    },
-   "s": 125
+   "s": 126
   },
   {
    "id": 104,
@@ -21404,7 +21596,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/788fd4cf-479e-4a54-9ba0-1c0634cd87d0?img_resize_type=high",
     "exact": true
    },
-   "s": 125
+   "s": 126
   },
   {
    "id": 483,
@@ -21421,7 +21613,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/9f5437dc-978a-40ea-a940-43c7777dbcdc?img_resize_type=high",
     "exact": false
    },
-   "s": 125
+   "s": 126
   },
   {
    "id": 105,
@@ -21441,7 +21633,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/1e3caf24-8184-4198-8464-b5084f3433d5?img_resize_type=high",
     "exact": true
    },
-   "s": 125
+   "s": 126
   },
   {
    "id": 106,
@@ -21460,7 +21652,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/0fc2f426-7867-473f-a2e4-cee8083cdf90?img_resize_type=high",
     "exact": true
    },
-   "s": 125
+   "s": 126
   },
   {
    "id": 521,
@@ -21483,7 +21675,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/336b6a5a-4a6c-49db-a34f-7de09cd510a2?img_resize_type=high",
     "exact": true
    },
-   "s": 126
+   "s": 127
   },
   {
    "id": 397,
@@ -21501,7 +21693,7 @@
     "u": "https://stationstudio.weebly.com/uploads/1/0/0/8/100851098/28_orig.jpg",
     "exact": true
    },
-   "s": 123
+   "s": 124
   },
   {
    "id": 398,
@@ -21520,7 +21712,7 @@
     "u": "https://stationstudio.weebly.com/uploads/1/0/0/8/100851098/444_orig.jpg",
     "exact": true
    },
-   "s": 123
+   "s": 124
   },
   {
    "id": 399,
@@ -21538,7 +21730,7 @@
     "u": "https://stationstudio.weebly.com/uploads/1/0/0/8/100851098/s-3811741522_orig.jpg",
     "exact": false
    },
-   "s": 123
+   "s": 124
   },
   {
    "id": 400,
@@ -21558,7 +21750,7 @@
     "u": "https://www.facebook.com/photo/?fbid=1028473876942604",
     "exact": false
    },
-   "s": 123
+   "s": 124
   },
   {
    "id": 575,
@@ -21573,7 +21765,7 @@
     "u": "https://www.facebook.com/photo/?fbid=1027578333698825",
     "exact": true
    },
-   "s": 123
+   "s": 124
   },
   {
    "id": 448,
@@ -21590,7 +21782,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/e5690bdf-3591-4121-904f-20e002f8701a",
     "exact": true
    },
-   "s": 127
+   "s": 128
   },
   {
    "id": 449,
@@ -21607,7 +21799,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/224046a7-8563-44b8-9b31-1d3da1c0dab1?img_resize_type=high",
     "exact": false
    },
-   "s": 127
+   "s": 128
   },
   {
    "id": 450,
@@ -21625,7 +21817,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/0d7c5d1f-ab09-40f2-8e0d-a3abd81e5a29?img_resize_type=high",
     "exact": true
    },
-   "s": 127
+   "s": 128
   },
   {
    "id": 451,
@@ -21643,7 +21835,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/82ddc709-c5c2-4102-b3ae-f19420ce8709?img_resize_type=high",
     "exact": true
    },
-   "s": 127
+   "s": 128
   },
   {
    "id": 452,
@@ -21660,7 +21852,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/88c25f77-3f21-4c50-ba0a-93bc25ea3e3c",
     "exact": true
    },
-   "s": 127
+   "s": 128
   },
   {
    "id": 453,
@@ -21677,7 +21869,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/408570df-5e99-4f6c-89db-77a5d12a4c9b?img_resize_type=high",
     "exact": true
    },
-   "s": 127
+   "s": 128
   },
   {
    "id": 454,
@@ -21694,7 +21886,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/27d49683-97b6-4f45-95af-bbc64e828f8a?img_resize_type=high",
     "exact": false
    },
-   "s": 127
+   "s": 128
   },
   {
    "id": 455,
@@ -21712,7 +21904,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/b11a7686-0546-4f36-9faf-8e914b6eea2f?img_resize_type=high",
     "exact": true
    },
-   "s": 127
+   "s": 128
   },
   {
    "id": 456,
@@ -21731,7 +21923,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/5b9eedd8-783c-4041-8067-61610b132ee3",
     "exact": true
    },
-   "s": 127
+   "s": 128
   },
   {
    "id": 457,
@@ -21748,7 +21940,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/356d7b8e-e03c-480f-8781-c35e7b271162?img_resize_type=high",
     "exact": false
    },
-   "s": 127
+   "s": 128
   },
   {
    "id": 484,
@@ -21771,7 +21963,7 @@
     "u": "https://xface.tw/wp-content/uploads/2026/09/IMG_0302-scaled.jpg",
     "exact": true
    },
-   "s": 124
+   "s": 125
   },
   {
    "id": 485,
@@ -21792,7 +21984,7 @@
     "u": "https://xface.tw/wp-content/uploads/2026/09/0906日光棚19F-15-scaled.jpg",
     "exact": true
    },
-   "s": 124
+   "s": 125
   },
   {
    "id": 4,
@@ -21810,7 +22002,7 @@
     "u": "https://static.wixstatic.com/media/2e8e3a_40f392b2df3d4cdd9e68bd402dedb3af~mv2.jpg/v1/fill/w_980,h_653,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/2e8e3a_40f392b2df3d4cdd9e68bd402dedb3af~mv2.jpg",
     "exact": false
    },
-   "s": 129
+   "s": 130
   },
   {
    "id": 5,
@@ -21828,7 +22020,7 @@
     "u": "https://static.wixstatic.com/media/2e8e3a_c581b2a3b6d741bdb5da5391de6ce533~mv2.jpg/v1/fill/w_147,h_98,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/2e8e3a_c581b2a3b6d741bdb5da5391de6ce533~mv2.jpg",
     "exact": true
    },
-   "s": 129
+   "s": 130
   },
   {
    "id": 6,
@@ -21846,7 +22038,7 @@
     "u": "https://static.wixstatic.com/media/2e8e3a_bb0a43e3c40a4db8b89fa45086b99da2~mv2.jpg/v1/fill/w_147,h_98,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/2e8e3a_bb0a43e3c40a4db8b89fa45086b99da2~mv2.jpg",
     "exact": true
    },
-   "s": 129
+   "s": 130
   },
   {
    "id": 7,
@@ -21864,7 +22056,7 @@
     "u": "https://static.wixstatic.com/media/2e8e3a_93b06b03353a487da2fa974f2460d3ec~mv2.jpg/v1/fill/w_147,h_98,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/2e8e3a_93b06b03353a487da2fa974f2460d3ec~mv2.jpg",
     "exact": true
    },
-   "s": 129
+   "s": 130
   },
   {
    "id": 8,
@@ -21882,7 +22074,7 @@
     "u": "https://static.wixstatic.com/media/2e8e3a_4537c82a95004f928d7d1839f44df136~mv2.jpg/v1/fill/w_980,h_653,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/2e8e3a_4537c82a95004f928d7d1839f44df136~mv2.jpg",
     "exact": false
    },
-   "s": 129
+   "s": 130
   },
   {
    "id": 9,
@@ -21902,7 +22094,7 @@
     "u": "https://static.wixstatic.com/media/2e8e3a_40f392b2df3d4cdd9e68bd402dedb3af~mv2.jpg/v1/fill/w_147,h_98,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/2e8e3a_40f392b2df3d4cdd9e68bd402dedb3af~mv2.jpg",
     "exact": true
    },
-   "s": 129
+   "s": 130
   },
   {
    "id": 10,
@@ -21920,7 +22112,7 @@
     "u": "https://static.wixstatic.com/media/2e8e3a_c581b2a3b6d741bdb5da5391de6ce533~mv2.jpg/v1/fill/w_980,h_653,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/2e8e3a_c581b2a3b6d741bdb5da5391de6ce533~mv2.jpg",
     "exact": true
    },
-   "s": 129
+   "s": 130
   },
   {
    "id": 11,
@@ -21939,7 +22131,7 @@
     "u": "https://static.wixstatic.com/media/2e8e3a_6147135ce76846f79b09bb45170a77cc~mv2.jpg/v1/fill/w_980,h_654,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/2e8e3a_6147135ce76846f79b09bb45170a77cc~mv2.jpg",
     "exact": false
    },
-   "s": 129
+   "s": 130
   },
   {
    "id": 12,
@@ -21958,7 +22150,7 @@
     "u": "https://static.wixstatic.com/media/2e8e3a_90a3142e1c1a4cc89724cfd4d5bef16b~mv2.jpg/v1/fill/w_980,h_653,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/2e8e3a_90a3142e1c1a4cc89724cfd4d5bef16b~mv2.jpg",
     "exact": true
    },
-   "s": 129
+   "s": 130
   },
   {
    "id": 13,
@@ -21977,7 +22169,7 @@
     "u": "https://static.wixstatic.com/media/2e8e3a_9b132817119f4ab9917cb73c5fe2f9c8~mv2.jpg/v1/fill/w_147,h_110,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/2e8e3a_9b132817119f4ab9917cb73c5fe2f9c8~mv2.jpg",
     "exact": true
    },
-   "s": 129
+   "s": 130
   },
   {
    "id": 14,
@@ -21995,7 +22187,7 @@
     "u": "https://static.wixstatic.com/media/2e8e3a_93b06b03353a487da2fa974f2460d3ec~mv2.jpg/v1/fill/w_980,h_653,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/2e8e3a_93b06b03353a487da2fa974f2460d3ec~mv2.jpg",
     "exact": true
    },
-   "s": 129
+   "s": 130
   },
   {
    "id": 15,
@@ -22012,7 +22204,7 @@
     "u": "https://static.wixstatic.com/media/2e8e3a_6147135ce76846f79b09bb45170a77cc~mv2.jpg/v1/fill/w_147,h_98,al_c,q_80,usm_0.66_1.00_0.01,blur_2,enc_avif,quality_auto/2e8e3a_6147135ce76846f79b09bb45170a77cc~mv2.jpg",
     "exact": true
    },
-   "s": 129
+   "s": 130
   },
   {
    "id": 16,
@@ -22030,7 +22222,7 @@
     "u": "https://static.wixstatic.com/media/2e8e3a_b607186c78b54cec87bdf176a98dec3d~mv2.png#scene-16",
     "exact": true
    },
-   "s": 129
+   "s": 130
   },
   {
    "id": 439,
@@ -22047,7 +22239,7 @@
     "u": "https://www.instagram.com/seeking.room/p/DFIpW5eyawH/",
     "exact": true
    },
-   "s": 76
+   "s": 77
   },
   {
    "id": 440,
@@ -22065,7 +22257,7 @@
     "u": "https://www.instagram.com/seeking.room/p/DFIpvjUStVJ/",
     "exact": true
    },
-   "s": 76
+   "s": 77
   },
   {
    "id": 441,
@@ -22079,7 +22271,7 @@
     "自然光"
    ],
    "photo": null,
-   "s": 76
+   "s": 77
   },
   {
    "id": 1,
@@ -23681,7 +23873,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/20038d0d-938d-4b20-a4ff-cf13b186307f",
     "exact": true
    },
-   "s": 69
+   "s": 70
   },
   {
    "id": 60,
@@ -23699,7 +23891,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/4035d331-370a-476e-9c1e-e9db0c301ec9",
     "exact": true
    },
-   "s": 69
+   "s": 70
   },
   {
    "id": 61,
@@ -23717,7 +23909,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/050ab77a-8c31-49cb-b886-707b18a54ca9",
     "exact": true
    },
-   "s": 69
+   "s": 70
   },
   {
    "id": 62,
@@ -23736,7 +23928,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/a6d7ee86-4d0c-45dd-b2fc-418f25a4815e",
     "exact": true
    },
-   "s": 69
+   "s": 70
   },
   {
    "id": 63,
@@ -23754,7 +23946,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/141a5db4-da44-4a7a-8264-e1a801b6e1cb",
     "exact": false
    },
-   "s": 69
+   "s": 70
   },
   {
    "id": 64,
@@ -23775,7 +23967,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/3dd70b31-38e4-4ab6-a857-66a20f2e8ed0",
     "exact": true
    },
-   "s": 69
+   "s": 70
   },
   {
    "id": 112,
@@ -23793,7 +23985,7 @@
     "u": "https://orange-studio.com.tw/uploads/orange/images/202503270647578386.jpg",
     "exact": true
    },
-   "s": 67
+   "s": 68
   },
   {
    "id": 113,
@@ -23812,7 +24004,7 @@
     "u": "https://orange-studio.com.tw/uploads/news/202505/480_320/20250505084420d228.jpg",
     "exact": true
    },
-   "s": 67
+   "s": 68
   },
   {
    "id": 498,
@@ -23832,7 +24024,7 @@
     "u": "https://orange-studio.com.tw/uploads/news/202610/480_320/20261002150212d234.jpg",
     "exact": true
    },
-   "s": 67
+   "s": 68
   },
   {
    "id": 114,
@@ -23852,7 +24044,7 @@
     "u": "https://orange-studio.com.tw/uploads/orange/images/202503270715007867.jpg",
     "exact": true
    },
-   "s": 67
+   "s": 68
   },
   {
    "id": 115,
@@ -23869,7 +24061,7 @@
     "u": "https://orange-studio.com.tw/uploads/orange/images/202503270650066140.jpg",
     "exact": true
    },
-   "s": 67
+   "s": 68
   },
   {
    "id": 116,
@@ -23886,7 +24078,7 @@
     "u": "https://orange-studio.com.tw/uploads/orange/images/202503270711099274.jpg",
     "exact": true
    },
-   "s": 67
+   "s": 68
   },
   {
    "id": 117,
@@ -23904,7 +24096,7 @@
     "u": "https://orange-studio.com.tw/uploads/orange/images/202503270636232011.jpg",
     "exact": true
    },
-   "s": 67
+   "s": 68
   },
   {
    "id": 176,
@@ -23919,7 +24111,7 @@
     "自然光"
    ],
    "photo": null,
-   "s": 68
+   "s": 69
   },
   {
    "id": 177,
@@ -23933,7 +24125,7 @@
     "歐風"
    ],
    "photo": null,
-   "s": 68
+   "s": 69
   },
   {
    "id": 178,
@@ -23948,7 +24140,7 @@
     "黑棚"
    ],
    "photo": null,
-   "s": 68
+   "s": 69
   },
   {
    "id": 179,
@@ -23961,7 +24153,7 @@
     "床景居家"
    ],
    "photo": null,
-   "s": 68
+   "s": 69
   },
   {
    "id": 180,
@@ -23976,7 +24168,7 @@
     "韓系"
    ],
    "photo": null,
-   "s": 68
+   "s": 69
   },
   {
    "id": 196,
@@ -23994,7 +24186,7 @@
     "u": "https://keizustudio2018-site.github.io/images/hygge/img-0829-2_orig.jpg",
     "exact": true
    },
-   "s": 70
+   "s": 71
   },
   {
    "id": 583,
@@ -24011,7 +24203,7 @@
     "u": "https://keizustudio2018-site.github.io/images/taisho/dsc-1541_orig.jpg",
     "exact": false
    },
-   "s": 70
+   "s": 71
   },
   {
    "id": 197,
@@ -24029,7 +24221,7 @@
     "u": "https://keizustudio2018-site.github.io/images/yoshiwara/dsc-1561_1_orig.jpg",
     "exact": true
    },
-   "s": 70
+   "s": 71
   },
   {
    "id": 198,
@@ -24047,7 +24239,7 @@
     "u": "https://keizustudio2018-site.github.io/images/taisho/dsc-1548_orig.jpg",
     "exact": true
    },
-   "s": 70
+   "s": 71
   },
   {
    "id": 199,
@@ -24065,7 +24257,7 @@
     "u": "https://keizustudio2018-site.github.io/images/mourning/20_orig.jpg",
     "exact": true
    },
-   "s": 70
+   "s": 71
   },
   {
    "id": 200,
@@ -24082,7 +24274,7 @@
     "u": "https://keizustudio2018-site.github.io/images/vanity/dsc-1504_1_orig.jpg",
     "exact": true
    },
-   "s": 70
+   "s": 71
   },
   {
    "id": 582,
@@ -24099,7 +24291,7 @@
     "u": "https://keizustudio2018-site.github.io/images/home/dsc-1504_2_orig.jpg",
     "exact": false
    },
-   "s": 70
+   "s": 71
   },
   {
    "id": 201,
@@ -24117,7 +24309,7 @@
     "u": "https://keizustudio2018-site.github.io/images/bgfabric/02-white.jpg",
     "exact": true
    },
-   "s": 70
+   "s": 71
   },
   {
    "id": 202,
@@ -24135,7 +24327,7 @@
     "u": "https://keizustudio2018-site.github.io/images/heya/img-20240619-144536_orig.jpg",
     "exact": true
    },
-   "s": 70
+   "s": 71
   },
   {
    "id": 203,
@@ -24153,7 +24345,7 @@
     "u": "https://keizustudio2018-site.github.io/images/black/dsc-1490_orig.jpg",
     "exact": true
    },
-   "s": 70
+   "s": 71
   },
   {
    "id": 227,
@@ -24172,7 +24364,7 @@
     "u": "https://cdn.myportfolio.com/b9f31e5f-a804-4429-9acc-f15a0decbcac/8e185df6-3ec5-46f8-871e-5c0b72adb139_rwc_0x192x3840x2164x32.jpg?h=bd9ac8a9e6e553668a85266330146a2d",
     "exact": true
    },
-   "s": 62
+   "s": 63
   },
   {
    "id": 228,
@@ -24190,7 +24382,7 @@
     "u": "https://cdn.myportfolio.com/b9f31e5f-a804-4429-9acc-f15a0decbcac/4fb34beb-6769-412b-8d42-22dea03880c7_rwc_0x174x1920x1082x32.jpg?h=06b6615a430f28f979369b3a30a363bd",
     "exact": true
    },
-   "s": 62
+   "s": 63
   },
   {
    "id": 229,
@@ -24208,7 +24400,7 @@
     "u": "https://cdn.myportfolio.com/b9f31e5f-a804-4429-9acc-f15a0decbcac/1b9db66f-f506-4932-a2a4-2742f902fe76_rwc_0x96x1920x1082x32.jpg?h=d7d0e2ebb96cfb4fb798373062cba67d",
     "exact": true
    },
-   "s": 62
+   "s": 63
   },
   {
    "id": 230,
@@ -24225,7 +24417,7 @@
     "u": "https://cdn.myportfolio.com/b9f31e5f-a804-4429-9acc-f15a0decbcac/fe233215-72e2-42b1-a797-34dad0ee985e_rwc_0x0x1916x1080x32.jpg?h=29abca59c498108cc6716228870ebe6d",
     "exact": true
    },
-   "s": 62
+   "s": 63
   },
   {
    "id": 231,
@@ -24244,7 +24436,7 @@
     "u": "https://cdn.myportfolio.com/b9f31e5f-a804-4429-9acc-f15a0decbcac/01508884-0b69-438f-b706-3bc138b63ba5_rwc_0x26x1920x1082x32.jpg?h=ad8d5621ec6168ed39051a09ee6b46e4",
     "exact": true
    },
-   "s": 62
+   "s": 63
   },
   {
    "id": 232,
@@ -24263,7 +24455,7 @@
     "u": "https://cdn.myportfolio.com/b9f31e5f-a804-4429-9acc-f15a0decbcac/b782cb62-53cd-4228-a98b-44cf273e0afe_carw_16x9x32.jpg?h=117d3164d949fa4992c90a42d588bff6",
     "exact": true
    },
-   "s": 62
+   "s": 63
   },
   {
    "id": 233,
@@ -24280,7 +24472,7 @@
     "u": "https://cdn.myportfolio.com/b9f31e5f-a804-4429-9acc-f15a0decbcac/cb4493b3-10b6-4670-bba1-cab2261f99fa_rwc_0x0x1703x959x32.jpg?h=05d8c3e7c251730c07ed54c21d06fd44",
     "exact": true
    },
-   "s": 62
+   "s": 63
   },
   {
    "id": 234,
@@ -24297,7 +24489,7 @@
     "u": "https://cdn.myportfolio.com/b9f31e5f-a804-4429-9acc-f15a0decbcac/0d70a253-808a-4f3d-89dd-e07d0cb68343_rwc_0x192x3840x2164x32.jpg?h=916f04b029fe13fb5692b8d5607cafbe",
     "exact": true
    },
-   "s": 62
+   "s": 63
   },
   {
    "id": 235,
@@ -24315,7 +24507,7 @@
     "u": "https://cdn.myportfolio.com/b9f31e5f-a804-4429-9acc-f15a0decbcac/e2de2946-206e-49f4-ae7b-d9836bd268fe_rwc_0x192x3840x2164x32.jpg?h=246a05f6e8399dcae2813e3fbb05e7c3",
     "exact": true
    },
-   "s": 62
+   "s": 63
   },
   {
    "id": 236,
@@ -24333,7 +24525,7 @@
     "u": "https://cdn.myportfolio.com/b9f31e5f-a804-4429-9acc-f15a0decbcac/3bdfc7f9-f48f-40ed-8389-d9dae2043840_carw_16x9x32.jpg?h=1c86fc85175265660a57dd77c6482231",
     "exact": true
    },
-   "s": 62
+   "s": 63
   },
   {
    "id": 237,
@@ -24352,7 +24544,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/79eaf4b5-336c-4b95-8f67-1e0d09f6196a",
     "exact": true
    },
-   "s": 62
+   "s": 63
   },
   {
    "id": 238,
@@ -24369,7 +24561,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/c6678884-fcbe-4f88-901d-c5a6febbfdcb",
     "exact": true
    },
-   "s": 62
+   "s": 63
   },
   {
    "id": 239,
@@ -24386,7 +24578,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/ecedecc6-8cc5-4da9-9afd-0a7460b96481",
     "exact": true
    },
-   "s": 62
+   "s": 63
   },
   {
    "id": 240,
@@ -24403,7 +24595,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/0a46fd17-886f-4c9c-99a4-1bf1b604ec06",
     "exact": false
    },
-   "s": 62
+   "s": 63
   },
   {
    "id": 241,
@@ -24420,7 +24612,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/38ea932f-eaea-4d07-bd09-8c29950dcd57",
     "exact": false
    },
-   "s": 62
+   "s": 63
   },
   {
    "id": 242,
@@ -24439,7 +24631,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/a496b603-0c03-4cfe-a7ea-a33110fa0bfc",
     "exact": true
    },
-   "s": 62
+   "s": 63
   },
   {
    "id": 243,
@@ -24456,7 +24648,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/a2b60b22-722d-4c3a-a019-888f41c5cd25",
     "exact": false
    },
-   "s": 62
+   "s": 63
   },
   {
    "id": 244,
@@ -24474,7 +24666,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/d9ca205c-1586-41b1-b3dd-c985ca87e2a1",
     "exact": false
    },
-   "s": 62
+   "s": 63
   },
   {
    "id": 245,
@@ -24491,7 +24683,7 @@
     "u": "https://cdn.myportfolio.com/b9f31e5f-a804-4429-9acc-f15a0decbcac/4597e7d5-942f-49cc-ba97-043393531670_rwc_0x258x2841x1601x32.jpg?h=46e36e7bff938e32fe562d45b22966cb",
     "exact": false
    },
-   "s": 62
+   "s": 63
   },
   {
    "id": 246,
@@ -24508,7 +24700,7 @@
     "u": "https://cdn.myportfolio.com/b9f31e5f-a804-4429-9acc-f15a0decbcac/fa95d4d7-82ff-48d4-bb81-df60678cd391_carw_16x9x32.jpg?h=1c876113247960c4b68968144cbd4d40",
     "exact": true
    },
-   "s": 62
+   "s": 63
   },
   {
    "id": 522,
@@ -24529,7 +24721,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/e1334b8e-0a2f-4646-a959-04ebe7f4e44b?img_resize_type=high",
     "exact": true
    },
-   "s": 64
+   "s": 65
   },
   {
    "id": 325,
@@ -24546,7 +24738,7 @@
     "u": "https://www.instagram.com/tainan_twilight_studio/p/DWwII0vEjCJ/",
     "exact": true
    },
-   "s": 63
+   "s": 64
   },
   {
    "id": 326,
@@ -24564,7 +24756,7 @@
     "u": "https://www.instagram.com/tainan_twilight_studio/p/DTnLDcGkpbV/",
     "exact": true
    },
-   "s": 63
+   "s": 64
   },
   {
    "id": 327,
@@ -24581,7 +24773,7 @@
     "u": "https://www.instagram.com/tainan_twilight_studio/p/DQlihwUkvzZ/",
     "exact": true
    },
-   "s": 63
+   "s": 64
   },
   {
    "id": 328,
@@ -24598,7 +24790,7 @@
     "u": "https://www.instagram.com/tainan_twilight_studio/p/DVQgyV6Eiiw/",
     "exact": true
    },
-   "s": 63
+   "s": 64
   },
   {
    "id": 329,
@@ -24616,7 +24808,7 @@
     "u": "https://www.instagram.com/tainan_twilight_studio/p/DOi4NprkhoL/",
     "exact": true
    },
-   "s": 63
+   "s": 64
   },
   {
    "id": 330,
@@ -24634,7 +24826,26 @@
     "u": "https://www.instagram.com/tainan_twilight_studio/p/CfHCALJB2XO/",
     "exact": true
    },
-   "s": 63
+   "s": 64
+  },
+  {
+   "id": 584,
+   "name": "水缸-深夢花匣",
+   "desc": "無水的限定景：深水缸內鋪花海、放單人床，搭配玻璃棚景，可用窗光或混合光；禁用液體道具；與素背景共用空間，不能同時預約",
+   "status": "limited",
+   "period": "官網棚景頁寫 2026 年皆開放、視預約調整；首頁寫預計開放至明年春季",
+   "price": "700 元/時，上限 4 人（超過每人每小時 +100）",
+   "tags": [
+    "奇幻",
+    "自然光",
+    "花景"
+   ],
+   "photo": {
+    "p": "img/曙暮光工作室/1c17ac772a82.webp",
+    "u": "https://static.wixstatic.com/media/a4a695_e47365751a734b778ed28cd0e0b60c7f~mv2.jpg",
+    "exact": true
+   },
+   "s": 64
   },
   {
    "id": 331,
@@ -24652,7 +24863,7 @@
     "u": "https://static.wixstatic.com/media/a4a695_39475ddec2ac4e889f3cd6ab4b34220f~mv2.jpg",
     "exact": true
    },
-   "s": 63
+   "s": 64
   },
   {
    "id": 332,
@@ -24669,7 +24880,7 @@
     "u": "https://www.instagram.com/tainan_twilight_studio/p/DLXSr5rTXRR/",
     "exact": true
    },
-   "s": 63
+   "s": 64
   },
   {
    "id": 333,
@@ -24687,7 +24898,7 @@
     "u": "https://www.instagram.com/tainan_twilight_studio/p/DKy3J6MzIsX/",
     "exact": true
    },
-   "s": 63
+   "s": 64
   },
   {
    "id": 576,
@@ -24702,7 +24913,7 @@
     "u": "https://static.wixstatic.com/media/a4a695_14f7cb45fad04dc5b736ac230b5ac0a6~mv2.jpg",
     "exact": true
    },
-   "s": 63
+   "s": 64
   },
   {
    "id": 334,
@@ -24719,7 +24930,7 @@
     "u": "https://www.instagram.com/tainan_twilight_studio/p/DctE6eBkt2O/",
     "exact": true
    },
-   "s": 63
+   "s": 64
   },
   {
    "id": 374,
@@ -24733,7 +24944,7 @@
     "中式古風"
    ],
    "photo": null,
-   "s": 65
+   "s": 66
   },
   {
    "id": 375,
@@ -24746,7 +24957,7 @@
     "床景居家"
    ],
    "photo": null,
-   "s": 65
+   "s": 66
   },
   {
    "id": 376,
@@ -24759,7 +24970,7 @@
     "歐風"
    ],
    "photo": null,
-   "s": 65
+   "s": 66
   },
   {
    "id": 377,
@@ -24772,7 +24983,7 @@
     "酒吧舞台"
    ],
    "photo": null,
-   "s": 65
+   "s": 66
   },
   {
    "id": 396,
@@ -24791,7 +25002,7 @@
     "u": "https://farm66.static.flickr.com/65535/52231549332_b21c749170_b.jpg",
     "exact": true
    },
-   "s": 66
+   "s": 67
   },
   {
    "id": 560,
@@ -24812,7 +25023,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/0a99e043-8ef9-48c4-a7b8-e4609eee11bc",
     "exact": true
    },
-   "s": 61
+   "s": 62
   },
   {
    "id": 2,
@@ -24830,7 +25041,7 @@
     "u": "https://www.facebook.com/photo/?fbid=1755352469933226",
     "exact": false
    },
-   "s": 144
+   "s": 145
   },
   {
    "id": 3,
@@ -24848,7 +25059,7 @@
     "u": "https://www.facebook.com/photo/?fbid=1755352249933248",
     "exact": false
    },
-   "s": 144
+   "s": 145
   },
   {
    "id": 107,
@@ -24865,7 +25076,7 @@
     "u": "https://www.facebook.com/photo/?fbid=1726997325379109",
     "exact": false
    },
-   "s": 134
+   "s": 135
   },
   {
    "id": 108,
@@ -24882,7 +25093,7 @@
     "u": "https://www.facebook.com/photo/?fbid=1738991250846383",
     "exact": false
    },
-   "s": 134
+   "s": 135
   },
   {
    "id": 109,
@@ -24895,7 +25106,7 @@
     "書房"
    ],
    "photo": null,
-   "s": 134
+   "s": 135
   },
   {
    "id": 110,
@@ -24909,7 +25120,7 @@
     "復古老件"
    ],
    "photo": null,
-   "s": 134
+   "s": 135
   },
   {
    "id": 111,
@@ -24923,7 +25134,7 @@
     "科技未來"
    ],
    "photo": null,
-   "s": 134
+   "s": 135
   },
   {
    "id": 211,
@@ -24943,7 +25154,7 @@
     "u": "https://tinybot.cc/hey-studio/wp-content/uploads/sites/1840/2021/05/20180626-0004-5e79.jpg",
     "exact": true
    },
-   "s": 143
+   "s": 144
   },
   {
    "id": 212,
@@ -24964,7 +25175,7 @@
     "u": "https://tinybot.cc/hey-studio/wp-content/uploads/sites/1840/2022/05/6b2c9c256257a.jpg",
     "exact": true
    },
-   "s": 143
+   "s": 144
   },
   {
    "id": 213,
@@ -24985,7 +25196,7 @@
     "u": "https://tinybot.cc/hey-studio/wp-content/uploads/sites/1840/2023/11/Dgver-6e7d.jpeg",
     "exact": true
    },
-   "s": 143
+   "s": 144
   },
   {
    "id": 214,
@@ -25006,7 +25217,7 @@
     "u": "https://tinybot.cc/hey-studio/wp-content/uploads/sites/1840/2024/01/駁二共享基地合約_工作區域-1-複本-3-3f13.jpg",
     "exact": true
    },
-   "s": 143
+   "s": 144
   },
   {
    "id": 215,
@@ -25025,7 +25236,7 @@
     "u": "https://cdn.tinybook.cc/wp-content/uploads/sites/1840/2025/04/68184dc337d36.jpg",
     "exact": true
    },
-   "s": 143
+   "s": 144
   },
   {
    "id": 216,
@@ -25043,7 +25254,7 @@
     "u": "https://tinybot.cc/hey-studio/wp-content/uploads/sites/1840/2025/11/690982c5a9d49.jpg",
     "exact": true
    },
-   "s": 143
+   "s": 144
   },
   {
    "id": 217,
@@ -25062,7 +25273,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/2963fa4e-6fa8-4515-9d26-f0e321c22d73",
     "exact": false
    },
-   "s": 143
+   "s": 144
   },
   {
    "id": 218,
@@ -25081,7 +25292,7 @@
     "u": "https://cdn.tinybook.cc/wp-content/uploads/sites/1840/2023/09/DSC_9915-HDR-編輯-a4d1.jpg",
     "exact": true
    },
-   "s": 143
+   "s": 144
   },
   {
    "id": 219,
@@ -25102,7 +25313,7 @@
     "u": "https://tinybot.cc/hey-studio/wp-content/uploads/sites/1840/2023/10/DSC03164-d09a.jpg",
     "exact": true
    },
-   "s": 143
+   "s": 144
   },
   {
    "id": 220,
@@ -25125,7 +25336,7 @@
     "u": "https://tinybot.cc/hey-studio/wp-content/uploads/sites/1840/2024/04/661f2e0f62533.jpg",
     "exact": true
    },
-   "s": 143
+   "s": 144
   },
   {
    "id": 221,
@@ -25144,7 +25355,7 @@
     "u": "https://tinybot.cc/hey-studio/wp-content/uploads/sites/1840/2025/04/686e87595b141.jpg",
     "exact": true
    },
-   "s": 143
+   "s": 144
   },
   {
    "id": 222,
@@ -25164,7 +25375,7 @@
     "u": "https://cdn.tinybook.cc/wp-content/uploads/sites/1840/2025/11/6927f47835bef.jpg",
     "exact": true
    },
-   "s": 143
+   "s": 144
   },
   {
    "id": 223,
@@ -25181,7 +25392,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/00e78365-53ba-4295-a300-3529b2b36b3a",
     "exact": true
    },
-   "s": 143
+   "s": 144
   },
   {
    "id": 224,
@@ -25199,7 +25410,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/59f59a14-b1c1-420e-b1d8-2a4b7ab88fdd",
     "exact": true
    },
-   "s": 143
+   "s": 144
   },
   {
    "id": 225,
@@ -25217,7 +25428,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/d44476fa-e5cf-474c-b315-335793e3e3d9",
     "exact": true
    },
-   "s": 143
+   "s": 144
   },
   {
    "id": 226,
@@ -25235,7 +25446,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/e72a87fd-aa5c-47f2-932a-0dd57253f3c1",
     "exact": true
    },
-   "s": 143
+   "s": 144
   },
   {
    "id": 270,
@@ -25249,7 +25460,7 @@
     "自然光"
    ],
    "photo": null,
-   "s": 137
+   "s": 138
   },
   {
    "id": 271,
@@ -25262,7 +25473,7 @@
     "工業風"
    ],
    "photo": null,
-   "s": 137
+   "s": 138
   },
   {
    "id": 272,
@@ -25275,7 +25486,7 @@
     "歐風"
    ],
    "photo": null,
-   "s": 137
+   "s": 138
   },
   {
    "id": 273,
@@ -25288,7 +25499,7 @@
     "異國風"
    ],
    "photo": null,
-   "s": 137
+   "s": 138
   },
   {
    "id": 274,
@@ -25301,7 +25512,7 @@
     "韓系"
    ],
    "photo": null,
-   "s": 137
+   "s": 138
   },
   {
    "id": 336,
@@ -25315,7 +25526,7 @@
     "梳化間"
    ],
    "photo": null,
-   "s": 132
+   "s": 133
   },
   {
    "id": 337,
@@ -25332,7 +25543,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/0494aed5-b4d5-45b2-a41c-79cd70be0a0c",
     "exact": false
    },
-   "s": 138
+   "s": 139
   },
   {
    "id": 338,
@@ -25352,7 +25563,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/edf9aee4-d380-48a1-975f-80224cd56479",
     "exact": true
    },
-   "s": 138
+   "s": 139
   },
   {
    "id": 339,
@@ -25369,7 +25580,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/3b9fcd37-a240-4827-b76e-8c75ffaff6df",
     "exact": true
    },
-   "s": 138
+   "s": 139
   },
   {
    "id": 340,
@@ -25386,7 +25597,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/46650bf9-508b-40bb-ae7e-244867ed6a50",
     "exact": true
    },
-   "s": 138
+   "s": 139
   },
   {
    "id": 341,
@@ -25404,7 +25615,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/9a36a4d7-cd12-417e-a485-e75410b1f923",
     "exact": true
    },
-   "s": 138
+   "s": 139
   },
   {
    "id": 342,
@@ -25423,7 +25634,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/cbd9a226-cb54-494b-b050-ef9dd915bd62",
     "exact": true
    },
-   "s": 138
+   "s": 139
   },
   {
    "id": 343,
@@ -25440,7 +25651,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/722ddb75-36ea-48b9-b630-0cd5112d64a7",
     "exact": true
    },
-   "s": 138
+   "s": 139
   },
   {
    "id": 344,
@@ -25459,7 +25670,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/8e2b12ba-975a-47b8-a3d1-db5d2d88df80",
     "exact": true
    },
-   "s": 138
+   "s": 139
   },
   {
    "id": 346,
@@ -25477,7 +25688,7 @@
     "u": "https://pimg.1px.tw/ass3107/1621169419-1984836845-g.jpg",
     "exact": true
    },
-   "s": 141
+   "s": 142
   },
   {
    "id": 347,
@@ -25491,7 +25702,7 @@
     "歐風"
    ],
    "photo": null,
-   "s": 141
+   "s": 142
   },
   {
    "id": 348,
@@ -25510,7 +25721,7 @@
     "u": "https://pimg.1px.tw/ass3107/1621169411-3096292691-g.jpg",
     "exact": true
    },
-   "s": 141
+   "s": 142
   },
   {
    "id": 349,
@@ -25524,7 +25735,7 @@
     "歐風"
    ],
    "photo": null,
-   "s": 141
+   "s": 142
   },
   {
    "id": 350,
@@ -25537,7 +25748,7 @@
     "歐風"
    ],
    "photo": null,
-   "s": 141
+   "s": 142
   },
   {
    "id": 351,
@@ -25551,7 +25762,7 @@
     "歐風"
    ],
    "photo": null,
-   "s": 141
+   "s": 142
   },
   {
    "id": 352,
@@ -25569,7 +25780,7 @@
     "u": "https://pimg.1px.tw/ass3107/1621169405-3928709354-g.jpg",
     "exact": true
    },
-   "s": 141
+   "s": 142
   },
   {
    "id": 353,
@@ -25588,7 +25799,7 @@
     "u": "https://pimg.1px.tw/ass3107/1621169409-2575730280-g.jpg",
     "exact": true
    },
-   "s": 141
+   "s": 142
   },
   {
    "id": 354,
@@ -25606,7 +25817,7 @@
     "u": "https://pimg.1px.tw/ass3107/1621169412-3811955691-g.jpg",
     "exact": true
    },
-   "s": 141
+   "s": 142
   },
   {
    "id": 355,
@@ -25620,7 +25831,7 @@
     "歐風"
    ],
    "photo": null,
-   "s": 141
+   "s": 142
   },
   {
    "id": 393,
@@ -25641,7 +25852,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/a5bb800d-2022-40ec-8245-928027d95fba",
     "exact": true
    },
-   "s": 136
+   "s": 137
   },
   {
    "id": 394,
@@ -25658,7 +25869,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/20923ce0-cdbc-4073-9365-9e9817de481a",
     "exact": true
    },
-   "s": 136
+   "s": 137
   },
   {
    "id": 395,
@@ -25679,7 +25890,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/057fad75-44d8-4c4b-b84e-a3f6b421caa5",
     "exact": true
    },
-   "s": 136
+   "s": 137
   },
   {
    "id": 423,
@@ -25696,7 +25907,7 @@
     "u": "https://pic.pimg.tw/artspace2023/1764164081-3800805338-g_n.jpg?v=1764164619",
     "exact": true
    },
-   "s": 142
+   "s": 143
   },
   {
    "id": 424,
@@ -25714,7 +25925,7 @@
     "u": "https://pic.pimg.tw/artspace2023/1728045651-670821573-g_n.jpg",
     "exact": true
    },
-   "s": 142
+   "s": 143
   },
   {
    "id": 425,
@@ -25733,7 +25944,7 @@
     "u": "https://pic.pimg.tw/artspace2023/1735920825-3920814120-g_n.jpg",
     "exact": false
    },
-   "s": 142
+   "s": 143
   },
   {
    "id": 426,
@@ -25751,7 +25962,7 @@
     "u": "https://pimg.1px.tw/blog/artspace2023/album/944601900061626882/944602017422497228.jpg",
     "exact": true
    },
-   "s": 142
+   "s": 143
   },
   {
    "id": 427,
@@ -25769,7 +25980,7 @@
     "u": "https://pimg.1px.tw/blog/artspace2023/album/876099191553989033/876102264389230300.jpg",
     "exact": true
    },
-   "s": 142
+   "s": 143
   },
   {
    "id": 428,
@@ -25787,7 +25998,7 @@
     "u": "https://pic.pimg.tw/artspace2023/1764164081-3800805338-g_n.jpg",
     "exact": false
    },
-   "s": 142
+   "s": 143
   },
   {
    "id": 81,
@@ -25805,7 +26016,7 @@
     "u": "https://kagestudio7.wordpress.com/wp-content/uploads/2026/08/middle-eastern-studio-02.jpg",
     "exact": true
    },
-   "s": 71
+   "s": 72
   },
   {
    "id": 82,
@@ -25824,7 +26035,7 @@
     "u": "https://kagestudio7.wordpress.com/wp-content/uploads/2026/08/alice-banquet-hall-05.jpg",
     "exact": true
    },
-   "s": 71
+   "s": 72
   },
   {
    "id": 83,
@@ -25842,7 +26053,7 @@
     "u": "https://kagestudio7.wordpress.com/wp-content/uploads/2026/08/governor-study-01.jpg",
     "exact": true
    },
-   "s": 71
+   "s": 72
   },
   {
    "id": 84,
@@ -25859,7 +26070,7 @@
     "u": "https://kagestudio7.wordpress.com/wp-content/uploads/2026/08/dragon-phoenix-pavilion-06.jpg",
     "exact": true
    },
-   "s": 71
+   "s": 72
   },
   {
    "id": 392,
@@ -25875,7 +26086,7 @@
     "黑棚"
    ],
    "photo": null,
-   "s": 72
+   "s": 73
   },
   {
    "id": 551,
@@ -25896,7 +26107,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/5fad0a31-d9bb-4fe1-8d8e-e71377bfe5c1",
     "exact": true
    },
-   "s": 74
+   "s": 75
   },
   {
    "id": 173,
@@ -25916,7 +26127,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/33d5f866-af6a-4012-9b67-222ec5198808",
     "exact": true
    },
-   "s": 73
+   "s": 74
   },
   {
    "id": 174,
@@ -25936,7 +26147,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/3e984b32-afd0-48cc-b9b3-810ab862312d",
     "exact": true
    },
-   "s": 73
+   "s": 74
   },
   {
    "id": 175,
@@ -25957,7 +26168,7 @@
     "u": "https://asset.ponpai.tw/ponpai-prod/studio/f70eb4d1-27b2-4b5b-a19c-cfb45a7ab346",
     "exact": true
    },
-   "s": 73
+   "s": 74
   }
  ]
 }
