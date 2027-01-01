@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31",
+ "generated": "2027-01-01",
  "studios": [
   {
    "name": "光棚 Chic Light",
@@ -394,10 +394,10 @@
    "features": "自然光棚約80坪容15人,一時段一組獨享。居家/韓風/南洋/復古歐風/日式/北歐;客廳、綠植、臥室、書房、教室、庭園、廚房吧檯。電動背景紙、Aputure/Godox 燈具。近萬隆站。約600-850,租棚時數買一送一。(偏形象照/西裝形象照)",
    "price": "NT$600 ~ NT$850（ponpai，未標計價單位）",
    "status": "open",
-   "status_note": "2026-12-25：PONPAI 頁面正常，NT$600~850，無公告",
+   "status_note": "2027-01-01：PONPAI 頁面正常，地址與價格一致，無異動公告",
    "notes": "",
    "fb_only": false,
-   "last_checked": "2026-12-25",
+   "last_checked": "2027-01-01",
    "sources": [
     {
      "kind": "ponpai",
@@ -1289,12 +1289,12 @@
    "district": "中山區",
    "address": "台北市中山區新生北路二段127巷31號3樓(近行天宮站)",
    "features": "「拾光」系列之一。2層樓25+15坪、9種造景,每次限一組。平日1000/hr、假日1100/hr,密碼鎖自助。",
-   "price": "預約頁僅顯示「NT$0 起 1 小時」，實際棚費頁面未列",
+   "price": "平日 1,000/小時、3小時 2,400；假日 1,100/小時、3小時 2,700；最低 2 小時；無打擾 +800、大尺度 +1,000",
    "status": "open",
-   "status_note": "2026-12-25：預約頁正常列出拾光入夢（行天宮），無停業公告",
+   "status_note": "2027-01-01：預約商品頁正常，列出棚費與 9 種造景，無停業公告",
    "notes": "",
    "fb_only": false,
-   "last_checked": "2026-12-25",
+   "last_checked": "2027-01-01",
    "sources": [
     {
      "kind": "booking",
@@ -1317,6 +1317,38 @@
     {
      "u": "https://d2otiughgt5pr2.cloudfront.net/wp-content/uploads/sites/6051/2025/09/68da09b83a707-350x350.jpg",
      "p": "img/拾光入夢-台北攝影棚/70c6f3574e2f.webp"
+    },
+    {
+     "u": "https://d2otiughgt5pr2.cloudfront.net/wp-content/uploads/sites/6051/2025/09/68da09176efe3.jpg",
+     "p": "img/拾光入夢-台北攝影棚/59f14aeac467.webp"
+    },
+    {
+     "u": "https://d2otiughgt5pr2.cloudfront.net/wp-content/uploads/sites/6051/2025/09/68da2d362d4a4.jpg",
+     "p": "img/拾光入夢-台北攝影棚/660b7e5c0f26.webp"
+    },
+    {
+     "u": "https://d2otiughgt5pr2.cloudfront.net/wp-content/uploads/sites/6051/2025/09/68da2d3f44538.jpg",
+     "p": "img/拾光入夢-台北攝影棚/4c750b846311.webp"
+    },
+    {
+     "u": "https://d2otiughgt5pr2.cloudfront.net/wp-content/uploads/sites/6051/2025/09/68da2d483793a.jpg",
+     "p": "img/拾光入夢-台北攝影棚/d7c1efb87aad.webp"
+    },
+    {
+     "u": "https://d2otiughgt5pr2.cloudfront.net/wp-content/uploads/sites/6051/2025/09/68da2d6628bed.jpg",
+     "p": "img/拾光入夢-台北攝影棚/38f9eaece76e.webp"
+    },
+    {
+     "u": "https://d2otiughgt5pr2.cloudfront.net/wp-content/uploads/sites/6051/2025/09/68da2d7568631.jpg",
+     "p": "img/拾光入夢-台北攝影棚/584acfae95e0.webp"
+    },
+    {
+     "u": "https://d2otiughgt5pr2.cloudfront.net/wp-content/uploads/sites/6051/2025/09/68da2d912cbee.jpg",
+     "p": "img/拾光入夢-台北攝影棚/83b34a13ab24.webp"
+    },
+    {
+     "u": "https://d2otiughgt5pr2.cloudfront.net/wp-content/uploads/sites/6051/2025/09/68da2daab3434.jpg",
+     "p": "img/拾光入夢-台北攝影棚/ca0dbd1c158d.webp"
     }
    ]
   },
@@ -1328,10 +1360,10 @@
    "features": "約15坪，4區造景＋1素棚；兩面採光，白天有漫射自然光；自助無人進出；附200w持續燈",
    "price": "每小時：平日 07-10 時 190、10-18 時 390、18-24 時 350、00-07 時 300；假日依序 290／550／390／300；第4人起每人每小時+100；包場+1000；最低2小時",
    "status": "open",
-   "status_note": "2026-12-25：預約頁正常，無停業公告",
+   "status_note": "2027-01-01：預約商品頁正常，價格一致，無異動公告",
    "notes": "",
    "fb_only": false,
-   "last_checked": "2026-12-25",
+   "last_checked": "2027-01-01",
    "sources": [
     {
      "kind": "booking",
@@ -2364,10 +2396,10 @@
    "features": "5 米挑高的實景廚房＋日光棚，約 35 坪、可容納 40 人；廚房吧檯、自然光、背景紙、梳化間，居家／現代簡約／北歐風",
    "price": "NT$1200 ~ NT$2400（PONPAI 區間）",
    "status": "open",
-   "status_note": "2026-12-31：PONPAI 新上架頁面可開，無公告",
+   "status_note": "2027-01-01：PONPAI 頁面正常，地址與價格一致，無異動公告",
    "notes": "",
    "fb_only": false,
-   "last_checked": "2026-12-31",
+   "last_checked": "2027-01-01",
    "sources": [
     {
      "kind": "other",
@@ -5328,12 +5360,12 @@
    "district": "松山區",
    "address": "台北市松山區八德路四段166號3F(原京華城旁)",
    "features": "Cosplay 專用歐式實景,期間限定主題輪換。走廊(南歐鄉村)、酒館棚、教堂棚(星空迴廊)、書房棚、黑棚(海底廢墟)。平日5000/3hr起、假日7000/3hr起。",
-   "price": "",
+   "price": "2026 價目：婚紗平日 3,000/2小時起，加時 1,500/小時；團拍各棚 2,000/小時；商業拍攝 2 倍、Coser 商攝 1.5 倍",
    "status": "open",
-   "status_note": "2026-12-25：Google 地圖顯示營業中；官網已搬到 caminophotostudio.wixsite.com，舊 weebly 站已關閉",
+   "status_note": "2027-01-01：官網場景頁正常，現行酒館棚、教堂棚、書房棚、黑棚與公用走廊；教堂棚「星空迴廊‧冬季版」、書房棚「耶誕童話」期間限定至 1/17",
    "notes": "",
    "fb_only": false,
-   "last_checked": "2026-12-25",
+   "last_checked": "2027-01-01",
    "sources": [
     {
      "kind": "official",
@@ -5364,6 +5396,66 @@
     {
      "u": "https://static.wixstatic.com/media/e664e7_7093120a00e14a1c98997fe668c3a34f~mv2.jpg/v1/fit/w_1200,h_1200,q_85/e664e7_7093120a00e14a1c98997fe668c3a34f~mv2.jpg",
      "p": "img/Camino-歐式實景攝影棚/ae39be7c5869.webp"
+    },
+    {
+     "u": "https://static.wixstatic.com/media/e664e7_99fb42ad055f403da8aff4d1ac69f7f8~mv2.jpg/v1/fit/w_1200,h_1200,q_85/e664e7_99fb42ad055f403da8aff4d1ac69f7f8~mv2.jpg",
+     "p": "img/Camino-歐式實景攝影棚/53140386af12.webp"
+    },
+    {
+     "u": "https://static.wixstatic.com/media/e664e7_602551f93f8940fc94b8b7e3cfd37f3e~mv2.jpg/v1/fit/w_1200,h_1200,q_85/e664e7_602551f93f8940fc94b8b7e3cfd37f3e~mv2.jpg",
+     "p": "img/Camino-歐式實景攝影棚/fe07abdc840c.webp"
+    },
+    {
+     "u": "https://static.wixstatic.com/media/e664e7_63d036ca9c5b4f9e9bb6e7d0c5572e8f~mv2.jpg/v1/fit/w_1200,h_1200,q_85/e664e7_63d036ca9c5b4f9e9bb6e7d0c5572e8f~mv2.jpg",
+     "p": "img/Camino-歐式實景攝影棚/c767367ea88a.webp"
+    },
+    {
+     "u": "https://static.wixstatic.com/media/e664e7_581b447c07ed4197aa25bc414763d497~mv2.jpg/v1/fit/w_1200,h_1200,q_85/e664e7_581b447c07ed4197aa25bc414763d497~mv2.jpg",
+     "p": "img/Camino-歐式實景攝影棚/748b4ff4947a.webp"
+    },
+    {
+     "u": "https://static.wixstatic.com/media/e664e7_d8102dda0c5e4e348459febe667c9859~mv2.jpg/v1/fit/w_1200,h_1200,q_85/e664e7_d8102dda0c5e4e348459febe667c9859~mv2.jpg",
+     "p": "img/Camino-歐式實景攝影棚/b2c66d2eca97.webp"
+    },
+    {
+     "u": "https://static.wixstatic.com/media/e664e7_4e3e76241fc940109b639cc44c1f5680~mv2.jpg/v1/fit/w_1200,h_1200,q_85/e664e7_4e3e76241fc940109b639cc44c1f5680~mv2.jpg",
+     "p": "img/Camino-歐式實景攝影棚/3f20c5d93f3b.webp"
+    },
+    {
+     "u": "https://static.wixstatic.com/media/e664e7_f54314fbf9754b29a948ea88a7bdaa9b~mv2.jpg/v1/fit/w_1200,h_1200,q_85/e664e7_f54314fbf9754b29a948ea88a7bdaa9b~mv2.jpg",
+     "p": "img/Camino-歐式實景攝影棚/2d0ebee56c24.webp"
+    },
+    {
+     "u": "https://static.wixstatic.com/media/e664e7_39a60033e1d94193bb629919fcd8cfa7~mv2.jpg/v1/fit/w_1200,h_1200,q_85/e664e7_39a60033e1d94193bb629919fcd8cfa7~mv2.jpg",
+     "p": "img/Camino-歐式實景攝影棚/441f46bdeabb.webp"
+    },
+    {
+     "u": "https://static.wixstatic.com/media/e664e7_deff8d1979cc4b768ad1b328527b27c9~mv2.jpg/v1/fit/w_1200,h_1200,q_85/e664e7_deff8d1979cc4b768ad1b328527b27c9~mv2.jpg",
+     "p": "img/Camino-歐式實景攝影棚/36de77eb8508.webp"
+    },
+    {
+     "u": "https://static.wixstatic.com/media/e664e7_dba1bdae52fc4f229bc24dfcce6d8a83~mv2.jpg/v1/fit/w_1200,h_1200,q_85/e664e7_dba1bdae52fc4f229bc24dfcce6d8a83~mv2.jpg",
+     "p": "img/Camino-歐式實景攝影棚/729da0e5415d.webp"
+    },
+    {
+     "u": "https://static.wixstatic.com/media/e664e7_80679c3cacad4abc9dca55f9e7c8244d~mv2.jpg/v1/fit/w_1200,h_1200,q_85/e664e7_80679c3cacad4abc9dca55f9e7c8244d~mv2.jpg",
+     "p": "img/Camino-歐式實景攝影棚/74d82333282a.webp"
+    },
+    {
+     "u": "https://static.wixstatic.com/media/e664e7_14e362bd0a904b16b0ea7c7a69f07655~mv2.jpg/v1/fit/w_1200,h_1200,q_85/e664e7_14e362bd0a904b16b0ea7c7a69f07655~mv2.jpg",
+     "p": "img/Camino-歐式實景攝影棚/5e41215736ce.webp"
+    },
+    {
+     "u": "https://static.wixstatic.com/media/e664e7_0e27ef1b0eac4ade97a736a152767a91~mv2.jpg/v1/fit/w_1200,h_1200,q_85/e664e7_0e27ef1b0eac4ade97a736a152767a91~mv2.jpg",
+     "p": "img/Camino-歐式實景攝影棚/4a73d4e291c8.webp"
+    },
+    {
+     "u": "https://static.wixstatic.com/media/e664e7_227190de1cb14929a107092d1e941917~mv2.jpg/v1/fit/w_1200,h_1200,q_85/e664e7_227190de1cb14929a107092d1e941917~mv2.jpg",
+     "p": "img/Camino-歐式實景攝影棚/128d232bf8ac.webp"
+    },
+    {
+     "u": "https://static.wixstatic.com/media/e664e7_55aa066a92194c2cb08e2f0816130223~mv2.jpg/v1/fit/w_1200,h_1200,q_85/e664e7_55aa066a92194c2cb08e2f0816130223~mv2.jpg",
+     "p": "img/Camino-歐式實景攝影棚/404f0379a0b1.webp"
     }
    ]
   },
@@ -6389,10 +6481,10 @@
    "features": "15坪實景棚，現代簡約／韓風／居家風；場景含自然光、拱門、家景客廳、廚房吧檯。NT$1,100/小時，最低2小時，容納上限4人。",
    "price": "NT$1100（ponpai 未標計價單位）",
    "status": "open",
-   "status_note": "2026-12-25：PONPAI 頁面正常，NT$1100，無公告",
+   "status_note": "2027-01-01：PONPAI 頁面正常，地址與價格一致，無異動公告",
    "notes": "",
    "fb_only": false,
-   "last_checked": "2026-12-25",
+   "last_checked": "2027-01-01",
    "sources": [
     {
      "kind": "ponpai",
@@ -7400,10 +7492,10 @@
    "features": "住宅實景攝影棚；居家風、現代簡約、北歐風；自然光、廚房吧檯、庭園、家景客廳、綠色植物；IG @v.homeee",
    "price": "",
    "status": "open",
-   "status_note": "2026-12-25：PONPAI 頁面正常，無公告",
+   "status_note": "2027-01-01：PONPAI 頁面正常，無異動公告；頁面仍未列地址與價格",
    "notes": "",
    "fb_only": false,
-   "last_checked": "2026-12-25",
+   "last_checked": "2027-01-01",
    "sources": [
     {
      "kind": "ponpai",
@@ -9247,10 +9339,10 @@
    "features": "58 坪實景棚，PONPAI 標示適合 Cosplay、婚紗；北歐、奇幻、公主、哥德、羅莉塔、復古歐風、英倫風；床景、酒吧、壁爐、自然光；NT$400~1400",
    "price": "NT$400 ~ NT$1400（ponpai，未標計價單位）",
    "status": "open",
-   "status_note": "2026-12-25：PONPAI 頁面正常，NT$400~1400，無公告",
+   "status_note": "2027-01-01：PONPAI 頁面正常，地址與價格一致，無異動公告",
    "notes": "",
    "fb_only": false,
-   "last_checked": "2026-12-25",
+   "last_checked": "2027-01-01",
    "sources": [
     {
      "kind": "other",
@@ -10149,10 +10241,10 @@
    "features": "奇幻/復古歐風/現代簡約/日式和風;白棚、黑棚、書房、壁爐、洛可可歐風、庭園。Cosplay/Lolita 平日2hr/1500、假日2hr/1700起。",
    "price": "假日 2hr/1700、3hr/2450、4hr/3250；平日 2hr/1500、3hr/2150、4hr/2850（2023 新制，各棚同價）；最少 2 小時；超出建議人數每人加 300；臨時預約酌收 200。價格以 FB 粉專最新公布為主。",
    "status": "open",
-   "status_note": "2026-12-25：官網正常，列自然光白棚／洛可可歐風／日式緣側／純黑棚，價格未變，無停業公告",
+   "status_note": "2027-01-01：官網正常，4 棚與價格和資料庫一致；黑棚頁面註明暫時僅開放期間限定棚景，最新內容以店家 FB 為準",
    "notes": "",
    "fb_only": false,
-   "last_checked": "2026-12-25",
+   "last_checked": "2027-01-01",
    "sources": [
     {
      "kind": "official",
@@ -11231,10 +11323,10 @@
    "features": "100 坪實景棚，可容納 90 人，捷運 5 分鐘；場景有雲境、月境、日暮露台、暮隅、暖域、映界、知嶼、沐光，涵蓋自然光、客廳、廚房吧檯、咖啡廳餐廳、浴室、庭園、泳池，風格為居家／北歐／現代簡約／韓風／輕奢。平面 1,800–2,200/hr。",
    "price": "官網 2026 價目：各場景平面 1,800~2,200/h、動態 2,000~2,400/h；單層包場 STUDIO 3,150/h（含雲境、月境、星境，日暮另計）、APARTMENT 4,200/h（最低 1.5 小時）；每區 7 人內，超出每人 150/h；皆含稅。",
    "status": "open",
-   "status_note": "2026-12-25：官網棚別頁正常，9 個棚與既有資料相符，無停業公告",
+   "status_note": "2027-01-01：官網棚景頁正常，9 棚與資料庫一致，無停業或撤景公告",
    "notes": "",
    "fb_only": false,
-   "last_checked": "2026-12-25",
+   "last_checked": "2027-01-01",
    "sources": [
     {
      "kind": "ponpai",
@@ -11989,10 +12081,10 @@
    "features": "府中商業棚拍/場地租借/共享空間。波希米亞/南洋/侘寂/現代簡約/復古歐風/居家;乾燥花、家景客廳、梳化間、水泥牆、自然光、白/黑棚背景紙、綠植。約18坪容10人,Aputure/Godox 燈具、電動背景紙14色、200+配件。",
    "price": "平日 1,000/h、假日 1,200/h（白棚素棚專區）；平日 1,100/h、假日 1,300/h（實景+素棚全區）；最少 3 小時；加班時段 1,200~1,300/h、熬夜時段 1,400~1,500/h；特殊 2 小時方案素棚 2,600、全區 2,800；學生證 95 折；標準 10 人，超出每人 200（皆未稅）",
    "status": "open",
-   "status_note": "2026-12-25：PONPAI 頁面正常，NT$1000~1500，無公告",
+   "status_note": "2027-01-01：PONPAI 頁面正常，地址與價格一致，無異動公告",
    "notes": "",
    "fb_only": false,
-   "last_checked": "2026-12-25",
+   "last_checked": "2027-01-01",
    "sources": [
     {
      "kind": "booking",
@@ -12467,10 +12559,10 @@
    "features": "40坪實景攝影棚。拍照2000元/時、錄影2500元/時，低消3小時。場景含廚房吧檯、自然光區、客廳、辦公室、庭園、床景；學生憑證5折。",
    "price": "NT$2000 ~ NT$2500（ponpai，未標計價單位）",
    "status": "open",
-   "status_note": "2026-12-25：PONPAI 頁面正常，NT$2000~2500，無公告",
+   "status_note": "2027-01-01：PONPAI 頁面正常，地址與價格一致，無異動公告",
    "notes": "",
    "fb_only": false,
-   "last_checked": "2026-12-25",
+   "last_checked": "2027-01-01",
    "sources": [
     {
      "kind": "ponpai",
@@ -13196,10 +13288,10 @@
    "features": "自然光實景,約35坪容15人。現代簡約/北歐/韓風/居家;自然光、床景、單色撞色、浴室、家景客廳、書房。適合婚紗、抓周。平面1400/時、動態1800/時。含投影機、掛燙機。",
    "price": "NT$1400 ~ NT$1800（ponpai，未標計價單位）",
    "status": "open",
-   "status_note": "2026-12-25：PONPAI 頁面正常，NT$1400~1800，無公告",
+   "status_note": "2027-01-01：PONPAI 頁面正常，地址與價格一致，無異動公告",
    "notes": "",
    "fb_only": false,
-   "last_checked": "2026-12-25",
+   "last_checked": "2027-01-01",
    "sources": [
     {
      "kind": "ponpai",
@@ -13872,10 +13964,10 @@
    "features": "桃園火車站前自助棚拍,沉浸式實景。古風竹蓮居、站前快餐店、日系客廳、浪漫花園房;12套服裝可加租(每套約400元)。10:00-22:00。",
    "price": "梳妝區非預約時段 150元/半小時或 250元/小時",
    "status": "open",
-   "status_note": "2026-12-25：Google 地圖顯示營業中，官方粉專持續更新（2026-11-27 公告聖誕棚景延長到除夕）；舊官網 weebly 已關閉",
+   "status_note": "2027-01-01：官方粉專持續更新，最新貼文 2026-12-31 年度回顧；12-28 公告 2027 年不布置新年主題棚景",
    "notes": "",
    "fb_only": false,
-   "last_checked": "2026-12-25",
+   "last_checked": "2027-01-01",
    "sources": [
     {
      "kind": "fb",
@@ -13906,6 +13998,14 @@
     {
      "u": "https://www.facebook.com/photo/?fbid=1027578467032145",
      "p": "img/站前攝影棚/06ebeb48e4b1.webp"
+    },
+    {
+     "u": "https://www.facebook.com/photo/?fbid=1089666210823370",
+     "p": "img/站前攝影棚/684b41cb6c44.webp"
+    },
+    {
+     "u": "https://www.facebook.com/photo/?fbid=1089666317490026",
+     "p": "img/站前攝影棚/63a700b69f22.webp"
     }
    ]
   },
@@ -14451,10 +14551,10 @@
    "features": "實景攝影棚，100 坪，備 Godox 神牛燈具與聚光燈。風格：韓風、公主風、復古歐風、美國風。場景：花牆、老件、單色．撞色、拱門。NT$1000起（3 小時有優惠）。",
    "price": "ponpai 顯示 NT$1000 ~ NT$10003（上限數字疑為排版錯誤，待確認）",
    "status": "open",
-   "status_note": "2026-12-25：PONPAI 頁面正常，NT$1000，無公告",
+   "status_note": "2027-01-01：PONPAI 頁面正常，地址與價格一致，無異動公告",
    "notes": "",
    "fb_only": false,
-   "last_checked": "2026-12-25",
+   "last_checked": "2027-01-01",
    "sources": [
     {
      "kind": "ponpai",
@@ -17161,7 +17261,11 @@
    "period": "",
    "price": "",
    "tags": [
-    "自助棚"
+    "床景居家",
+    "日式和風",
+    "自助棚",
+    "自然光",
+    "花景"
    ],
    "photo": {
     "p": "img/拾光入夢-台北攝影棚/70c6f3574e2f.webp",
@@ -21710,6 +21814,26 @@
    "photo": {
     "p": "img/站前攝影棚/6e9e5334f89d.webp",
     "u": "https://stationstudio.weebly.com/uploads/1/0/0/8/100851098/444_orig.jpg",
+    "exact": true
+   },
+   "s": 124
+  },
+  {
+   "id": 587,
+   "name": "東京五坪房",
+   "desc": "還原東京小宅的日系簡約空間：榻榻米、拉門、小廚房與落地窗",
+   "status": "active",
+   "period": "",
+   "price": "",
+   "tags": [
+    "廚房",
+    "日式和風",
+    "自助棚",
+    "自然光"
+   ],
+   "photo": {
+    "p": "img/站前攝影棚/684b41cb6c44.webp",
+    "u": "https://www.facebook.com/photo/?fbid=1089666210823370",
     "exact": true
    },
    "s": 124
